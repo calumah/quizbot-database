@@ -1,0 +1,465 @@
+theme: music
+lang: fr
+time_per_question: 20
+questions:
+  - question: "Quel chanteur américain a sorti l'album « Thriller » en 1982 ?"
+    choices: [Michael Jackson, Prince, Stevie Wonder, Lionel Richie]
+    answer: 0
+    difficulty: easy
+    explanation: "Thriller est l'un des albums les plus vendus de l'histoire."
+
+  - question: "Quel compositeur italien est l'auteur des « Quatre Saisons » ?"
+    choices: [Bach, Haendel, Vivaldi, Telemann]
+    answer: 2
+    difficulty: easy
+    explanation: "Vivaldi a publié ces quatre concertos pour violon en 1725."
+
+  - question: "Quel groupe a sorti l'album « Hotel California » en 1976 ?"
+    choices: [Fleetwood Mac, Eagles, The Doobie Brothers, Journey]
+    answer: 1
+    difficulty: easy
+    explanation: "Le titre éponyme est l'un des plus célèbres du rock américain."
+
+  - question: "Quel groupe britannique a sorti « Wonderwall » en 1995 ?"
+    choices: [Blur, Suede, Oasis, Pulp]
+    answer: 2
+    difficulty: medium
+
+  - question: "Quel groupe a sorti l'album « OK Computer » en 1997 ?"
+    choices: [Blur, Radiohead, Muse, Oasis]
+    answer: 1
+    difficulty: medium
+    explanation: "Radiohead est originaire d'Abingdon, près d'Oxford."
+
+  - question: "Quel groupe a sorti le maxi « Blue Monday » en 1983 ?"
+    choices: [New Order, Depeche Mode, The Cure, Joy Division]
+    answer: 0
+    difficulty: hard
+    explanation: "Ce maxi 12 pouces est l'un des disques les plus vendus de l'histoire."
+
+  - question: "Quel chanteur est surnommé « The Boss » ?"
+    choices: [Bob Seger, John Mellencamp, Bruce Springsteen, Tom Petty]
+    answer: 2
+    difficulty: easy
+
+  - question: "Quel chanteur américain est surnommé « le roi du rock » ?"
+    choices: [Chuck Berry, Elvis Presley, Little Richard, Buddy Holly]
+    answer: 1
+    difficulty: easy
+
+  - question: "Quel label a été fondé à Detroit par Berry Gordy ?"
+    choices: [Atlantic, Chess, Motown, Stax]
+    answer: 2
+    difficulty: easy
+    explanation: "Motown a fait connaître les Supremes, les Temptations et Stevie Wonder."
+
+  - question: "Quelle chanteuse est surnommée « Lady Day » ?"
+    choices: [Ella Fitzgerald, Billie Holiday, Sarah Vaughan, Nina Simone]
+    answer: 1
+    difficulty: hard
+    explanation: "Billie Holiday a popularisé « Strange Fruit » en 1939."
+
+  - question: "Quel rappeur a reçu le prix Pulitzer de musique en 2018 pour l'album « DAMN. » ?"
+    choices: [Kendrick Lamar, Jay-Z, Drake, J. Cole]
+    answer: 0
+    difficulty: hard
+    explanation: "C'est la première fois que ce prix récompense un album de rap."
+
+  - question: "Quel chanteur a sorti « Superstition » en 1972 ?"
+    choices: [Prince, Stevie Wonder, Marvin Gaye, Curtis Mayfield]
+    answer: 1
+    difficulty: easy
+
+  - question: "Quelle chanteuse québécoise a interprété « My Heart Will Go On » pour le film Titanic ?"
+    choices: [Céline Dion, Shania Twain, Alanis Morissette, Diane Dufresne]
+    answer: 0
+    difficulty: easy
+
+  - question: "Quel duo français est composé de Thomas Bangalter et Guy-Manuel de Homem-Christo ?"
+    choices: [Air, Justice, Daft Punk, Cassius]
+    answer: 2
+    difficulty: easy
+
+  - question: "Quel groupe français a sorti « Marcia Baïla » en 1984 ?"
+    choices: [Niagara, Mano Negra, Téléphone, Rita Mitsouko]
+    answer: 3
+    difficulty: hard
+    explanation: "Le groupe est formé de Catherine Ringer et Fred Chichin."
+
+  - question: "Dans quelle ville a été formé le groupe Noir Désir ?"
+    choices: [Lyon, Marseille, Bordeaux, Lille]
+    answer: 2
+    difficulty: hard
+    explanation: "Bertrand Cantat en était le chanteur."
+
+  - question: "Dans quel opéra de Bizet trouve-t-on l'air « L'amour est un oiseau rebelle » ?"
+    choices: [Faust, Manon, Carmen, Les Pêcheurs de perles]
+    answer: 2
+    difficulty: medium
+    explanation: "Cet air est la habanera de l'acte I."
+
+  - question: "Dans quel opéra de Verdi trouve-t-on la courtisane Violetta ?"
+    choices: [Rigoletto, La Traviata, Aïda, Otello]
+    answer: 1
+    difficulty: medium
+    explanation: "Verdi l'a créé à Venise en 1853."
+
+  - question: "Quel opéra de Puccini se déroule à Rome, sous la menace du chef de police Scarpia ?"
+    choices: [Madame Butterfly, La Bohème, Turandot, Tosca]
+    answer: 3
+    difficulty: hard
+    explanation: "L'héroïne de l'opéra s'appelle Floria Tosca."
+
+  - question: "Quel compositeur a écrit « Le Boléro » en 1928 ?"
+    choices: [Debussy, Satie, Ravel, Poulenc]
+    answer: 2
+    difficulty: medium
+    explanation: "Ravel a composé cette pièce à la demande de la danseuse Ida Rubinstein."
+
+  - question: "Quelle œuvre de Debussy est inspirée d'un poème de Mallarmé ?"
+    choices: [La Mer, Images, Pelléas et Mélisande, Prélude à l'après-midi d'un faune]
+    answer: 3
+    difficulty: hard
+    explanation: "Le poème de Mallarmé s'intitule « L'Après-midi d'un faune »."
+
+  - question: "Quel compositeur est surnommé « le Cygne de Pesaro » ?"
+    choices: [Rossini, Verdi, Donizetti, Bellini]
+    answer: 0
+    difficulty: medium
+    explanation: "Rossini est né à Pesaro, en Italie, en 1792."
+
+  - question: "Dans quelle ville est né Mozart ?"
+    choices: [Vienne, Salzbourg, Munich, Prague]
+    answer: 1
+    difficulty: medium
+    explanation: "Mozart a vu le jour à Salzbourg en 1756."
+
+  - question: "Quel compositeur a écrit l'oratorio « Le Messie » ?"
+    choices: [Haendel, Bach, Telemann, Vivaldi]
+    answer: 0
+    difficulty: medium
+    explanation: "L'oratorio a été créé à Dublin en 1742."
+
+  - question: "Quel compositeur a écrit « Pierre et le loup » ?"
+    choices: [Chostakovitch, Prokofiev, Stravinsky, Rimski-Korsakov]
+    answer: 1
+    difficulty: easy
+    explanation: "Chaque personnage y est représenté par un instrument de l'orchestre."
+    source: https://fr.wikipedia.org/wiki/Pierre_et_le_Loup
+
+  - question: "Quel compositeur anglais a écrit la suite orchestrale « Les Planètes » ?"
+    choices: [Elgar, Vaughan Williams, Britten, Holst]
+    answer: 3
+    difficulty: medium
+    explanation: "Chaque mouvement de la suite est consacré à une planète."
+
+  - question: "Quel ballet de Stravinsky met en scène un sacrifice dans la Russie préhistorique ?"
+    choices: [L'Oiseau de feu, Le Sacre du printemps, Pétrouchka, Apollon musagète]
+    answer: 1
+    difficulty: medium
+    explanation: "La création parisienne de 1913 a provoqué un scandale."
+    source: https://fr.wikipedia.org/wiki/Le_Sacre_du_printemps
+
+  - question: "Quel ténor est connu pour avoir popularisé l'air « Nessun dorma » ?"
+    choices: [Plácido Domingo, José Carreras, Andrea Bocelli, Luciano Pavarotti]
+    answer: 3
+    difficulty: medium
+    explanation: "Cet air de Turandot est devenu l'un des plus célèbres de l'opéra."
+
+  - question: "Quelle est la voix masculine la plus grave ?"
+    choices: [Basse, Ténor, Baryton, Contre-ténor]
+    answer: 0
+    difficulty: easy
+    explanation: "Le baryton se situe entre la basse et le ténor."
+
+  - question: "Quel compositeur polonais romantique a écrit des mazurkas et des nocturnes ?"
+    choices: [Liszt, Schumann, Chopin, Brahms]
+    answer: 2
+    difficulty: easy
+
+  - question: "Quel compositeur a écrit l'opéra « La Flûte enchantée » ?"
+    choices: [Mozart, Haydn, Gluck, Rossini]
+    answer: 0
+    difficulty: medium
+    explanation: "Créé à Vienne en 1791, c'est l'un des derniers opéras de Mozart."
+
+  - question: "Combien de demi-tons contient une octave ?"
+    choices: ["7", "12", "10", "8"]
+    answer: 1
+    difficulty: easy
+
+  - question: "Quel est le nom de l'intervalle entre « do » et « sol » ?"
+    choices: [Quarte, Sixte, Tierce, Quinte]
+    answer: 3
+    difficulty: medium
+    explanation: "Do et sol sont séparés de cinq degrés de la gamme."
+
+  - question: "Quelle indication de tempo signifie « vif, rapide » en italien ?"
+    choices: [Allegro, Adagio, Andante, Largo]
+    answer: 0
+    difficulty: medium
+
+  - question: "Quelle est la fréquence standard, en hertz, du « la » de référence ?"
+    choices: ["220", "330", "440", "880"]
+    answer: 2
+    difficulty: medium
+    explanation: "Le la à 440 Hz sert de référence pour accorder les instruments."
+
+  - question: "En notation anglo-saxonne, comment s'appelle la note « si » ?"
+    choices: ["H", "B", "S", "T"]
+    answer: 1
+    difficulty: easy
+    explanation: "En Allemagne, la note « si » s'écrit H."
+
+  - question: "Quel instrument à vent, à anche double, donne le la aux orchestres ?"
+    choices: [Clarinette, Saxophone, Flûte traversière, Hautbois]
+    answer: 3
+    difficulty: hard
+    explanation: "Les musiciens accordent leurs instruments sur le hautbois."
+
+  - question: "Quel est le plus grave des instruments de cuivre de l'orchestre symphonique ?"
+    choices: [Trombone, Trompette, Tuba, Cor d'harmonie]
+    answer: 2
+    difficulty: easy
+
+  - question: "Quel instrument indien à cordes, joué par Ravi Shankar, a été popularisé par George Harrison des Beatles ?"
+    choices: [Tabla, Sitar, Veena, Sarangi]
+    answer: 1
+    difficulty: medium
+
+  - question: "Quel instrument traditionnel japonais est une cithare à treize cordes ?"
+    choices: [Shamisen, Biwa, Shakuhachi, Koto]
+    answer: 3
+    difficulty: medium
+    explanation: "Le shakuhachi, lui, est une flûte en bambou."
+
+  - question: "Quel instrument électronique se joue sans toucher aucune corde, en approchant les mains d'antennes ?"
+    choices: [Thérémine, Ondes Martenot, Mellotron, Clavioline]
+    answer: 0
+    difficulty: medium
+    explanation: "Inventé en 1920 par le Russe Léon Theremin."
+
+  - question: "En quelle année a eu lieu le concert Live Aid ?"
+    choices: ["1979", "1985", "1989", "1991"]
+    answer: 1
+    difficulty: easy
+    explanation: "Organisé par Bob Geldof, il a été diffusé dans le monde entier."
+
+  - question: "En quelle année a eu lieu le festival de Woodstock ?"
+    choices: ["1965", "1967", "1969", "1971"]
+    answer: 2
+    difficulty: medium
+    explanation: "Il a réuni plus de 400 000 spectateurs dans l'État de New York."
+
+  - question: "Quelle fête musicale, qui a lieu chaque 21 juin, a été créée en France en 1982 ?"
+    choices: [Nuit blanche, Journées du patrimoine, Nuit des musées, Fête de la musique]
+    answer: 3
+    difficulty: easy
+
+  - question: "Quel festival de jazz se tient à Juan-les-Pins, sur la Côte d'Azur ?"
+    choices: [Montreux, Jazz à Vienne, Jazz à Juan, Jazz in Marciac]
+    answer: 2
+    difficulty: hard
+    explanation: "C'est l'un des plus anciens festivals de jazz de France."
+
+  - question: "Dans quelle ville le jazz est-il né au début du XXe siècle ?"
+    choices: [Chicago, New Orleans, Kansas City, Memphis]
+    answer: 1
+    difficulty: easy
+    explanation: "Le carrefour des cultures créoles et afro-américaines y a favorisé son émergence."
+
+  - question: "Quel trompettiste est surnommé « Satchmo » ?"
+    choices: [Miles Davis, Dizzy Gillespie, Chet Baker, Louis Armstrong]
+    answer: 3
+    difficulty: easy
+    explanation: "Louis Armstrong a enregistré « What a Wonderful World » en 1967."
+
+  - question: "Quel saxophoniste a enregistré l'album « A Love Supreme » en 1965 ?"
+    choices: [John Coltrane, Charlie Parker, Stan Getz, Sonny Rollins]
+    answer: 0
+    difficulty: hard
+    explanation: "Cet album est considéré comme une œuvre spirituelle majeure du jazz."
+
+  - question: "Quel trompettiste a enregistré « Kind of Blue » en 1959 ?"
+    choices: [Chet Baker, Clifford Brown, Miles Davis, Freddie Hubbard]
+    answer: 2
+    difficulty: medium
+    explanation: "C'est l'un des albums de jazz les plus vendus de l'histoire."
+
+  - question: "Qui a composé « Take Five », popularisé par le Dave Brubeck Quartet ?"
+    choices: [Dave Brubeck, Paul Desmond, Duke Ellington, Miles Davis]
+    answer: 1
+    difficulty: hard
+    explanation: "Le saxophoniste Paul Desmond en est l'auteur."
+
+  - question: "Quel chanteur américain est surnommé « The Man in Black » ?"
+    choices: [Willie Nelson, Hank Williams, Waylon Jennings, Johnny Cash]
+    answer: 3
+    difficulty: medium
+    explanation: "Il portait presque toujours des vêtements noirs."
+
+  - question: "Dans quelle ville américaine se trouve le berceau de la country music ?"
+    choices: [Nashville, Memphis, Austin, Bakersfield]
+    answer: 0
+    difficulty: medium
+    explanation: "Le Grand Ole Opry y est diffusé depuis 1925."
+
+  - question: "Quel chanteur jamaïcain est l'auteur de « No Woman, No Cry » ?"
+    choices: [Peter Tosh, Jimmy Cliff, Bob Marley, Burning Spear]
+    answer: 2
+    difficulty: easy
+
+  - question: "Quel musicien nigérian est le créateur de l'afrobeat ?"
+    choices: [King Sunny Adé, Fela Kuti, Ali Farka Touré, Hugh Masekela]
+    answer: 1
+    difficulty: hard
+    explanation: "Son fils Femi Kuti poursuit cette tradition."
+
+  - question: "Quel chanteur sénégalais a popularisé le mbalax à l'international ?"
+    choices: [Salif Keita, Ali Farka Touré, Fela Kuti, Youssou N'Dour]
+    answer: 3
+    difficulty: hard
+
+  - question: "Quel DJ né en Jamaïque est considéré comme l'un des pères du hip-hop ?"
+    choices: [DJ Kool Herc, Grandmaster Flash, Afrika Bambaataa, Jazzy Jay]
+    answer: 0
+    difficulty: hard
+    explanation: "Il a animé en 1973 l'une des premières block parties du Bronx."
+
+  - question: "Dans quelle ville est né le genre house au début des années 1980 ?"
+    choices: [New York, Detroit, Chicago, Londres]
+    answer: 2
+    difficulty: medium
+    explanation: "Son nom vient en partie du club The Warehouse."
+
+  - question: "Quel genre musical est né à Détroit à la fin des années 1980 ?"
+    choices: [House, Techno, Trance, Dubstep]
+    answer: 1
+    difficulty: medium
+    explanation: "Des pionniers comme Juan Atkins l'ont façonné avec des machines électroniques."
+
+  - question: "Dans quelle comédie musicale trouve-t-on le personnage de Jean Valjean ?"
+    choices: [Les Misérables, Notre-Dame de Paris, Starmania, Roméo et Juliette]
+    answer: 0
+    difficulty: easy
+    explanation: "Le personnage est tiré du roman de Victor Hugo."
+
+  - question: "Quel compositeur britannique a écrit la comédie musicale « Cats » ?"
+    choices: [Tim Rice, Stephen Sondheim, Andrew Lloyd Webber, Richard Rodgers]
+    answer: 2
+    difficulty: easy
+    explanation: "Les textes sont adaptés des poèmes de T. S. Eliot."
+
+  - question: "Quelle comédie musicale de Lloyd Webber se déroule dans les sous-sols de l'Opéra de Paris ?"
+    choices: [Cats, Le Fantôme de l'Opéra, Evita, Sunset Boulevard]
+    answer: 1
+    difficulty: medium
+    explanation: "Son titre anglais est The Phantom of the Opera."
+
+  - question: "Quel film musical de Jacques Demy, sur une musique de Michel Legrand, se déroule à Cherbourg ?"
+    choices: [Peau d'âne, Les Demoiselles de Rochefort, La Belle et la Bête, Les Parapluies de Cherbourg]
+    answer: 3
+    difficulty: medium
+    explanation: "Tous les dialogues du film y sont chantés."
+
+  - question: "Quel compositeur a écrit la musique du film « Un homme et une femme » ?"
+    choices: [Francis Lai, Michel Legrand, Georges Delerue, Vladimir Cosma]
+    answer: 0
+    difficulty: hard
+
+  - question: "Qui a écrit les paroles de « Le Déserteur », chanson antimilitariste de 1954 ?"
+    choices: [Léo Ferré, Georges Brassens, Jean Ferrat, Boris Vian]
+    answer: 3
+    difficulty: medium
+    explanation: "Boris Vian l'a interprétée lui-même, sur une musique de Harold Berg."
+
+  - question: "Quel chanteur a sorti « Mistral gagnant » en 1985 ?"
+    choices: [Daniel Balavoine, Renaud, Jean-Louis Aubert, Alain Bashung]
+    answer: 1
+    difficulty: medium
+
+  - question: "Quel groupe de rock français a été fondé par Jean-Louis Aubert et Louis Bertignac ?"
+    choices: [Téléphone, Trust, Noir Désir, Indochine]
+    answer: 0
+    difficulty: medium
+    explanation: "Le groupe a connu un immense succès dans les années 1980."
+
+  - question: "Quelle chanteuse a sorti « Tous les garçons et les filles » en 1962 ?"
+    choices: [Sylvie Vartan, France Gall, Françoise Hardy, Sheila]
+    answer: 2
+    difficulty: medium
+    explanation: "Ce titre a lancé sa carrière internationale."
+
+  - question: "Quelle chanteuse a sorti « L'École est finie » en 1972 ?"
+    choices: [Sheila, Sylvie Vartan, Dalida, Mireille Mathieu]
+    answer: 0
+    difficulty: easy
+
+  - question: "Quelle chanteuse a remporté l'Eurovision pour le Luxembourg en 1965 avec « Poupée de cire, poupée de son » ?"
+    choices: [Sheila, Sylvie Vartan, Marie Myriam, France Gall]
+    answer: 3
+    difficulty: hard
+    explanation: "La chanson a été écrite par Serge Gainsbourg."
+
+  - question: "Quelle chanteuse a remporté l'Eurovision pour la France en 1977 ?"
+    choices: [Dalida, Marie Myriam, Anne-Marie David, Sandra Kim]
+    answer: 1
+    difficulty: hard
+    explanation: "Elle a gagné avec « L'Oiseau et l'Enfant », à Londres."
+
+  - question: "Qui a écrit la chanson « Mon pays », devenue un hymne au Québec ?"
+    choices: [Félix Leclerc, Robert Charlebois, Michel Rivard, Gilles Vigneault]
+    answer: 3
+    difficulty: hard
+    explanation: "Gilles Vigneault est aussi l'auteur de « Gens du pays »."
+
+  - question: "De quel pays est originaire Jacques Brel ?"
+    choices: [Belgique, France, Suisse, Canada]
+    answer: 0
+    difficulty: easy
+    explanation: "Il est né à Schaerbeek, près de Bruxelles."
+
+  - question: "Avec quelle chanteuse Serge Gainsbourg a-t-il enregistré « Je t'aime... moi non plus » ?"
+    choices: [Vanessa Paradis, Françoise Hardy, Catherine Deneuve, Jane Birkin]
+    answer: 3
+    difficulty: medium
+
+  - question: "Quel chanteur, né à Toulouse, a écrit la chanson « Armstrong » ?"
+    choices: [Maxime Le Forestier, Pierre Perret, Claude Nougaro, Guy Béart]
+    answer: 2
+    difficulty: hard
+    explanation: "Claude Nougaro a aussi écrit « Toulouse » en hommage à sa ville."
+
+  - question: "Qui a composé l'opéra-rock « Starmania » ?"
+    choices: [Daniel Balavoine, Michel Berger, Serge Lama, Jean-Jacques Goldman]
+    answer: 1
+    difficulty: medium
+    explanation: "Les paroles sont de Luc Plamondon, et le spectacle est créé en 1979."
+    source: https://fr.wikipedia.org/wiki/Starmania
+
+  - question: "Quel rappeur a sorti l'album « Première consultation » ?"
+    choices: [Booba, Oxmo Puccino, Lino, Doc Gynéco]
+    answer: 3
+    difficulty: hard
+
+  - question: "Quel rappeur est l'auteur du titre « Caroline » ?"
+    choices: [MC Solaar, Oxmo Puccino, Kery James, Lino]
+    answer: 0
+    difficulty: medium
+    explanation: "Ce titre figure sur l'album « Qui sème le vent récolte le tempo » (1991)."
+
+  - question: "Quel groupe a sorti « Stayin' Alive » en 1977 ?"
+    choices: [Village People, Chic, Bee Gees, ABBA]
+    answer: 2
+    difficulty: medium
+    explanation: "Le titre est devenu l'emblème de la bande originale de « La Fièvre du samedi soir »."
+
+  - question: "Quel chanteur a écrit et interprété « Le Métèque » ?"
+    choices: [Serge Reggiani, Georges Moustaki, Gilbert Bécaud, Guy Béart]
+    answer: 1
+    difficulty: medium
+
+  - question: "Quelle chanteuse a popularisé « Gigi l'amoroso » en 1974 ?"
+    choices: [Mireille Mathieu, Sylvie Vartan, Françoise Hardy, Dalida]
+    answer: 3
+    difficulty: medium

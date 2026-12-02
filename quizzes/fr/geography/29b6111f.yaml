@@ -1,0 +1,438 @@
+theme: geography
+lang: fr
+title: Géographie
+time_per_question: 20
+questions:
+
+  - question: "Quelle est la capitale de l'Australie ?"
+    choices: ["Canberra", "Sydney", "Melbourne", "Perth"]
+    answer: 0
+    difficulty: easy
+    explanation: "Sydney et Melbourne se disputaient le titre ; Canberra a été choisie comme compromis en 1908."
+
+  - question: "Quel océan baigne la côte est des États-Unis ?"
+    choices: ["Pacifique", "Atlantique", "Indien", "Arctique"]
+    answer: 1
+    difficulty: easy
+
+  - question: "Quel est le plus grand pays du monde par sa superficie ?"
+    choices: ["Canada", "Chine", "Russie", "États-Unis"]
+    answer: 2
+    difficulty: easy
+    explanation: "La Russie s'étend sur deux continents et plus de onze fuseaux horaires."
+
+  - question: "Quelle est la capitale du Japon ?"
+    choices: ["Kyoto", "Osaka", "Nagoya", "Tokyo"]
+    answer: 3
+    difficulty: easy
+    explanation: "Kyoto a été la capitale impériale pendant plus d'un millénaire, jusqu'en 1868."
+
+  - question: "Quel fleuve traverse Paris ?"
+    choices: ["Seine", "Rhône", "Marne", "Loire"]
+    answer: 0
+    difficulty: easy
+    explanation: "La Seine traverse Paris d'est en ouest, et la Marne s'y jette à Charenton-le-Pont."
+
+  - question: "Quelle est la capitale de l'Espagne ?"
+    choices: ["Barcelone", "Madrid", "Séville", "Valence"]
+    answer: 1
+    difficulty: easy
+
+  - question: "Quelle est la capitale du Canada ?"
+    choices: ["Toronto", "Montréal", "Ottawa", "Québec"]
+    answer: 2
+    difficulty: easy
+    explanation: "La reine Victoria a choisi Ottawa en 1857, notamment pour éviter les rivalités entre villes anglophones et francophones."
+
+  - question: "Quel est le plus haut sommet du monde ?"
+    choices: ["K2", "Mont Blanc", "Kilimandjaro", "Everest"]
+    answer: 3
+    difficulty: easy
+    explanation: "L'Everest, dans la chaîne himalayenne, culmine à environ 8 849 mètres."
+
+  - question: "Quel pays a la forme d'une botte ?"
+    choices: ["Italie", "Grèce", "Espagne", "Norvège"]
+    answer: 0
+    difficulty: easy
+
+  - question: "Quelle mer baigne le sud de la France ?"
+    choices: ["Adriatique", "Méditerranée", "Mer du Nord", "Baltique"]
+    answer: 1
+    difficulty: easy
+
+  - question: "Quel est le plus grand pays d'Amérique du Sud par sa superficie ?"
+    choices: ["Argentine", "Pérou", "Brésil", "Colombie"]
+    answer: 2
+    difficulty: hard
+    explanation: "Le Brésil couvre près de la moitié du sous-continent et partage ses frontières avec presque tous ses voisins."
+
+  - question: "Quelle est la capitale de l'Allemagne ?"
+    choices: ["Munich", "Hambourg", "Francfort", "Berlin"]
+    answer: 3
+    difficulty: easy
+
+  - question: "Quelle est la capitale du Portugal ?"
+    choices: ["Lisbonne", "Porto", "Séville", "Faro"]
+    answer: 0
+    difficulty: easy
+
+  - question: "Quelle est la capitale de la Grèce ?"
+    choices: ["Thessalonique", "Athènes", "Sparte", "Héraklion"]
+    answer: 1
+    difficulty: medium
+
+  - question: "Dans quel pays se trouve la ville de Machu Picchu ?"
+    choices: ["Bolivie", "Équateur", "Pérou", "Colombie"]
+    answer: 2
+    difficulty: easy
+    explanation: "Le site inca, perché dans les Andes, a été redécouvert par le grand public en 1911."
+
+  - question: "Quel pays est associé à la Grande Muraille ?"
+    choices: ["Mongolie", "Japon", "Corée du Sud", "Chine"]
+    answer: 3
+    difficulty: easy
+
+  - question: "Quelle est la capitale du Royaume-Uni ?"
+    choices: ["Londres", "Édimbourg", "Cardiff", "Belfast"]
+    answer: 0
+    difficulty: easy
+    explanation: "Édimbourg est la capitale de l'Écosse, Cardiff celle du pays de Galles et Belfast celle de l'Irlande du Nord."
+
+  - question: "Quel est le plus grand océan du monde ?"
+    choices: ["Atlantique", "Pacifique", "Indien", "Arctique"]
+    answer: 1
+    difficulty: easy
+
+  - question: "Quelle ville est la capitale de l'Italie ?"
+    choices: ["Milan", "Naples", "Rome", "Florence"]
+    answer: 2
+    difficulty: easy
+
+  - question: "Quelle est la capitale du Brésil ?"
+    choices: ["Rio de Janeiro", "São Paulo", "Salvador", "Brasília"]
+    answer: 3
+    difficulty: medium
+    explanation: "Brasília a été construite à partir de 1956 pour remplacer Rio comme capitale fédérale."
+
+  - question: "Quel fleuve traverse Budapest ?"
+    choices: ["Danube", "Rhin", "Vistule", "Elbe"]
+    answer: 0
+    difficulty: medium
+
+  - question: "Quel fleuve traverse Londres ?"
+    choices: ["Severn", "Tamise", "Mersey", "Trent"]
+    answer: 1
+    difficulty: medium
+
+  - question: "Quelle est la capitale de la Turquie ?"
+    choices: ["Istanbul", "Izmir", "Ankara", "Antalya"]
+    answer: 2
+    difficulty: medium
+    explanation: "Istanbul est la plus grande ville du pays, mais Ankara en est la capitale depuis 1923."
+
+  - question: "Quelle est la capitale de l'Argentine ?"
+    choices: ["Santiago", "Montevideo", "Asunción", "Buenos Aires"]
+    answer: 3
+    difficulty: hard
+
+  - question: "Quelle est la capitale de l'Inde ?"
+    choices: ["New Delhi", "Mumbai", "Calcutta", "Bangalore"]
+    answer: 0
+    difficulty: hard
+
+  - question: "Quel est le plus haut sommet d'Afrique ?"
+    choices: ["Mont Kenya", "Kilimandjaro", "Toubkal", "Ruwenzori"]
+    answer: 1
+    difficulty: medium
+    explanation: "Le Kilimandjaro, en Tanzanie, culmine à près de 5 900 mètres et est un volcan éteint."
+
+  - question: "Quel est le pays le plus petit du monde par sa superficie ?"
+    choices: ["Monaco", "Saint-Marin", "Vatican", "Liechtenstein"]
+    answer: 2
+    difficulty: easy
+
+  - question: "Quelle est la capitale du Kenya ?"
+    choices: ["Mombasa", "Kampala", "Addis-Abeba", "Nairobi"]
+    answer: 3
+    difficulty: hard
+
+  - question: "Quelle est la capitale de l'Éthiopie ?"
+    choices: ["Addis-Abeba", "Nairobi", "Khartoum", "Kampala"]
+    answer: 0
+    difficulty: medium
+    explanation: "Addis-Abeba, fondée à la fin du XIXe siècle, est aussi le siège de l'Union africaine."
+
+  - question: "Quelle est la capitale de la Nouvelle-Zélande ?"
+    choices: ["Auckland", "Wellington", "Christchurch", "Dunedin"]
+    answer: 1
+    difficulty: hard
+    explanation: "Auckland est la plus grande ville du pays, mais Wellington en est la capitale politique."
+
+  - question: "Dans quelle mer le Danube se jette-t-il ?"
+    choices: ["Mer Baltique", "Mer Adriatique", "Mer Noire", "Mer Caspienne"]
+    answer: 2
+    difficulty: medium
+
+  - question: "Dans quelle mer le Rhin se jette-t-il ?"
+    choices: ["Baltique", "Méditerranée", "Adriatique", "Mer du Nord"]
+    answer: 3
+    difficulty: medium
+
+  - question: "Quelle est la capitale de la Suisse ?"
+    choices: ["Berne", "Zurich", "Genève", "Bâle"]
+    answer: 0
+    difficulty: medium
+    explanation: "Berne est la capitale fédérale, Zurich la ville la plus peuplée ; la Suisse n'a pas officiellement de capitale."
+
+  - question: "Quelle est la capitale de l'Autriche ?"
+    choices: ["Salzbourg", "Vienne", "Graz", "Innsbruck"]
+    answer: 1
+    difficulty: easy
+
+  - question: "Quelle est la capitale de la Belgique ?"
+    choices: ["Anvers", "Gand", "Bruxelles", "Liège"]
+    answer: 2
+    difficulty: hard
+    explanation: "Bruxelles accueille aussi le siège des principales institutions de l'Union européenne."
+
+  - question: "Quelle est la capitale des Pays-Bas ?"
+    choices: ["La Haye", "Rotterdam", "Utrecht", "Amsterdam"]
+    answer: 3
+    difficulty: medium
+    explanation: "Le gouvernement siège à La Haye, mais la constitution fait d'Amsterdam la capitale."
+
+  - question: "Quelle est la capitale de la Norvège ?"
+    choices: ["Oslo", "Bergen", "Stockholm", "Helsinki"]
+    answer: 0
+    difficulty: easy
+
+  - question: "Quelle est la capitale de la Suède ?"
+    choices: ["Göteborg", "Stockholm", "Malmö", "Uppsala"]
+    answer: 1
+    difficulty: easy
+
+  - question: "Quelle est la capitale de l'Irlande ?"
+    choices: ["Cork", "Galway", "Dublin", "Limerick"]
+    answer: 2
+    difficulty: hard
+
+  - question: "Quelle est la capitale de la Pologne ?"
+    choices: ["Cracovie", "Gdańsk", "Poznań", "Varsovie"]
+    answer: 3
+    difficulty: medium
+
+  - question: "Quelle est la capitale de la République tchèque ?"
+    choices: ["Prague", "Brno", "Ostrava", "Plzeň"]
+    answer: 0
+    difficulty: easy
+
+  - question: "Quel est le plus long fleuve d'Europe ?"
+    choices: ["Danube", "Volga", "Rhin", "Dniepr"]
+    answer: 1
+    difficulty: medium
+    explanation: "Le Volga, en Russie, dépasse d'environ 700 kilomètres le Danube, deuxième fleuve d'Europe."
+
+  - question: "Quel est le plus long fleuve d'Afrique ?"
+    choices: ["Congo", "Niger", "Nil", "Zambèze"]
+    answer: 2
+    difficulty: medium
+
+  - question: "Quel pays a le seul drapeau national qui n'est pas un quadrilatère ?"
+    choices: ["Suisse", "Jamaïque", "Libye", "Népal"]
+    answer: 3
+    difficulty: hard
+    explanation: "Le drapeau népalais est formé de deux triangles superposés, unique au monde."
+
+  - question: "Dans quel pays se trouve le Kilimandjaro ?"
+    choices: ["Tanzanie", "Kenya", "Ouganda", "Éthiopie"]
+    answer: 0
+    difficulty: medium
+
+  - question: "Quelle est la capitale du Kazakhstan ?"
+    choices: ["Almaty", "Astana", "Tachkent", "Bichkek"]
+    answer: 1
+    difficulty: hard
+    explanation: "Almaty a été capitale jusqu'en 1997, date à laquelle le pouvoir a été transféré à Astana."
+
+  - question: "Le Mont Blanc se situe à la frontière entre la France et quel pays ?"
+    choices: ["Suisse", "Allemagne", "Italie", "Espagne"]
+    answer: 2
+    difficulty: medium
+
+  - question: "Quel est le lac le plus profond du monde ?"
+    choices: ["Tanganyika", "Victoria", "Ladoga", "Baïkal"]
+    answer: 3
+    difficulty: medium
+    explanation: "Le lac Baïkal, en Sibérie, dépasse 1 600 mètres de profondeur."
+
+  - question: "Quelle est la plus grande île du monde ?"
+    choices: ["Groenland", "Nouvelle-Guinée", "Bornéo", "Madagascar"]
+    answer: 0
+    difficulty: medium
+
+  - question: "Quelle est la plus grande île de la Méditerranée ?"
+    choices: ["Chypre", "Sicile", "Sardaigne", "Crète"]
+    answer: 1
+    difficulty: medium
+
+  - question: "Quel est le plus grand lac d'Afrique par sa superficie ?"
+    choices: ["Tanganyika", "Malawi", "Victoria", "Tchad"]
+    answer: 2
+    difficulty: medium
+
+  - question: "Quel est le plus petit pays d'Afrique continentale ?"
+    choices: ["Togo", "Rwanda", "Burundi", "Gambie"]
+    answer: 3
+    difficulty: hard
+    explanation: "La Gambie, étroite bande de terre le long du fleuve du même nom, est entourée par le Sénégal."
+
+  - question: "Quel pays est entièrement enclavé dans l'Afrique du Sud ?"
+    choices: ["Lesotho", "Eswatini", "Namibie", "Botswana"]
+    answer: 0
+    difficulty: hard
+    explanation: "Le Lesotho, pays montagneux, est l'un des rares États entièrement entourés par un autre."
+
+  - question: "Quel est le plus grand lac naturel entièrement situé en France ?"
+    choices: ["Léman", "Bourget", "Annecy", "Paladru"]
+    answer: 1
+    difficulty: hard
+    explanation: "Le lac du Bourget, en Savoie, est le plus grand lac naturel de France ; le Léman est partagé avec la Suisse."
+
+  - question: "Quelle est la capitale du Nigeria ?"
+    choices: ["Lagos", "Kano", "Abuja", "Ibadan"]
+    answer: 2
+    difficulty: medium
+    explanation: "Abuja est devenue capitale en 1991, remplaçant Lagos."
+
+  - question: "Quelle est la capitale de l'Ouganda ?"
+    choices: ["Kigali", "Dar es Salaam", "Kinshasa", "Kampala"]
+    answer: 3
+    difficulty: medium
+
+  - question: "Quelle est la capitale du Bangladesh ?"
+    choices: ["Dhaka", "Karachi", "Colombo", "Katmandou"]
+    answer: 0
+    difficulty: medium
+
+  - question: "Quelle est la capitale du Népal ?"
+    choices: ["Pokhara", "Katmandou", "Thimphu", "Lhassa"]
+    answer: 1
+    difficulty: medium
+
+  - question: "Quelle est la capitale de l'Égypte ?"
+    choices: ["Alexandrie", "Louxor", "Le Caire", "Assouan"]
+    answer: 2
+    difficulty: easy
+    explanation: "Le Caire, au bord du Nil, est la plus grande ville du monde arabe."
+
+  - question: "Quel est le plus long fleuve de Chine ?"
+    choices: ["Fleuve Jaune", "Mékong", "Amour", "Yangtsé"]
+    answer: 3
+    difficulty: hard
+    explanation: "Le Yangtsé, long d'environ 6 300 kilomètres, est le plus long fleuve d'Asie."
+
+  - question: "Dans quel pays se trouve le site d'Angkor ?"
+    choices: ["Cambodge", "Thaïlande", "Vietnam", "Laos"]
+    answer: 0
+    difficulty: hard
+    explanation: "Angkor, capitale de l'empire khmer, abrite le temple d'Angkor Vat."
+
+  - question: "Quelle est la capitale de la Thaïlande ?"
+    choices: ["Hanoï", "Bangkok", "Manille", "Jakarta"]
+    answer: 1
+    difficulty: hard
+
+  - question: "Dans quel océan se trouve l'île de Madagascar ?"
+    choices: ["Atlantique", "Pacifique", "Indien", "Arctique"]
+    answer: 2
+    difficulty: easy
+
+  - question: "Quelle est la plus grande île de l'océan Indien ?"
+    choices: ["Sri Lanka", "Maurice", "Java", "Madagascar"]
+    answer: 3
+    difficulty: medium
+
+  - question: "Quelle est la plus grande île de la mer Égée ?"
+    choices: ["Crète", "Rhodes", "Eubée", "Naxos"]
+    answer: 0
+    difficulty: medium
+
+  - question: "Quel est le deuxième plus petit pays du monde par sa superficie ?"
+    choices: ["Saint-Marin", "Monaco", "Liechtenstein", "Malte"]
+    answer: 1
+    difficulty: hard
+    explanation: "Après le Vatican, Monaco est le plus petit État souverain, avec environ 2 km²."
+
+  - question: "Quelle est la capitale de l'Équateur ?"
+    choices: ["Guayaquil", "Cuenca", "Quito", "Manta"]
+    answer: 2
+    difficulty: medium
+
+  - question: "Quel est le plus haut sommet des Andes ?"
+    choices: ["Chimborazo", "Huascarán", "Ojos del Salado", "Aconcagua"]
+    answer: 3
+    difficulty: hard
+    explanation: "L'Aconcagua, en Argentine, culmine à près de 6 962 mètres."
+
+  - question: "Quel désert couvre une grande partie du nord du Chili ?"
+    choices: ["Atacama", "Namib", "Kalahari", "Gobi"]
+    answer: 0
+    difficulty: medium
+
+  - question: "Quel est le plus grand pays d'Afrique de l'Ouest par sa superficie ?"
+    choices: ["Nigeria", "Niger", "Mali", "Tchad"]
+    answer: 1
+    difficulty: hard
+
+  - question: "Quel fleuve forme une partie de la frontière entre la Slovaquie et la Hongrie ?"
+    choices: ["Tisza", "Drave", "Danube", "Oder"]
+    answer: 2
+    difficulty: hard
+
+  - question: "Le méridien de Greenwich passe par quelle capitale ?"
+    choices: ["Paris", "Madrid", "Rome", "Londres"]
+    answer: 3
+    difficulty: medium
+    explanation: "Le méridien d'origine traverse l'observatoire de Greenwich, dans le sud-est de Londres."
+
+  - question: "Quelle est la capitale de l'Écosse ?"
+    choices: ["Édimbourg", "Glasgow", "Aberdeen", "Inverness"]
+    answer: 0
+    difficulty: medium
+
+  - question: "Quelle est la capitale de l'Islande ?"
+    choices: ["Oslo", "Reykjavik", "Helsinki", "Nuuk"]
+    answer: 1
+    difficulty: medium
+    explanation: "Nuuk est la capitale du Groenland, territoire autonome danois."
+
+  - question: "Quelle est la capitale de la Tunisie ?"
+    choices: ["Sfax", "Sousse", "Tunis", "Bizerte"]
+    answer: 2
+    difficulty: medium
+
+  - question: "Quelle est la capitale du Pakistan ?"
+    choices: ["Karachi", "Lahore", "Peshawar", "Islamabad"]
+    answer: 3
+    difficulty: medium
+    explanation: "Karachi a été la capitale jusqu'en 1959, avant la construction d'Islamabad."
+
+  - question: "Quel est le plus long fleuve d'Asie du Sud-Est ?"
+    choices: ["Mékong", "Irrawaddy", "Salouen", "Chao Phraya"]
+    answer: 0
+    difficulty: hard
+
+  - question: "Dans quel pays se trouve le mont Kenya ?"
+    choices: ["Tanzanie", "Kenya", "Éthiopie", "Ouganda"]
+    answer: 1
+    difficulty: medium
+
+  - question: "Quel est le plus petit État des États-Unis ?"
+    choices: ["Delaware", "Connecticut", "Rhode Island", "Hawaï"]
+    answer: 2
+    difficulty: medium
+
+  - question: "Quel est le plus grand État des États-Unis ?"
+    choices: ["Texas", "Californie", "Montana", "Alaska"]
+    answer: 3
+    difficulty: medium

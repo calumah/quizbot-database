@@ -1,0 +1,427 @@
+theme: general
+lang: fr
+time_per_question: 20
+questions:
+  - question: "Quel fruit sert à fabriquer le cidre ?"
+    choices: [Pomme, Poire, Prune, Cerise]
+    answer: 0
+    difficulty: easy
+
+  - question: "Quel est l'ingrédient principal du guacamole ?"
+    choices: [Tomate, Courgette, Avocat, Mangue]
+    answer: 2
+    difficulty: easy
+
+  - question: "Combien de dents compte une dentition adulte complète, dents de sagesse comprises ?"
+    choices: ["24", "32", "28", "36"]
+    answer: 1
+    difficulty: medium
+    explanation: "Trente-deux dents, dont quatre dents de sagesse."
+
+  - question: "Quel organe pompe le sang dans l'organisme ?"
+    choices: [Le poumon, Le foie, Le rein, Le cœur]
+    answer: 3
+    difficulty: easy
+
+  - question: "Quel est le plus grand organe du corps humain ?"
+    choices: [La peau, Le foie, Le cerveau, Les intestins]
+    answer: 0
+    difficulty: medium
+    explanation: "La peau, qui représente environ deux mètres carrés chez un adulte."
+
+  - question: "À qui est attribué le brevet du téléphone, délivré en 1876 aux États-Unis ?"
+    choices: [Thomas Edison, Guglielmo Marconi, Alexander Graham Bell, Nikola Tesla]
+    answer: 2
+    difficulty: medium
+
+  - question: "Quelle invention Johannes Gutenberg a-t-il mise au point vers 1450 ?"
+    choices: [La photographie, "L'imprimerie à caractères mobiles", Le télégraphe, La boussole]
+    answer: 1
+    difficulty: medium
+    source: https://fr.wikipedia.org/wiki/Johannes_Gutenberg
+
+  - question: "Combien de côtés possède un ennéagone ?"
+    choices: ["7", "8", "10", "9"]
+    answer: 3
+    difficulty: medium
+
+  - question: "Le comté est fabriqué à partir de lait de quelle espèce ?"
+    choices: [Vache, Chèvre, Brebis, Bufflonne]
+    answer: 0
+    difficulty: easy
+
+  - question: "Quel est l'ingrédient principal du houmous ?"
+    choices: [Lentilles, Fèves, Pois chiches, Haricots blancs]
+    answer: 2
+    difficulty: medium
+    source: https://fr.wikipedia.org/wiki/Houmous
+
+  - question: "Quelle épice est la plus chère au poids ?"
+    choices: [Vanille, Safran, Cardamome, Clou de girofle]
+    answer: 1
+    difficulty: easy
+
+  - question: "Combien de minutes de jeu compte un match de rugby à XV ?"
+    choices: ["60", "70", "90", "80"]
+    answer: 3
+    difficulty: medium
+
+  - question: "Comment s'appelle le plat japonais à base de riz vinaigré et de poisson cru ?"
+    choices: [Sushi, Ramen, Tempura, Yakitori]
+    answer: 0
+    difficulty: medium
+    source: https://fr.wikipedia.org/wiki/Sushi
+
+  - question: "Quel oiseau est le symbole de la paix ?"
+    choices: [Aigle, Cygne, Colombe, Hibou]
+    answer: 2
+    difficulty: easy
+
+  - question: "Quelle couleur obtient-on en mélangeant du bleu et du jaune en peinture ?"
+    choices: [Violet, Vert, Orange, Marron]
+    answer: 1
+    difficulty: medium
+
+  - question: "Combien de jours compte une année bissextile ?"
+    choices: ["364", "365", "367", "366"]
+    answer: 3
+    difficulty: medium
+
+  - question: "Combien de mois de l'année comptent 31 jours ?"
+    choices: ["7", "5", "6", "8"]
+    answer: 0
+    difficulty: medium
+
+  - question: "Combien de faces possède un icosaèdre régulier ?"
+    choices: ["12", "16", "20", "24"]
+    answer: 2
+    difficulty: hard
+
+  - question: "Comment s'appelle le pain plat traditionnel d'Éthiopie, à base de teff ?"
+    choices: [Naan, Injera, Pita, Chapati]
+    answer: 1
+    difficulty: hard
+
+  - question: "Quel fromage bleu porte le nom d'un village de l'Aveyron ?"
+    choices: [Bleu de Gex, Bleu d'Auvergne, Fourme de Montbrison, Roquefort]
+    answer: 3
+    difficulty: medium
+    explanation: "Il est affiné dans les caves naturelles du village de Roquefort-sur-Soulzon."
+
+  - question: "Quel métal est liquide à température ambiante ?"
+    choices: [Mercure, Plomb, Zinc, Étain]
+    answer: 0
+    difficulty: easy
+
+  - question: "Quel est le plus petit os du corps humain ?"
+    choices: ["L'enclume", "Le marteau", "L'étrier", "Le scaphoïde"]
+    answer: 2
+    difficulty: hard
+    explanation: "L'étrier, dans l'oreille moyenne, mesure environ trois millimètres."
+
+  - question: "En quelle année le Penny Black, premier timbre-poste adhésif au monde, a-t-il été émis ?"
+    choices: ["1830", "1840", "1850", "1860"]
+    answer: 1
+    difficulty: hard
+    source: https://fr.wikipedia.org/wiki/Penny_Black
+
+  - question: "Combien de litres de sang contient environ le corps d'un adulte ?"
+    choices: ["5", "10", "15", "2"]
+    answer: 0
+    difficulty: medium
+
+  - question: "Qui a inventé le paratonnerre ?"
+    choices: [Benjamin Franklin, Thomas Edison, Nikola Tesla, Michael Faraday]
+    answer: 0
+    difficulty: medium
+    source: https://fr.wikipedia.org/wiki/Paratonnerre
+
+  - question: "De quelle nationalité était László Bíró, inventeur du stylo à bille moderne ?"
+    choices: [Suisse, Italien, Hongrois, Polonais]
+    answer: 2
+    difficulty: hard
+
+  - question: "Comment appelle-t-on le petit de la vache ?"
+    choices: [Agneau, Veau, Poulain, Chevreau]
+    answer: 1
+    difficulty: easy
+
+  - question: "Quel est le plus grand oiseau vivant ?"
+    choices: [Nandou, Albatros, Condor, Autruche]
+    answer: 3
+    difficulty: hard
+    explanation: "L'autruche d'Afrique peut dépasser deux mètres de haut, et elle ne vole pas."
+
+  - question: "Quelle plante produit la plus grande fleur isolée du monde ?"
+    choices: [Rafflesia, Tournesol, Lotus, "Victoria amazonica"]
+    answer: 0
+    difficulty: hard
+    source: https://fr.wikipedia.org/wiki/Rafflesia
+
+  - question: "Quel est le plus grand mammifère terrestre vivant ?"
+    choices: [Girafe, Hippopotame, "Éléphant d'Afrique", "Rhinocéros blanc"]
+    answer: 2
+    difficulty: easy
+
+  - question: "Quel symbole représente la justice ?"
+    choices: [Une épée, Une balance, Une couronne, Une torche]
+    answer: 1
+    difficulty: easy
+
+  - question: "Quelle tradition veut qu'un enfant laisse sa dent de lait sous l'oreiller ?"
+    choices: [Le lapin, Le hibou, La cigogne, La petite souris]
+    answer: 3
+    difficulty: easy
+
+  - question: "Quelle fleur offre-t-on traditionnellement le 1er mai en France ?"
+    choices: [Muguet, Rose, Tulipe, Coquelicot]
+    answer: 0
+    difficulty: medium
+
+  - question: "De quelle matière est traditionnellement fait le couscous ?"
+    choices: [Riz, Maïs, "Semoule de blé dur", Quinoa]
+    answer: 2
+    difficulty: easy
+
+  - question: "Quel mot désigne l'étude de l'origine des mots ?"
+    choices: [Phonétique, Étymologie, Syntaxe, Lexique]
+    answer: 1
+    difficulty: hard
+    source: https://fr.wikipedia.org/wiki/Étymologie
+
+  - question: "Comment appelle-t-on un mot qui se lit de la même façon dans les deux sens ?"
+    choices: [Anagramme, Homonyme, Acronyme, Palindrome]
+    answer: 3
+    difficulty: medium
+    source: https://fr.wikipedia.org/wiki/Palindrome
+
+  - question: "Quel signe placé sous la lettre c la fait prononcer « s » devant a, o ou u ?"
+    choices: [La cédille, Le tréma, "L'accent aigu", Le circonflexe]
+    answer: 0
+    difficulty: easy
+    source: https://fr.wikipedia.org/wiki/Cédille
+
+  - question: "Quel signe relie les mots de « arc-en-ciel » ou « peut-être » ?"
+    choices: [Le tiret, "L'apostrophe", "Le trait d'union", "La virgule"]
+    answer: 2
+    difficulty: hard
+
+  - question: "Combien de lettres compte l'alphabet français ?"
+    choices: ["24", "26", "25", "28"]
+    answer: 1
+    difficulty: easy
+
+  - question: "Comment s'appelle la figure de style qui désigne le tout par la partie, comme « voile » pour « bateau » ?"
+    choices: [Synecdoque, Métaphore, Antiphrase, Métonymie]
+    answer: 0
+    difficulty: hard
+    source: https://fr.wikipedia.org/wiki/Synecdoque
+
+  - question: "Quel aristocrate britannique a donné son nom au sandwich ?"
+    choices: [John Montagu, George Cavendish, Charles Townshend, Richard Hill]
+    answer: 0
+    difficulty: medium
+    explanation: "John Montagu, 4e comte de Sandwich, aurait demandé ce repas pratique pour jouer aux cartes sans quitter la table."
+
+  - question: "Quel instrument mesure la pression atmosphérique ?"
+    choices: [Thermomètre, Hygromètre, Baromètre, Anémomètre]
+    answer: 2
+    difficulty: medium
+    source: https://fr.wikipedia.org/wiki/Baromètre
+
+  - question: "Quel monument parisien est surnommé « la Dame de fer » ?"
+    choices: ["Arc de Triomphe", "Tour Eiffel", "Sacré-Cœur", "Panthéon"]
+    answer: 1
+    difficulty: easy
+
+  - question: "Combien de cartes compte un jeu de cartes standard, sans jokers ?"
+    choices: ["32", "54", "78", "52"]
+    answer: 3
+    difficulty: medium
+
+  - question: "Comment appelle-t-on une période de cent ans ?"
+    choices: [Siècle, Décennie, Lustre, Millénaire]
+    answer: 0
+    difficulty: easy
+
+  - question: "Combien de degrés mesure un angle droit ?"
+    choices: ["45", "180", "90", "360"]
+    answer: 2
+    difficulty: medium
+
+  - question: "Combien de grammes contient un kilogramme ?"
+    choices: ["100", "1 000", "500", "10 000"]
+    answer: 1
+    difficulty: medium
+
+  - question: "Combien de secondes dure une heure ?"
+    choices: ["60", "360", "1 200", "3 600"]
+    answer: 3
+    difficulty: medium
+
+  - question: "Combien de semaines complètes compte une année ?"
+    choices: ["52", "48", "50", "54"]
+    answer: 0
+    difficulty: medium
+
+  - question: "Quel alcool est fabriqué à partir de la canne à sucre ?"
+    choices: [Gin, Vodka, Rhum, Whisky]
+    answer: 2
+    difficulty: easy
+
+  - question: "Quel alcool mexicain est tiré de l'agave bleue ?"
+    choices: [Cognac, Tequila, Saké, Schnaps]
+    answer: 1
+    difficulty: easy
+
+  - question: "Quel est l'ingrédient principal du saké ?"
+    choices: [Blé, Orge, Maïs, Riz]
+    answer: 3
+    difficulty: hard
+
+  - question: "Quel fruit est l'ingrédient principal du gaspacho ?"
+    choices: [Tomate, Poivron, Concombre, Melon]
+    answer: 0
+    difficulty: medium
+
+  - question: "Quel est l'ingrédient de base du tzatziki ?"
+    choices: [Mayonnaise, "Lait de coco", Yaourt, Ricotta]
+    answer: 2
+    difficulty: medium
+    source: https://fr.wikipedia.org/wiki/Tzatziki
+
+  - question: "Quel plat espagnol à base de riz safrané tire son nom d'une poêle ?"
+    choices: [Risotto, Paella, Pilaf, Jambalaya]
+    answer: 1
+    difficulty: hard
+    source: https://fr.wikipedia.org/wiki/Paella
+
+  - question: "Quel est l'ingrédient de base du miso japonais ?"
+    choices: [Pois, Lentille, Riz, Soja]
+    answer: 3
+    difficulty: medium
+    source: https://fr.wikipedia.org/wiki/Miso
+
+  - question: "Dans quelle région viticole est produit le champagne ?"
+    choices: [Champagne, Bourgogne, Alsace, Bordeaux]
+    answer: 0
+    difficulty: easy
+
+  - question: "D'où vient le croissant ?"
+    choices: [France, Italie, Autriche, Belgique]
+    answer: 2
+    difficulty: hard
+    explanation: "Son ancêtre, le kipferl, est une viennoiserie autrichienne ; la version feuilletée est française."
+    source: https://fr.wikipedia.org/wiki/Croissant_(viennoiserie)
+
+  - question: "Quelle couleur est traditionnellement associée au deuil en Chine ?"
+    choices: [Noir, Blanc, Rouge, Bleu]
+    answer: 1
+    difficulty: medium
+
+  - question: "Selon la tradition française, que deviennent les cloches de Pâques le jeudi saint ?"
+    choices: ["Elles sonnent au village", "Elles se cachent dans la forêt", "Elles vont chez le roi", "Elles partent à Rome"]
+    answer: 3
+    difficulty: hard
+
+  - question: "Quel objet cache-t-on traditionnellement dans la galette des rois ?"
+    choices: ["Une fève", "Une pièce en chocolat", "Une cerise confite", "Un bonbon"]
+    answer: 0
+    difficulty: easy
+
+  - question: "Combien de paires de côtes possède un être humain ?"
+    choices: ["10", "14", "12", "16"]
+    answer: 2
+    difficulty: medium
+
+  - question: "Combien de dents de lait possède un enfant ?"
+    choices: ["16", "20", "24", "32"]
+    answer: 1
+    difficulty: medium
+
+  - question: "Quel muscle est le principal responsable de la respiration ?"
+    choices: [Le trapèze, Le deltoïde, Le psoas, Le diaphragme]
+    answer: 3
+    difficulty: hard
+
+  - question: "Quelle partie de l'œil donne sa couleur au regard ?"
+    choices: ["L'iris", "La cornée", "La pupille", "La rétine"]
+    answer: 0
+    difficulty: medium
+
+  - question: "Quelle hormone, produite par le pancréas, régule le taux de sucre dans le sang ?"
+    choices: ["L'adrénaline", "La thyroxine", "L'insuline", "La mélatonine"]
+    answer: 2
+    difficulty: hard
+    source: https://fr.wikipedia.org/wiki/Insuline
+
+  - question: "Quelle est la température corporelle moyenne d'un être humain en bonne santé, en degrés Celsius ?"
+    choices: ["36", "37", "38", "39"]
+    answer: 1
+    difficulty: easy
+
+  - question: "Quel insecte produit le miel ?"
+    choices: [Guêpe, Fourmi, Frelon, Abeille]
+    answer: 3
+    difficulty: easy
+
+  - question: "Combien de pattes possède un insecte adulte ?"
+    choices: ["6", "4", "8", "10"]
+    answer: 0
+    difficulty: medium
+
+  - question: "Quel signe de ponctuation termine une question directe ?"
+    choices: ["Le point d'exclamation", "Les points de suspension", "Le point d'interrogation", "La virgule"]
+    answer: 2
+    difficulty: easy
+
+  - question: "Quel fromage à pâte molle est originaire de Normandie ?"
+    choices: [Brie, Camembert, Reblochon, Munster]
+    answer: 1
+    difficulty: medium
+    source: https://fr.wikipedia.org/wiki/Camembert_(fromage)
+
+  - question: "Combien de bouteilles de 75 cl contient un magnum ?"
+    choices: ["1", "4", "6", "2"]
+    answer: 3
+    difficulty: medium
+
+  - question: "Combien de litres contient un hectolitre ?"
+    choices: ["100", "10", "1 000", "10 000"]
+    answer: 0
+    difficulty: hard
+
+  - question: "Dans quelle ville a lieu la fête des Lumières ?"
+    choices: [Marseille, Bordeaux, Lyon, Toulouse]
+    answer: 2
+    difficulty: easy
+
+  - question: "Que vaut le chiffre romain X ?"
+    choices: ["5", "10", "50", "100"]
+    answer: 1
+    difficulty: medium
+
+  - question: "Combien de chambres possède le cœur humain ?"
+    choices: ["2", "3", "5", "4"]
+    answer: 3
+    difficulty: hard
+
+  - question: "Le grain de café est la graine de quel fruit ?"
+    choices: [Cerise, Figue, Datte, Raisin]
+    answer: 0
+    difficulty: medium
+
+  - question: "Quelle matière textile est produite par le ver à soie ?"
+    choices: [Coton, Laine, Soie, Lin]
+    answer: 2
+    difficulty: easy
+
+  - question: "Quelle pâte, à base d'amandes et de sucre, sert à recouvrir ou modeler les gâteaux ?"
+    choices: ["Pâte feuilletée", "Pâte d'amande", "Pâte à choux", "Pâte brisée"]
+    answer: 1
+    difficulty: hard
+
+  - question: "Quel oiseau est le symbole de la sagesse dans la mythologie grecque, associé à Athéna ?"
+    choices: [Aigle, Lion, Serpent, Chouette]
+    answer: 3
+    difficulty: hard

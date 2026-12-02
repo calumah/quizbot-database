@@ -1,0 +1,113 @@
+theme: internet
+lang: en
+time_per_question: 20
+questions:
+
+  - question: "What does DNS stand for?"
+    choices: ["Domain Name System", "Digital Network Service", "Data Node Server", "Dynamic Name Sync"]
+    answer: 0
+    difficulty: easy
+    explanation: "The DNS translates human-readable domain names into the IP addresses that computers use."
+
+  - question: "Which company makes the Safari web browser?"
+    choices: [Google, Microsoft, Apple, Mozilla]
+    answer: 2
+    difficulty: easy
+
+  - question: "Which streaming service started out by mailing DVDs to its subscribers?"
+    choices: [Hulu, "HBO Max", "Disney+", Netflix]
+    answer: 3
+    difficulty: easy
+    source: https://en.wikipedia.org/wiki/Netflix
+
+  - question: "What does GIF stand for?"
+    choices: ["General Image Filter", "Graphics Interchange Format", "Global Icon Format", "Graphic Internet File"]
+    answer: 1
+    difficulty: easy
+
+  - question: "Which word did Oxford Dictionaries name its Word of the Year in 2013?"
+    choices: [Twerk, Selfie, Podcast, Hashtag]
+    answer: 1
+    difficulty: medium
+
+  - question: "In which year was the first message sent over ARPANET?"
+    choices: ["1963", "1975", "1983", "1969"]
+    answer: 3
+    difficulty: hard
+    explanation: "The message was meant to be LOGIN, but the system crashed after the first two letters."
+
+  - question: "Who co-founded Reddit in 2005 with Alexis Ohanian?"
+    choices: ["Steve Huffman", "Ben Silbermann", "Kevin Systrom", "Chris Hughes"]
+    answer: 0
+    difficulty: medium
+    source: https://en.wikipedia.org/wiki/Reddit
+
+  - question: "Which social network introduced the 'Like' button in 2009?"
+    choices: [Twitter, MySpace, Facebook, Tumblr]
+    answer: 2
+    difficulty: medium
+
+  - question: "Which app, shut down in 2017, was famous for six-second looping videos?"
+    choices: [Vine, Periscope, Dubsmash, Meerkat]
+    answer: 0
+    difficulty: medium
+
+  - question: "At which institution was the Mosaic web browser developed in 1993?"
+    choices: [MIT, "University of Illinois", CERN, "Stanford University"]
+    answer: 1
+    difficulty: hard
+    source: https://en.wikipedia.org/wiki/Mosaic_(web_browser)
+
+  - question: "Which 1988 worm, written by a Cornell graduate student, infected a large share of the early Internet?"
+    choices: [ILOVEYOU, "Morris Worm", Melissa, "Code Red"]
+    answer: 1
+    difficulty: hard
+    source: https://en.wikipedia.org/wiki/Morris_worm
+
+  - question: "Which 2014 security flaw in the OpenSSL library exposed memory from affected servers?"
+    choices: [Shellshock, Spectre, Heartbleed, Log4Shell]
+    answer: 2
+    difficulty: hard
+    source: https://en.wikipedia.org/wiki/Heartbleed
+
+  - question: "What does MOOC stand for?"
+    choices: ["Massive Online Open Course", "Multi Operator Online Content", "Mobile Open Office Client", "Massive Official Online Campus"]
+    answer: 0
+    difficulty: medium
+
+  - question: "Which 2007 video of a cat at a keyboard became a famous meme?"
+    choices: ["Nyan Cat", "Grumpy Cat", "Lil Bub", "Keyboard Cat"]
+    answer: 3
+    difficulty: easy
+
+  - question: "Which Shiba Inu picture, spread from 2013 with colourful comic-style captions, became a famous meme?"
+    choices: [Akita, Corgi, Doge, Husky]
+    answer: 2
+    difficulty: medium
+
+  - question: "The 2014 Ice Bucket Challenge raised money for research into which disease?"
+    choices: ["Parkinson's disease", "Multiple sclerosis", "Huntington's disease", "ALS"]
+    answer: 3
+    difficulty: medium
+    source: https://en.wikipedia.org/wiki/Ice_Bucket_Challenge
+
+  - question: "In which year did Google acquire Android?"
+    choices: ["2003", "2005", "2007", "2009"]
+    answer: 1
+    difficulty: medium
+
+  - question: "Who founded the Chinese e-commerce giant Alibaba in 1999?"
+    choices: ["Jack Ma", "Robin Li", "Pony Ma", "Lei Jun"]
+    answer: 0
+    difficulty: hard
+
+  - question: "Which streaming music service was founded in Sweden in 2006?"
+    choices: [Deezer, Tidal, Spotify, SoundCloud]
+    answer: 2
+    difficulty: easy
+    source: https://en.wikipedia.org/wiki/Spotify
+
+  - question: "Which company released the Internet Explorer browser in 1995?"
+    choices: [Netscape, Mozilla, Opera, Microsoft]
+    answer: 3
+    difficulty: medium

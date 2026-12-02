@@ -1,0 +1,112 @@
+theme: pop-culture
+lang: en
+time_per_question: 20
+questions:
+  - question: "What is the name of SpongeBob SquarePants' pet snail?"
+    choices: ["Gary", "Larry", "Pearl", "Sheldon"]
+    answer: 0
+    difficulty: easy
+
+  - question: "Which cartoon Great Dane solves mysteries with the Mystery Inc. gang?"
+    choices: ["Astro", "Scooby-Doo", "Odie", "Snoopy"]
+    answer: 1
+    difficulty: easy
+
+  - question: "Which Looney Tunes character says 'Eh, what's up, Doc?'"
+    choices: ["Daffy Duck", "Porky Pig", "Bugs Bunny", "Tweety"]
+    answer: 2
+    difficulty: easy
+
+  - question: "Which cartoon bear steals picnic baskets from Jellystone Park?"
+    choices: ["Baloo", "Paddington", "Winnie the Pooh", "Yogi Bear"]
+    answer: 3
+    difficulty: medium
+
+  - question: "Which British sitcom is set in a seaside hotel run by Basil and Sybil Fawlty?"
+    choices: ["Fawlty Towers", "Only Fools and Horses", "Blackadder", "Porridge"]
+    answer: 0
+    difficulty: medium
+    explanation: "Written by John Cleese and Connie Booth, the series aired on the BBC in 1975 and 1979."
+    source: https://en.wikipedia.org/wiki/Fawlty_Towers
+
+  - question: "In Parks and Recreation, what is Leslie Knope's job?"
+    choices: ["Journalist", "Deputy director of the Parks Department", "Nurse", "Teacher"]
+    answer: 1
+    difficulty: medium
+    explanation: "Leslie works for the parks department of the fictional town of Pawnee, Indiana."
+
+  - question: "In which US state is the fictional town of Twin Peaks located?"
+    choices: ["Oregon", "Montana", "Washington", "Idaho"]
+    answer: 2
+    difficulty: medium
+    explanation: "The series was created by David Lynch and Mark Frost."
+    source: https://en.wikipedia.org/wiki/Twin_Peaks
+
+  - question: "Which app limited videos to six seconds and shut down in early 2017?"
+    choices: ["Periscope", "Tumblr", "Snapchat", "Vine"]
+    answer: 3
+    difficulty: hard
+
+  - question: "Which toy company makes Hot Wheels die-cast cars?"
+    choices: ["Mattel", "Hasbro", "Tomy", "Fisher-Price"]
+    answer: 0
+    difficulty: easy
+
+  - question: "Who leads the Autobots in Transformers?"
+    choices: ["Megatron", "Optimus Prime", "Bumblebee", "Starscream"]
+    answer: 1
+    difficulty: easy
+
+  - question: "Bruce Wayne is the secret identity of which superhero?"
+    choices: ["Green Lantern", "Flash", "Batman", "Aquaman"]
+    answer: 2
+    difficulty: easy
+
+  - question: "Which alien species does Mr. Spock belong to in Star Trek?"
+    choices: ["Klingon", "Romulan", "Ferengi", "Vulcan"]
+    answer: 3
+    difficulty: medium
+
+  - question: "Which publisher created Superman and Batman?"
+    choices: ["DC Comics", "Marvel Comics", "Dark Horse", "Image Comics"]
+    answer: 0
+    difficulty: medium
+
+  - question: "Who created the Peanuts comic strip?"
+    choices: ["Jim Davis", "Charles M. Schulz", "Bill Watterson", "Gary Larson"]
+    answer: 1
+    difficulty: hard
+    source: https://en.wikipedia.org/wiki/Peanuts
+
+  - question: "In what year did The Simpsons first air as a half-hour series?"
+    choices: ["1987", "1991", "1989", "1993"]
+    answer: 2
+    difficulty: hard
+    explanation: "The series grew out of short sketches on The Tracey Ullman Show, first broadcast in 1987."
+
+  - question: "What is the name of Homer Simpson's favorite beer?"
+    choices: ["Slurm", "Carling", "Stroh's", "Duff"]
+    answer: 3
+    difficulty: medium
+
+  - question: "What is the name of the Doctor's home planet in Doctor Who?"
+    choices: ["Gallifrey", "Skaro", "Mondas", "Trenzalore"]
+    answer: 0
+    difficulty: hard
+    source: https://en.wikipedia.org/wiki/Doctor_Who
+
+  - question: "Who created South Park?"
+    choices: ["Seth MacFarlane", "Trey Parker and Matt Stone", "Mike Judge", "Matt Groening"]
+    answer: 1
+    difficulty: medium
+    source: https://en.wikipedia.org/wiki/South_Park
+
+  - question: "Which brand's mascot is the Jolly Green Giant?"
+    choices: ["Del Monte", "Birds Eye", "Green Giant", "Chiquita"]
+    answer: 2
+    difficulty: medium
+
+  - question: "Which cereal has Toucan Sam as its mascot?"
+    choices: ["Cap'n Crunch", "Lucky Charms", "Cocoa Puffs", "Froot Loops"]
+    answer: 3
+    difficulty: medium

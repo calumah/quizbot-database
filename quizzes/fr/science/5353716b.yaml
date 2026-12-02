@@ -1,0 +1,500 @@
+theme: science
+lang: fr
+title: Sciences
+time_per_question: 20
+questions:
+
+
+  - question: "Quelle est la formule chimique de l'eau ?"
+    choices: [H2O, CO2, "O2", NaCl]
+    answer: 0
+    difficulty: easy
+    explanation: "Deux atomes d'hydrogène pour un atome d'oxygène."
+
+  - question: "Quelle planète est surnommée la planète rouge ?"
+    choices: [Vénus, Mars, Jupiter, Mercure]
+    answer: 1
+    difficulty: easy
+    explanation: "Sa couleur vient des oxydes de fer présents à sa surface."
+    source: "https://fr.wikipedia.org/wiki/Mars_(plan%C3%A8te)"
+
+  - question: "Quel organe pompe le sang dans le corps humain ?"
+    choices: [Le foie, Les poumons, Le cœur, Les reins]
+    answer: 2
+    difficulty: easy
+    explanation: "Ses contractions font circuler le sang dans les vaisseaux."
+
+  - question: "Quel gaz les plantes absorbent-elles pour la photosynthèse ?"
+    choices: [Oxygène, Azote, Hélium, Dioxyde de carbone]
+    answer: 3
+    difficulty: easy
+    explanation: "Grâce à la lumière, elles le transforment en sucres et rejettent de l'oxygène."
+
+  - question: "Quelle est la planète la plus proche du Soleil ?"
+    choices: [Mercure, Vénus, Mars, La Terre]
+    answer: 0
+    difficulty: easy
+    explanation: "Elle en fait le tour en un peu plus de 88 jours."
+
+  - question: "Qui a formulé les lois du mouvement et la loi de la gravitation universelle ?"
+    choices: [Galilée, Isaac Newton, Johannes Kepler, René Descartes]
+    answer: 1
+    difficulty: easy
+    explanation: "Il les a publiées en 1687 dans les Principia."
+    source: "https://fr.wikipedia.org/wiki/Isaac_Newton"
+
+  - question: "Quel est le plus grand océan du monde ?"
+    choices: [Atlantique, Indien, Pacifique, Arctique]
+    answer: 2
+    difficulty: easy
+    explanation: "Il couvre à lui seul environ un tiers de la surface de la Terre."
+
+  - question: "Quelle particule porte une charge électrique négative ?"
+    choices: [Le proton, Le neutron, Le photon, "L'électron"]
+    answer: 3
+    difficulty: easy
+    explanation: "Les protons sont positifs et les neutrons n'ont pas de charge."
+
+  - question: "Comment s'appelle le processus par lequel une chenille devient papillon ?"
+    choices: [La métamorphose, La mitose, La fécondation, La fossilisation]
+    answer: 0
+    difficulty: easy
+    explanation: "La chenille se transforme en chrysalide avant d'émerger en papillon adulte."
+
+  - question: "Quel instrument sert à mesurer la température ?"
+    choices: [Le baromètre, Le thermomètre, "L'hygromètre", Le sismographe]
+    answer: 1
+    difficulty: easy
+    explanation: "Le baromètre mesure la pression, l'hygromètre l'humidité de l'air."
+
+  - question: "Quel est le plus grand mammifère terrestre ?"
+    choices: [La girafe, "L'hippopotame", "L'éléphant d'Afrique", Le rhinocéros blanc]
+    answer: 2
+    difficulty: easy
+    explanation: "Un mâle adulte peut peser environ 6 tonnes."
+
+  - question: "Quel astre se trouve au centre du système solaire ?"
+    choices: [La Terre, La Lune, Jupiter, Le Soleil]
+    answer: 3
+    difficulty: easy
+    explanation: "Il représente à lui seul environ 99,8 % de la masse du système solaire."
+
+  - question: "Quelle force attire les objets vers le sol ?"
+    choices: [La gravité, La friction, La pression, "L'inertie"]
+    answer: 0
+    difficulty: easy
+    explanation: "C'est elle qui fait tomber une pomme et donne leur poids aux objets."
+
+  - question: "Combien de cavités (chambres) compte le cœur humain ?"
+    choices: ["2", "4", "3", "5"]
+    answer: 1
+    difficulty: easy
+    explanation: "Deux oreillettes et deux ventricules."
+
+  - question: "Quel est l'animal terrestre le plus rapide ?"
+    choices: [Le lion, "L'antilope", Le guépard, Le cheval]
+    answer: 2
+    difficulty: easy
+    explanation: "Il peut atteindre environ 110 km/h sur de courtes distances."
+
+  - question: "Dans quel état la matière a-t-elle une forme et un volume propres ?"
+    choices: [Liquide, Gaz, Plasma, Solide]
+    answer: 3
+    difficulty: easy
+    explanation: "Un liquide a un volume propre mais prend la forme de son récipient."
+
+  - question: "Quelle molécule porte l'information génétique ?"
+    choices: ["L'ADN", Une protéine, Le glucose, Un lipide]
+    answer: 0
+    difficulty: easy
+    explanation: "Elle est formée de quatre bases azotées : A, T, G et C."
+
+  - question: "Combien de dents compte en général un adulte ?"
+    choices: ["28", "32", "36", "40"]
+    answer: 1
+    difficulty: easy
+    explanation: "Les dents de sagesse complètent les 28 dents permanentes habituelles."
+
+  - question: "Quelle est la plus grande planète du système solaire ?"
+    choices: [Saturne, Neptune, Jupiter, Uranus]
+    answer: 2
+    difficulty: easy
+    explanation: "Elle est plus de deux fois plus massive que toutes les autres planètes réunies."
+
+  - question: "Quel organe filtre le sang et produit l'urine ?"
+    choices: [Les poumons, La rate, Le pancréas, Les reins]
+    answer: 3
+    difficulty: easy
+    explanation: "Chaque jour, ils filtrent environ 180 litres de plasma."
+
+  - question: "Comment s'appelle la couche de gaz qui entoure la Terre ?"
+    choices: ["L'atmosphère", "L'hydrosphère", La lithosphère, La biosphère]
+    answer: 0
+    difficulty: easy
+    explanation: "Elle retient la chaleur et arrête les rayons les plus énergétiques du Soleil."
+
+  - question: "Quelle est la plus petite unité du vivant ?"
+    choices: [La molécule, La cellule, "L'atome", Le tissu]
+    answer: 1
+    difficulty: easy
+    explanation: "Certains organismes, comme les bactéries, sont constitués d'une seule cellule."
+
+  - question: "Quel pigment donne aux plantes leur couleur verte ?"
+    choices: ["L'hémoglobine", La mélanine, La chlorophylle, Le carotène]
+    answer: 2
+    difficulty: easy
+    explanation: "Elle capte la lumière nécessaire à la photosynthèse."
+
+  - question: "Quel est le symbole chimique du fer ?"
+    choices: ["F", "Fr", "Ir", "Fe"]
+    answer: 3
+    difficulty: easy
+    explanation: "Son symbole vient du latin ferrum."
+
+  - question: "Quel est le symbole chimique du sodium ?"
+    choices: ["Na", "So", "S", "Sd"]
+    answer: 0
+    difficulty: medium
+    explanation: "Son symbole vient du latin natrium."
+
+  - question: "Combien de chromosomes possède une cellule humaine (hors gamètes) ?"
+    choices: ["23", "46", "48", "92"]
+    answer: 1
+    difficulty: medium
+    explanation: "Soit 23 paires, dont une paire de chromosomes sexuels."
+
+  - question: "Quel gaz est majoritaire dans l'atmosphère terrestre ?"
+    choices: [Oxygène, Argon, Azote, Dioxyde de carbone]
+    answer: 2
+    difficulty: medium
+    explanation: "Il représente environ 78 % de l'air sec."
+
+  - question: "Combien vaut environ une unité astronomique (UA) ?"
+    choices: ["15 millions de km", "1,5 milliard de km", "400 000 km", "150 millions de km"]
+    answer: 3
+    difficulty: medium
+    explanation: "C'est la distance moyenne entre la Terre et le Soleil."
+
+  - question: "Quelle forme décrit l'orbite des planètes selon les lois de Kepler ?"
+    choices: [Une ellipse, Un cercle, Une parabole, Une droite]
+    answer: 0
+    difficulty: medium
+    explanation: "Le Soleil occupe l'un des deux foyers de l'ellipse."
+
+  - question: "Quel astronome a proposé au XVIe siècle que la Terre tourne autour du Soleil ?"
+    choices: [Ptolémée, Copernic, Hipparque, Galilée]
+    answer: 1
+    difficulty: medium
+    explanation: "Il a publié son livre De revolutionibus orbium coelestium en 1543."
+    source: "https://fr.wikipedia.org/wiki/Nicolas_Copernic"
+
+  - question: "Depuis 2006, combien de planètes compte le système solaire ?"
+    choices: ["7", "9", "8", "10"]
+    answer: 2
+    difficulty: medium
+    explanation: "Pluton a été reclassée en planète naine par l'Union astronomique internationale."
+
+  - question: "Quel est le plus petit os du corps humain ?"
+    choices: [Le fémur, Le sternum, La rotule, "L'étrier"]
+    answer: 3
+    difficulty: medium
+    explanation: "Il se trouve dans l'oreille moyenne et mesure environ 3 mm."
+
+  - question: "Quel organite produit l'énergie de la cellule ?"
+    choices: [La mitochondrie, Le noyau, Le ribosome, Le lysosome]
+    answer: 0
+    difficulty: medium
+    explanation: "Elle transforme les nutriments en ATP lors de la respiration cellulaire."
+
+  - question: "Quelle est la fonction principale des globules rouges ?"
+    choices: [Combattre les infections, "Transporter l'oxygène", Coaguler le sang, Produire des hormones]
+    answer: 1
+    difficulty: medium
+    explanation: "Leur couleur vient de l'hémoglobine, qui fixe le dioxygène."
+
+  - question: "Qui a découvert la pénicilline en 1928 ?"
+    choices: [Louis Pasteur, Robert Koch, Alexander Fleming, Joseph Lister]
+    answer: 2
+    difficulty: medium
+    explanation: "Il a remarqué qu'une moisissure détruisait des bactéries dans une boîte de culture."
+    source: "https://fr.wikipedia.org/wiki/Alexander_Fleming"
+
+  - question: "Quel médecin a réalisé en 1796 le premier vaccin, contre la variole ?"
+    choices: [Louis Pasteur, Joseph Lister, Ignace Semmelweis, Edward Jenner]
+    answer: 3
+    difficulty: medium
+    explanation: "Il avait remarqué que les trayeuses ayant eu la vaccine semblaient protégées de la variole."
+    source: "https://fr.wikipedia.org/wiki/Edward_Jenner"
+
+  - question: "Combien de prix Nobel Marie Curie a-t-elle reçus ?"
+    choices: [Deux, "Un", Trois, Quatre]
+    answer: 0
+    difficulty: medium
+    explanation: "Un en physique en 1903, un en chimie en 1911."
+    source: "https://fr.wikipedia.org/wiki/Marie_Curie"
+
+  - question: "Quel scientifique a montré que la fermentation est due à des micro-organismes ?"
+    choices: [Antoine Lavoisier, Louis Pasteur, Gregor Mendel, Claude Bernard]
+    answer: 1
+    difficulty: medium
+    explanation: "Ses travaux sur la fermentation ont aussi conduit à la pasteurisation."
+    source: "https://fr.wikipedia.org/wiki/Louis_Pasteur"
+
+  - question: "Quel moine est à l'origine de la génétique grâce à ses expériences sur les petits pois ?"
+    choices: [Charles Darwin, Jean-Baptiste de Lamarck, Gregor Mendel, Georges Cuvier]
+    answer: 2
+    difficulty: medium
+    explanation: "Il a mis en évidence la transmission des caractères héréditaires au XIXe siècle."
+    source: "https://fr.wikipedia.org/wiki/Gregor_Mendel"
+
+  - question: "Quel naturaliste a publié De l'origine des espèces en 1859 ?"
+    choices: [Jean-Baptiste de Lamarck, Alfred Russel Wallace, Georges Cuvier, Charles Darwin]
+    answer: 3
+    difficulty: medium
+    explanation: "Il y expose la théorie de l'évolution par sélection naturelle."
+    source: "https://fr.wikipedia.org/wiki/Charles_Darwin"
+
+  - question: "Quel savant a découvert en 1610 les quatre plus grosses lunes de Jupiter ?"
+    choices: [Galilée, Kepler, Huygens, Hooke]
+    answer: 0
+    difficulty: medium
+    explanation: "Il les a observées grâce à sa lunette astronomique."
+
+  - question: "Quelle loi relie la tension, l'intensité et la résistance électriques ?"
+    choices: [La loi de Hooke, "La loi d'Ohm", La loi de Snell, La loi de Coulomb]
+    answer: 1
+    difficulty: medium
+    explanation: "Elle s'écrit U = R × I."
+
+  - question: "Quelle est la somme des angles d'un triangle dans le plan euclidien ?"
+    choices: ["90°", "270°", "180°", "360°"]
+    answer: 2
+    difficulty: medium
+    explanation: "Ce n'est plus vrai sur une sphère, où la somme dépasse 180°."
+
+  - question: "Quel est le plus petit nombre premier ?"
+    choices: ["0", "1", "3", "2"]
+    answer: 3
+    difficulty: medium
+    explanation: "1 n'est pas premier, et 2 est le seul nombre premier pair."
+
+  - question: "Quelle est la valeur de π arrondie à deux décimales ?"
+    choices: ["3,14", "3,12", "3,16", "3,41"]
+    answer: 0
+    difficulty: medium
+    explanation: "π vaut environ 3,14159."
+
+  - question: "Quelle galaxie spirale, visible à l'œil nu, est la plus proche de la Voie lactée ?"
+    choices: [Le Tourbillon, Andromède, Centaure A, Le Sombrero]
+    answer: 1
+    difficulty: medium
+    explanation: "Elle se trouve à environ 2,5 millions d'années-lumière."
+
+  - question: "Combien de temps met la lumière du Soleil pour atteindre la Terre ?"
+    choices: ["8 secondes", "8 heures", "8 minutes", "8 jours"]
+    answer: 2
+    difficulty: medium
+    explanation: "Environ 500 secondes à la vitesse de la lumière."
+
+  - question: "Comment s'appelle le flux de particules émises en continu par le Soleil ?"
+    choices: [La marée, La foudre, Le gel, Le vent solaire]
+    answer: 3
+    difficulty: medium
+    explanation: "Il est à l'origine des aurores polaires lorsqu'il interagit avec l'atmosphère."
+
+  - question: "Quel phénomène explique le déplacement des continents ?"
+    choices: [La tectonique des plaques, Les marées, "L'érosion éolienne", La sédimentation]
+    answer: 0
+    difficulty: medium
+    explanation: "La lithosphère est découpée en plaques qui se déplacent sur l'asthénosphère."
+
+  - question: "Quelle vitamine la peau produit-elle sous l'effet des UV ?"
+    choices: [La vitamine A, La vitamine D, La vitamine C, La vitamine K]
+    answer: 1
+    difficulty: medium
+    explanation: "Elle est synthétisée à partir du cholestérol par les rayons UVB."
+
+  - question: "Quel est le plus long os du corps humain ?"
+    choices: ["L'humérus", Le tibia, Le fémur, Le radius]
+    answer: 2
+    difficulty: medium
+    explanation: "Il se trouve dans la cuisse."
+
+  - question: "Quelle hormone, produite par le pancréas, régule la glycémie ?"
+    choices: ["L'adrénaline", La thyroxine, Le cortisol, "L'insuline"]
+    answer: 3
+    difficulty: medium
+    explanation: "Elle permet aux cellules de capter le glucose présent dans le sang."
+
+  - question: "Quel groupe sanguin est qualifié de « receveur universel » ?"
+    choices: [AB positif, O négatif, A positif, B négatif]
+    answer: 0
+    difficulty: medium
+    explanation: "Le donneur O négatif, lui, est dit « donneur universel »."
+
+  - question: "Quel chimiste russe a publié le premier tableau périodique des éléments en 1869 ?"
+    choices: [Lothar Meyer, Dmitri Mendeleïev, John Dalton, Antoine Lavoisier]
+    answer: 1
+    difficulty: medium
+    explanation: "Il a laissé des cases vides pour des éléments qui n'étaient pas encore découverts."
+
+  - question: "Quel acide est présent dans le vinaigre ?"
+    choices: [Acide citrique, Acide chlorhydrique, Acide acétique, Acide sulfurique]
+    answer: 2
+    difficulty: medium
+    explanation: "Son nom officiel est acide éthanoïque."
+
+  - question: "Quelle est l'unité de mesure de la fréquence ?"
+    choices: [Le becquerel, Le tesla, Le henry, Le hertz]
+    answer: 3
+    difficulty: medium
+    explanation: "Un hertz correspond à un cycle par seconde."
+
+  - question: "Quelle est l'unité de mesure de l'intensité électrique ?"
+    choices: ["L'ampère", Le volt, "L'ohm", Le watt]
+    answer: 0
+    difficulty: medium
+    explanation: "Elle porte le nom du physicien André-Marie Ampère."
+
+  - question: "Quelle est l'unité de pression du Système international ?"
+    choices: [Le bar, Le pascal, Le newton, "L'atmosphère"]
+    answer: 1
+    difficulty: medium
+    explanation: "Un pascal équivaut à un newton par mètre carré."
+
+  - question: "Quelle est la vitesse de la lumière dans le vide, environ ?"
+    choices: ["30 000 km/s", "3 000 km/s", "300 000 km/s", "3 000 000 km/s"]
+    answer: 2
+    difficulty: medium
+    explanation: "Elle est exactement de 299 792,458 km/s."
+
+  - question: "Quelle est la plus petite particule de lumière ?"
+    choices: [Le quark, Le boson, Le lepton, Le photon]
+    answer: 3
+    difficulty: medium
+    explanation: "Un photon transporte une énergie proportionnelle à sa fréquence."
+
+  - question: "Qui a prouvé le dernier théorème de Fermat ?"
+    choices: [Andrew Wiles, Grigori Perelman, Terence Tao, Henri Poincaré]
+    answer: 0
+    difficulty: hard
+    explanation: "Sa démonstration a été publiée en 1995, après plusieurs années de travail."
+    source: "https://fr.wikipedia.org/wiki/Andrew_Wiles"
+
+  - question: "Comment s'appelle le nombre 1 suivi de 100 zéros ?"
+    choices: [Le milliard, Le googol, Le million, Le googolplex]
+    answer: 1
+    difficulty: hard
+    explanation: "Le googolplex vaut 10 élevé à la puissance googol."
+
+  - question: "Quelle constante relie l'énergie d'un photon à sa fréquence ?"
+    choices: [La constante de Boltzmann, "La constante d'Avogadro", La constante de Planck, La constante de Hubble]
+    answer: 2
+    difficulty: hard
+    explanation: "Elle vaut environ 6,63 × 10^-34 joule-seconde."
+
+  - question: "Quelle planète a l'axe de rotation le plus incliné du système solaire ?"
+    choices: [Saturne, Mars, Neptune, Uranus]
+    answer: 3
+    difficulty: hard
+    explanation: "Son axe est incliné d'environ 98 degrés, ce qui la fait rouler sur son orbite."
+
+  - question: "Quelle est la profondeur approximative de la fosse des Mariannes ?"
+    choices: ["11 000 m", "1 100 m", "110 000 m", "1 100 km"]
+    answer: 0
+    difficulty: hard
+    explanation: "Son point le plus profond, le Challenger Deep, dépasse les 10 900 mètres."
+
+  - question: "Quelle roche constitue l'essentiel de la croûte océanique ?"
+    choices: [Le granite, Le basalte, Le calcaire, Le gneiss]
+    answer: 1
+    difficulty: hard
+    explanation: "Elle se forme quand le magma refroidit rapidement au niveau des dorsales."
+
+  - question: "Quel processus de division cellulaire produit les gamètes ?"
+    choices: [La mitose, La fécondation, La méiose, La réplication]
+    answer: 2
+    difficulty: hard
+    explanation: "Elle divise par deux le nombre de chromosomes."
+
+  - question: "Quel type de cellule produit des anticorps ?"
+    choices: [Les globules rouges, Les plaquettes, Les neurones, Les lymphocytes B]
+    answer: 3
+    difficulty: hard
+    explanation: "Ils se différencient en plasmocytes, qui sécrètent les anticorps."
+
+  - question: "Qui a découvert en 1882 le bacille responsable de la tuberculose ?"
+    choices: [Robert Koch, Louis Pasteur, Alexander Fleming, Paul Ehrlich]
+    answer: 0
+    difficulty: hard
+    explanation: "Il a aussi formulé les postulats qui portent son nom."
+    source: "https://fr.wikipedia.org/wiki/Robert_Koch"
+
+  - question: "Quel médecin hongrois a préconisé le lavage des mains pour prévenir la fièvre puerpérale ?"
+    choices: [Joseph Lister, Ignace Semmelweis, Florence Nightingale, Hippocrate]
+    answer: 1
+    difficulty: hard
+    explanation: "Ses recommandations, au XIXe siècle, ont précédé l'antisepsie moderne."
+
+  - question: "Quel gaz rare est le plus abondant dans l'atmosphère terrestre ?"
+    choices: ["L'hélium", Le néon, "L'argon", Le krypton]
+    answer: 2
+    difficulty: hard
+    explanation: "Il représente environ 0,93 % de l'air."
+
+  - question: "Quel métal conduit le mieux l'électricité à température ambiante ?"
+    choices: [Le cuivre, "L'or", "L'aluminium", "L'argent"]
+    answer: 3
+    difficulty: hard
+    explanation: "Le cuivre est pourtant plus utilisé dans les câbles, car il est bien moins cher."
+
+  - question: "Quel est le symbole chimique du potassium ?"
+    choices: ["K", "P", "Po", "Pt"]
+    answer: 0
+    difficulty: hard
+    explanation: "Son symbole vient du latin kalium."
+
+  - question: "Quelle est la vitesse approximative du son dans l'air à 20 °C ?"
+    choices: ["34 m/s", "340 m/s", "3 400 m/s", "34 000 m/s"]
+    answer: 1
+    difficulty: hard
+    explanation: "Elle vaut environ 343 m/s, soit plus de 1 200 km/h."
+
+  - question: "Quelle loi décrit la relation entre la pression et le volume d'un gaz à température constante ?"
+    choices: [La loi de Charles, La loi de Gay-Lussac, La loi de Boyle-Mariotte, "La loi d'Avogadro"]
+    answer: 2
+    difficulty: hard
+    explanation: "Pression et volume d'un gaz sont inversement proportionnels."
+
+  - question: "Quel scientifique a découvert le neutron en 1932 ?"
+    choices: [Ernest Rutherford, Niels Bohr, J. J. Thomson, James Chadwick]
+    answer: 3
+    difficulty: hard
+    explanation: "Il a reçu le prix Nobel de physique en 1935 pour cette découverte."
+    source: "https://fr.wikipedia.org/wiki/James_Chadwick"
+
+  - question: "Qui a découvert la radioactivité naturelle en 1896 ?"
+    choices: [Henri Becquerel, Pierre Curie, Wilhelm Röntgen, Ernest Rutherford]
+    answer: 0
+    difficulty: hard
+    explanation: "Il l'a observée avec des sels d'uranium."
+    source: "https://fr.wikipedia.org/wiki/Henri_Becquerel"
+
+  - question: "Quelle maladie a été déclarée éradiquée dans le monde en 1980 ?"
+    choices: [La poliomyélite, La variole, La rougeole, La tuberculose]
+    answer: 1
+    difficulty: hard
+    explanation: "C'est la seule maladie humaine éradiquée à ce jour."
+
+  - question: "Quel élément a pour numéro atomique 79 ?"
+    choices: ["L'argent", Le platine, "L'or", Le mercure]
+    answer: 2
+    difficulty: hard
+    explanation: "Son symbole chimique est Au, du latin aurum."
+
+  - question: "Quelle particule, découverte au CERN en 2012, explique l'origine de la masse des autres ?"
+    choices: [Le graviton, Le gluon, Le muon, Le boson de Higgs]
+    answer: 3
+    difficulty: hard
+    explanation: "Elle est liée au champ de Higgs, qui donne leur masse à certaines particules."
+

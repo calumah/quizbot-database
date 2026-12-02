@@ -1,0 +1,145 @@
+theme: history
+lang: en
+title: History
+time_per_question: 20
+questions:
+
+  - question: "Who was the first president of the United States?"
+    choices: ["Thomas Jefferson", "George Washington", "John Adams", "James Madison"]
+    answer: 1
+    difficulty: easy
+    explanation: "He was elected unanimously by the electors in 1789."
+    source: https://en.wikipedia.org/wiki/George_Washington
+
+  - question: "Which ship sank on its maiden voyage in April 1912?"
+    choices: ["Lusitania", "Britannic", "Titanic", "Bismarck"]
+    answer: 2
+    difficulty: easy
+    explanation: "It struck an iceberg in the North Atlantic, and over 1,500 people died."
+    source: https://en.wikipedia.org/wiki/RMS_Titanic
+
+  - question: "Which country hosted the 2008 Summer Olympics?"
+    choices: ["China", "Japan", "Greece", "Brazil"]
+    answer: 0
+    difficulty: easy
+    explanation: "The Games were held in Beijing."
+    source: https://en.wikipedia.org/wiki/2008_Summer_Olympics
+
+  - question: "Who was the first person to walk on the Moon, in July 1969?"
+    choices: ["Yuri Gagarin", "Neil Armstrong", "John Glenn", "Alan Shepard"]
+    answer: 1
+    difficulty: easy
+    explanation: "Buzz Aldrin followed him onto the lunar surface about twenty minutes later."
+    source: https://en.wikipedia.org/wiki/Apollo_11
+
+  - question: "In which year did the September 11 attacks take place?"
+    choices: ["1998", "2001", "2003", "2006"]
+    answer: 1
+    difficulty: easy
+    explanation: "The attacks destroyed the World Trade Center in New York."
+    source: https://en.wikipedia.org/wiki/September_11_attacks
+
+  - question: "Which English king was forced to seal the Magna Carta in 1215?"
+    choices: ["King John", "Richard I", "Henry III", "Edward I"]
+    answer: 0
+    difficulty: medium
+    explanation: "The charter limited the power of the Crown and is a cornerstone of English liberties."
+    source: https://en.wikipedia.org/wiki/Magna_Carta
+
+  - question: "Which Russian tsar abdicated in March 1917?"
+    choices: ["Alexander III", "Peter I", "Alexander II", "Nicholas II"]
+    answer: 3
+    difficulty: medium
+    explanation: "His abdication ended three centuries of Romanov rule."
+    source: https://en.wikipedia.org/wiki/Nicholas_II_of_Russia
+
+  - question: "In which year did the Black Death first reach Europe?"
+    choices: ["1215", "1453", "1492", "1347"]
+    answer: 3
+    difficulty: medium
+    explanation: "It arrived by ship at Messina, in Sicily."
+    source: https://en.wikipedia.org/wiki/Black_Death
+
+  - question: "Which Mughal emperor commissioned the Taj Mahal as a tomb for his wife Mumtaz Mahal?"
+    choices: ["Akbar", "Babur", "Shah Jahan", "Aurangzeb"]
+    answer: 2
+    difficulty: medium
+    explanation: "Construction of the mausoleum in Agra began around 1632."
+    source: https://en.wikipedia.org/wiki/Taj_Mahal
+
+  - question: "Which empire did Hernán Cortés conquer between 1519 and 1521?"
+    choices: ["Inca Empire", "Maya civilization", "Aztec Empire", "Toltec Empire"]
+    answer: 2
+    difficulty: medium
+    explanation: "He took Tenochtitlan, on the site of present-day Mexico City."
+    source: https://en.wikipedia.org/wiki/Fall_of_Tenochtitlan
+
+  - question: "In which year did Bangladesh gain independence from Pakistan?"
+    choices: ["1971", "1947", "1965", "1975"]
+    answer: 0
+    difficulty: medium
+    explanation: "Independence followed the Bangladesh Liberation War of 1971."
+    source: https://en.wikipedia.org/wiki/Bangladesh_Liberation_War
+
+  - question: "Which U.S. president issued the Emancipation Proclamation in 1863?"
+    choices: ["Abraham Lincoln", "Ulysses S. Grant", "Andrew Johnson", "Jefferson Davis"]
+    answer: 0
+    difficulty: easy
+    explanation: "It declared enslaved people in Confederate-held territory to be free."
+    source: https://en.wikipedia.org/wiki/Emancipation_Proclamation
+
+  - question: "Which Ottoman sultan conquered Constantinople in 1453?"
+    choices: ["Suleiman I", "Mehmed II", "Selim I", "Murad II"]
+    answer: 1
+    difficulty: medium
+    explanation: "He was 21 years old when the city fell."
+    source: https://en.wikipedia.org/wiki/Mehmed_II
+
+  - question: "In which year was the Soviet Union dissolved?"
+    choices: ["1985", "1989", "1993", "1991"]
+    answer: 3
+    difficulty: medium
+    explanation: "It was officially dissolved on 26 December 1991."
+    source: https://en.wikipedia.org/wiki/Dissolution_of_the_Soviet_Union
+
+  - question: "Which territory did King Leopold II of Belgium rule as his personal possession from 1885?"
+    choices: ["Angola", "Mozambique", "Congo Free State", "Nigeria"]
+    answer: 2
+    difficulty: medium
+    explanation: "Its brutal rubber economy caused an international outcry."
+    source: https://en.wikipedia.org/wiki/Congo_Free_State
+
+  - question: "In which year did the Peace of Westphalia end the Thirty Years' War?"
+    choices: ["1618", "1659", "1714", "1648"]
+    answer: 3
+    difficulty: hard
+    explanation: "It also recognised the independence of the Dutch Republic."
+    source: https://en.wikipedia.org/wiki/Peace_of_Westphalia
+
+  - question: "Which 1919 treaty imposed peace terms on Germany after World War I?"
+    choices: ["Treaty of Trianon", "Treaty of Versailles", "Treaty of Sèvres", "Treaty of Rapallo"]
+    answer: 1
+    difficulty: hard
+    explanation: "It was signed in the Hall of Mirrors at the Palace of Versailles on 28 June 1919."
+    source: https://en.wikipedia.org/wiki/Treaty_of_Versailles
+
+  - question: "Which shogunate was overthrown in the Meiji Restoration of 1868?"
+    choices: ["Tokugawa shogunate", "Ashikaga shogunate", "Minamoto shogunate", "Hōjō regency"]
+    answer: 0
+    difficulty: hard
+    explanation: "It had ruled Japan since 1603."
+    source: https://en.wikipedia.org/wiki/Tokugawa_shogunate
+
+  - question: "Which Germanic king deposed the last Western Roman emperor in 476?"
+    choices: ["Alaric", "Theodoric", "Odoacer", "Clovis"]
+    answer: 2
+    difficulty: hard
+    explanation: "He sent the imperial regalia to Constantinople and ruled Italy."
+    source: https://en.wikipedia.org/wiki/Odoacer
+
+  - question: "Which treaty ended the Seven Years' War in 1763 and gave Britain Canada?"
+    choices: ["Treaty of Utrecht", "Treaty of Ghent", "Treaty of Vienna", "Treaty of Paris"]
+    answer: 3
+    difficulty: hard
+    explanation: "France ceded Canada and the territory east of the Mississippi to Britain."
+    source: https://en.wikipedia.org/wiki/Treaty_of_Paris_(1763)

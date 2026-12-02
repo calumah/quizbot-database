@@ -1,0 +1,409 @@
+theme: literature
+lang: fr
+time_per_question: 20
+questions:
+  - question: Qui est l'auteur traditionnel de l'« Iliade » et de l'« Odyssée » ?
+    choices: [Homère, Hésiode, Virgile, Ovide]
+    answer: 0
+    difficulty: easy
+    explanation: "Poète grec légendaire, placé par la tradition vers le VIIIe siècle av. J.-C."
+  - question: Quel poète latin a écrit l'« Énéide » ?
+    choices: [Ovide, Virgile, Horace, Lucrèce]
+    answer: 1
+    difficulty: easy
+    explanation: "Virgile raconte le voyage d'Énée, réfugié de Troie, jusqu'en Italie."
+  - question: Dans la « Divine Comédie », quel poète antique guide Dante à travers l'Enfer ?
+    choices: [Béatrice, Saint Bernard, Virgile, Stace]
+    answer: 2
+    difficulty: hard
+    explanation: "Béatrice prend le relais au Paradis, et Saint Bernard accompagne Dante jusqu'au terme du voyage."
+  - question: Dans quelle tragédie de Sophocle un roi de Thèbes découvre-t-il qu'il a tué son père et épousé sa mère ?
+    choices: [Antigone, Électre, Médée, Œdipe roi]
+    answer: 3
+    difficulty: easy
+    explanation: "Créée au Ve siècle av. J.-C., la pièce est un modèle de tragédie grecque."
+  - question: Qui a écrit « Gargantua » et « Pantagruel » ?
+    choices: [Rabelais, Montaigne, Ronsard, Marot]
+    answer: 0
+    difficulty: easy
+    explanation: "Médecin et humaniste, Rabelais publie ses géants dans la première moitié du XVIe siècle."
+  - question: Quel auteur a publié les « Essais », à partir de 1580 ?
+    choices: [Pascal, Montaigne, La Boétie, Montesquieu]
+    answer: 1
+    difficulty: medium
+    explanation: "Montaigne y pratique l'examen de soi-même ; « essai » signifie « tentative »."
+  - question: Qui a écrit « Le Misanthrope », « Tartuffe » et « L'Avare » ?
+    choices: [Racine, Corneille, Molière, Marivaux]
+    answer: 2
+    difficulty: easy
+    explanation: "Molière, comédien et auteur du XVIIe siècle, est le maître de la comédie classique française."
+  - question: Quelle tragédie de Racine met en scène la rivalité entre Néron et Britannicus ?
+    choices: [Bérénice, Mithridate, Iphigénie, Britannicus]
+    answer: 3
+    difficulty: hard
+    explanation: "Racine y montre la naissance de la cruauté de Néron ; la pièce date de 1669."
+  - question: Dans quelle pièce de Corneille Rodrigue tue-t-il le père de Chimène, qu'il aime ?
+    choices: [Le Cid, Horace, Cinna, Polyeucte]
+    answer: 0
+    difficulty: medium
+    explanation: "« Le Cid » (1637) déclenche une vive polémique, la « querelle du Cid »."
+    source: https://fr.wikipedia.org/wiki/Le_Cid
+  - question: Dans « Le Corbeau et le Renard » de La Fontaine, que tient le corbeau dans son bec ?
+    choices: [Un morceau de viande, Un fromage, Une pomme, Un ver]
+    answer: 1
+    difficulty: easy
+    explanation: "La Fontaine reprend une fable antique et la transpose dans ses « Fables »."
+  - question: Quel philosophe des Lumières a écrit « Candide » (1759) ?
+    choices: [Rousseau, Diderot, Voltaire, "d'Alembert"]
+    answer: 2
+    difficulty: easy
+    explanation: "Voltaire ridiculise l'optimisme de Pangloss, caricature de Leibniz."
+  - question: Quel roman, publié anonymement en 1678, est considéré comme le premier roman psychologique français ?
+    choices: [Manon Lescaut, Les Lettres persanes, Clarisse Harlowe, La Princesse de Clèves]
+    answer: 3
+    difficulty: hard
+    explanation: "Madame de La Fayette y raconte un amour impossible à la cour d'Henri II."
+  - question: Quel roman épistolaire de Rousseau, publié en 1761, raconte l'amour de Saint-Preux et de Julie ?
+    choices: [Julie ou la Nouvelle Héloïse, Émile, Les Confessions, Le Contrat social]
+    answer: 0
+    difficulty: hard
+    explanation: "Ce best-seller du XVIIIe siècle reprend la légende d'Abélard et Héloïse."
+  - question: Quel poète du XVe siècle a écrit la « Ballade des pendus » ?
+    choices: ["Charles d'Orléans", François Villon, Clément Marot, Christine de Pizan]
+    answer: 1
+    difficulty: medium
+    explanation: "Villon, lui-même menacé de la potence, y fait parler des condamnés."
+  - question: Dans la « Chanson de Roland », quel neveu de Charlemagne sonne de son olifant à Roncevaux ?
+    choices: [Ganelon, Olivier, Roland, Turpin]
+    answer: 2
+    difficulty: easy
+    explanation: "Roland refuse longtemps de sonner du cor, par orgueil, avant de le faire à Roncevaux."
+  - question: Dans l'« Odyssée », combien d'années Ulysse met-il à rentrer à Ithaque après la guerre de Troie ?
+    choices: [Un an, Trois ans, Cinq ans, Dix ans]
+    answer: 3
+    difficulty: medium
+    explanation: "Dix ans de guerre à Troie, puis dix ans d'errance avant le retour."
+  - question: Quel conteur a publié « Les Contes de ma mère l'Oye » en 1697 ?
+    choices: [Charles Perrault, "Madame d'Aulnoy", Madame Leprince de Beaumont, Jean de La Fontaine]
+    answer: 0
+    difficulty: hard
+    explanation: "Il y réunit notamment « Cendrillon », « Le Petit Chaperon rouge » et « La Belle au bois dormant »."
+  - question: Quelle pièce Molière jouait-il quand il fut pris d'un malaise fatal, en 1673 ?
+    choices: [Le Tartuffe, Le Malade imaginaire, Dom Juan, "L'Avare"]
+    answer: 1
+    difficulty: medium
+    explanation: "Molière, qui joue le rôle d'Argan, meurt peu après la quatrième représentation."
+  - question: Comment s'appelle le bourgeois qui veut devenir gentilhomme dans la comédie-ballet de Molière ?
+    choices: [Monsieur Dandin, Monsieur Argan, Monsieur Jourdain, Monsieur Harpagon]
+    answer: 2
+    difficulty: easy
+    explanation: "« Le Bourgeois gentilhomme » (1670) se moque de M. Jourdain, qui prend des leçons de danse et de philosophie."
+  - question: Quel écrivain a créé le forçat Jean Valjean ?
+    choices: [Émile Zola, Eugène Sue, Alexandre Dumas, Victor Hugo]
+    answer: 3
+    difficulty: easy
+    explanation: "Jean Valjean est le héros des « Misérables », publiés en 1862."
+  - question: Quel recueil de Victor Hugo, paru en 1856, contient le poème « Demain, dès l'aube… » ?
+    choices: [Les Contemplations, Les Orientales, Les Châtiments, La Légende des siècles]
+    answer: 0
+    difficulty: hard
+    explanation: "Hugo y pleure sa fille Léopoldine, morte noyée en 1843."
+  - question: Quel romancier a écrit « Le Rouge et le Noir » (1830) ?
+    choices: [Balzac, Stendhal, Flaubert, Mérimée]
+    answer: 1
+    difficulty: easy
+    explanation: "Stendhal, de son vrai nom Henri Beyle, publie ce roman en 1830."
+    source: https://fr.wikipedia.org/wiki/Le_Rouge_et_le_Noir
+  - question: Quel est le nom du héros du « Rouge et le Noir » ?
+    choices: [Fabrice del Dongo, Lucien de Rubempré, Julien Sorel, Frédéric Moreau]
+    answer: 2
+    difficulty: medium
+    explanation: "Fils de charpentier, Julien Sorel veut s'élever dans la société de la Restauration."
+  - question: Quel roman de Flaubert a valu à son auteur un procès pour outrage à la morale publique et religieuse ?
+    choices: ["L'Éducation sentimentale", Bouvard et Pécuchet, Salammbô, Madame Bovary]
+    answer: 3
+    difficulty: easy
+    explanation: "Flaubert est acquitté en 1857, après le procès de « Madame Bovary »."
+    source: https://fr.wikipedia.org/wiki/Madame_Bovary
+  - question: Qui a écrit « Vingt mille lieues sous les mers » ?
+    choices: [Jules Verne, Hector Malot, Gustave Aimard, Maurice Leblanc]
+    answer: 0
+    difficulty: easy
+    explanation: "Le roman suit le capitaine Nemo à bord du sous-marin Nautilus."
+  - question: Quel poète a publié « Les Fleurs du mal » en 1857 ?
+    choices: [Paul Verlaine, Charles Baudelaire, Arthur Rimbaud, Stéphane Mallarmé]
+    answer: 1
+    difficulty: easy
+    explanation: "Six poèmes sont condamnés pour outrage à la morale et retirés du recueil."
+  - question: Quel poète a écrit « Le Bateau ivre » pendant son adolescence ?
+    choices: [Lautréamont, Gérard de Nerval, Arthur Rimbaud, Guillaume Apollinaire]
+    answer: 2
+    difficulty: medium
+    explanation: "Rimbaud compose ce long poème en 1871, avant ses dix-huit ans."
+  - question: Quel poète a écrit « Les sanglots longs des violons de l'automne » ?
+    choices: [Alfred de Musset, Alfred de Vigny, Victor Hugo, Paul Verlaine]
+    answer: 3
+    difficulty: medium
+    explanation: "Ce vers ouvre « Chanson d'automne », dans les « Poèmes saturniens » (1866)."
+  - question: Quel recueil de Rimbaud, écrit en 1873, raconte une descente aux enfers ?
+    choices: [Une saison en enfer, Illuminations, Les Chants de Maldoror, Cahier de Douai]
+    answer: 0
+    difficulty: hard
+    explanation: "Rimbaud y règle ses comptes avec sa vie passée, l'année de sa rupture avec Verlaine."
+  - question: Quel poète a écrit « Un coup de dés jamais n'abolira le hasard » ?
+    choices: [Paul Verlaine, Stéphane Mallarmé, Arthur Rimbaud, Tristan Corbière]
+    answer: 1
+    difficulty: hard
+    explanation: "Ce poème, publié en 1897, dispose les mots librement sur la page."
+  - question: Quel poète a écrit l'« Art poétique » qui commence par « De la musique avant toute chose » ?
+    choices: [Charles Baudelaire, Stéphane Mallarmé, Paul Verlaine, Arthur Rimbaud]
+    answer: 2
+    difficulty: hard
+    explanation: "Écrit en 1874, ce manifeste poétique paraît dans « Jadis et naguère » en 1884."
+  - question: Quel poète romantique a écrit « Sylvie » et « Les Chimères » ?
+    choices: [Alfred de Vigny, Théophile Gautier, Lamartine, Gérard de Nerval]
+    answer: 3
+    difficulty: medium
+    explanation: "« Les Chimères » (1854) est un sommet de la poésie du rêve et du souvenir."
+  - question: Quel est le nom du capitaine du Nautilus ?
+    choices: [Nemo, Hatteras, Grant, Fogg]
+    answer: 0
+    difficulty: medium
+    explanation: "Le mystérieux capitaine Nemo, « personne » en latin, vit à l'écart des hommes."
+  - question: Dans quelle région se déroule « Germinal », roman de Zola sur la vie des mineurs ?
+    choices: [Lorraine, Nord, Bretagne, Provence]
+    answer: 1
+    difficulty: medium
+    explanation: "Zola décrit une grève de mineurs à Montsou, dans le bassin houiller du Nord."
+  - question: Combien de romans compte le cycle des « Rougon-Macquart » de Zola ?
+    choices: ["10", "15", "20", "25"]
+    answer: 2
+    difficulty: medium
+    explanation: "Zola y suit, sur plusieurs générations, la famille Rougon-Macquart sous le Second Empire."
+  - question: Quel article de Zola, publié en 1898 dans « L'Aurore », prend la défense de Dreyfus ?
+    choices: [Germinal, Nana, Thérèse Raquin, "J'accuse…!"]
+    answer: 3
+    difficulty: easy
+    explanation: "Adressé au président de la République, ce texte vaut à Zola une condamnation pour diffamation."
+  - question: Quel est le nom du personnage principal d'« Ubu roi » (1896) ?
+    choices: [Père Ubu, Monsieur Jourdain, Harpagon, Arnolphe]
+    answer: 0
+    difficulty: medium
+    explanation: "La pièce commence par le mot « Merdre » et fait scandale à sa première représentation."
+  - question: Quel jeune ambitieux, dans « Le Père Goriot », lance « À nous deux maintenant ! » face à Paris ?
+    choices: [Vautrin, Rastignac, Bianchon, Lucien de Rubempré]
+    answer: 1
+    difficulty: hard
+    explanation: "Eugène de Rastignac prononce cette phrase depuis les hauteurs du Père-Lachaise."
+  - question: Qui a écrit « Cyrano de Bergerac » (1897) ?
+    choices: [Victorien Sardou, Eugène Labiche, Edmond Rostand, Alfred de Musset]
+    answer: 2
+    difficulty: easy
+    explanation: "Le héros au grand nez prête sa plume à Christian pour séduire Roxane."
+  - question: Quel auteur est le maître du vaudeville, avec « Un fil à la patte » ?
+    choices: [Sacha Guitry, Marcel Achard, Eugène Labiche, Georges Feydeau]
+    answer: 3
+    difficulty: medium
+    explanation: "Feydeau enchaîne quiproquos et portes qui claquent dans les salons de la Belle Époque."
+  - question: Dans la trilogie marseillaise de Pagnol, quel personnage part en mer en laissant Fanny derrière lui ?
+    choices: [Marius, Panisse, Escartefigue, César]
+    answer: 0
+    difficulty: easy
+    explanation: "« Marius » (1931) ouvre la trilogie, suivie de « Fanny » et de « César »."
+  - question: Quel écrivain français a reçu le prix Nobel de littérature en 1947 ?
+    choices: [François Mauriac, André Gide, Roger Martin du Gard, Albert Camus]
+    answer: 1
+    difficulty: medium
+    explanation: "Gide, auteur des « Faux-monnayeurs », est couronné pour l'ensemble de son œuvre."
+  - question: Quel écrivain français a reçu le prix Nobel de littérature en 1921 ?
+    choices: [Romain Rolland, Paul Claudel, Anatole France, Maurice Maeterlinck]
+    answer: 2
+    difficulty: medium
+    explanation: "Anatole France, auteur du « Crime de Sylvestre Bonnard », est aussi un critique très lu."
+  - question: Quel écrivain a refusé le prix Nobel de littérature en 1964 ?
+    choices: [Albert Camus, André Malraux, François Mauriac, Jean-Paul Sartre]
+    answer: 3
+    difficulty: medium
+    explanation: "Sartre affirme refuser d'être transformé en institution."
+  - question: En quelle année paraît « Le Deuxième Sexe » de Simone de Beauvoir ?
+    choices: ["1949", "1936", "1956", "1968"]
+    answer: 0
+    difficulty: medium
+    explanation: "Ce grand essai féministe pose la formule « on ne naît pas femme : on le devient »."
+  - question: Quel roman d'André Malraux obtient le prix Goncourt en 1933 ?
+    choices: ["L'Espoir", La Condition humaine, "Les Noyers de l'Altenburg", La Voie royale]
+    answer: 1
+    difficulty: hard
+    explanation: "Le roman se déroule à Shanghai, pendant l'insurrection de 1927."
+  - question: Quel auteur a écrit « L'Écume des jours » (1947) ?
+    choices: [Raymond Queneau, Jacques Prévert, Boris Vian, Georges Perec]
+    answer: 2
+    difficulty: medium
+    explanation: "Ce roman est aussi appelé « Chloé », et Michel Gondry en tire un film en 2013."
+  - question: Quel auteur a écrit « Zazie dans le métro » (1959) ?
+    choices: [Boris Vian, Marcel Aymé, Georges Perec, Raymond Queneau]
+    answer: 3
+    difficulty: medium
+    explanation: "Louis Malle en tire un film en 1960, dans un Paris plein de jeux de langage."
+  - question: Quelle lettre est absente du roman « La Disparition » de Georges Perec ?
+    choices: [E, A, O, S]
+    answer: 0
+    difficulty: medium
+    explanation: "Écrit sans la lettre « e », le roman est un lipogramme entier."
+  - question: Quelle écrivaine a été la première femme élue à l'Académie française ?
+    choices: [Colette, Marguerite Yourcenar, Marguerite Duras, Simone Weil]
+    answer: 1
+    difficulty: medium
+    explanation: "Elle entre à l'Académie française en 1980, avec « Mémoires d'Hadrien » à son actif."
+  - question: Quel est le nom de la courtisane vieillissante, amante du jeune Chéri dans le roman de Colette ?
+    choices: [Madame Peloux, Gigi, Léa, Claudine]
+    answer: 2
+    difficulty: hard
+    explanation: "Colette publie « Chéri » en 1920, puis « La Fin de Chéri » en 1926."
+  - question: Quel roman de Jean Giono raconte les aventures d'Angelo, jeune carbonaro, pendant une épidémie de choléra ?
+    choices: [Un de Baumugnes, Que ma joie demeure, Regain, Le Hussard sur le toit]
+    answer: 3
+    difficulty: medium
+    explanation: "Publié en 1951, le roman est adapté au cinéma par Jean-Paul Rappeneau en 1995."
+  - question: Quel recueil de poèmes de Jacques Prévert paraît en 1946 ?
+    choices: [Paroles, Spectacle, Histoires, Fatras]
+    answer: 0
+    difficulty: hard
+    explanation: "Prévert y réunit des poèmes au ton simple et drôle, dont plusieurs sont devenus des chansons."
+  - question: Quel poète a publié le recueil « Alcools » en 1913 ?
+    choices: [Paul Valéry, Guillaume Apollinaire, Max Jacob, Blaise Cendrars]
+    answer: 1
+    difficulty: easy
+    explanation: "Ce recueil contient « Le Pont Mirabeau », l'un des poèmes les plus célèbres de la langue française."
+  - question: Quel poète a écrit « Le Cimetière marin » ?
+    choices: [Paul Claudel, Saint-John Perse, Paul Valéry, Paul Éluard]
+    answer: 2
+    difficulty: medium
+    explanation: "Ce poème, publié dans « Charmes » (1922), évoque le cimetière de Sète, ville natale de Valéry."
+  - question: Quel auteur a écrit « En attendant Godot » (1952) ?
+    choices: [Eugène Ionesco, Jean Genet, Arthur Adamov, Samuel Beckett]
+    answer: 3
+    difficulty: easy
+    explanation: "Irlandais, Beckett écrit cette pièce en français, dans un théâtre de l'attente."
+    source: https://fr.wikipedia.org/wiki/En_attendant_Godot
+  - question: Quelle pièce d'Eugène Ionesco montre une épidémie qui transforme les habitants d'une ville en rhinocéros ?
+    choices: [Rhinocéros, La Cantatrice chauve, Les Chaises, Le Roi se meurt]
+    answer: 0
+    difficulty: medium
+    explanation: "Représentée en 1959, la pièce dénonce le conformisme et la montée des totalitarismes."
+  - question: Quelle pièce de Sartre se termine par la réplique « L'enfer, c'est les autres » ?
+    choices: [Les Mouches, Huis clos, Les Mains sales, "Les Séquestrés d'Altona"]
+    answer: 1
+    difficulty: medium
+    explanation: "Trois personnages enfermés dans un salon pour l'éternité : l'enfer, c'est le regard d'autrui."
+  - question: Quel groupe littéraire, fondé en 1960 par Raymond Queneau et François Le Lionnais, explore les contraintes d'écriture ?
+    choices: [Le Nouveau Roman, Tel Quel, "L'Oulipo", La Pléiade]
+    answer: 2
+    difficulty: hard
+    explanation: "Son nom signifie « Ouvroir de littérature potentielle » ; le lipogramme en est un exemple."
+  - question: Qui a rédigé le premier « Manifeste du surréalisme » en 1924 ?
+    choices: [Louis Aragon, Tristan Tzara, Philippe Soupault, André Breton]
+    answer: 3
+    difficulty: medium
+    explanation: "Breton définit le surréalisme comme un « automatisme psychique pur »."
+  - question: Quel récit clandestin, publié en 1942 aux Éditions de Minuit, met en scène un officier allemand dans une maison française ?
+    choices: [Le Silence de la mer, Le Grand Meaulnes, Les Thibault, La Route des Flandres]
+    answer: 0
+    difficulty: hard
+    explanation: "Vercors fonde les Éditions de Minuit en 1941 ; ce récit devient un symbole de la Résistance."
+  - question: Quel roman de Gabrielle Roy, publié en 1945, se déroule dans le quartier populaire de Saint-Henri, à Montréal ?
+    choices: [Le Survenant, "Bonheur d'occasion", Maria Chapdelaine, Alexandre Chenevert]
+    answer: 1
+    difficulty: hard
+    explanation: "Ce roman lui vaut le prix Femina en 1947."
+  - question: Qui est l'auteur de « Maria Chapdelaine », roman qui se passe au Lac-Saint-Jean ?
+    choices: [Félix Leclerc, Ringuet, Louis Hémon, Germaine Guèvremont]
+    answer: 2
+    difficulty: medium
+    explanation: "Hémon, Français installé au Québec, meurt en 1913 avant la publication du roman en volume."
+  - question: Quelle romancière algérienne a été élue à l'Académie française en 2005 ?
+    choices: [Leïla Sebbar, Maïssa Bey, Nina Bouraoui, Assia Djebar]
+    answer: 3
+    difficulty: hard
+    explanation: "Assia Djebar est la première Maghrébine élue à l'Académie française."
+  - question: Quelle romancière belge a publié « Stupeur et tremblements » en 1999 ?
+    choices: [Amélie Nothomb, Marie NDiaye, Christine Angot, Jacqueline Harpman]
+    answer: 0
+    difficulty: medium
+    explanation: "Née à Kobe, Amélie Nothomb raconte son expérience dans une entreprise japonaise."
+  - question: Quel est le prénom du commissaire créé par Georges Simenon ?
+    choices: [Paul, Jules, Louis, Henri]
+    answer: 1
+    difficulty: easy
+    explanation: "Le commissaire Maigret apparaît pour la première fois en 1931."
+  - question: Quel écrivain français, prix Nobel de littérature en 2008, est né à Nice ?
+    choices: [Michel Tournier, Jean Rouaud, J.M.G. Le Clézio, Claude Simon]
+    answer: 2
+    difficulty: hard
+    explanation: "Longtemps installé à l'île Maurice et au Mexique, il écrit beaucoup sur l'exil."
+  - question: Quel roman de Michel Tournier réécrit le « Robinson Crusoé » de Daniel Defoe ?
+    choices: [Le Roi des Aulnes, Les Météores, "Gaspard, Melchior et Balthazar", Vendredi ou les limbes du Pacifique]
+    answer: 3
+    difficulty: hard
+    explanation: "Tournier reprend le point de vue de Vendredi, le compagnon de Robinson."
+  - question: Comment s'appelle le chien de Tintin ?
+    choices: [Milou, Rantanplan, Idéfix, Pluto]
+    answer: 0
+    difficulty: easy
+    explanation: "Milou se nomme Snowy dans les versions anglaises."
+  - question: Quel est le nom du druide du village d'Astérix ?
+    choices: [Abraracourcix, Panoramix, Assurancetourix, Cétautomatix]
+    answer: 1
+    difficulty: easy
+    explanation: "Il prépare la potion magique qui rend les Gaulois invincibles."
+  - question: Quel dessinateur a créé Lucky Luke, le cow-boy qui tire plus vite que son ombre ?
+    choices: [Uderzo, Franquin, Morris, Peyo]
+    answer: 2
+    difficulty: easy
+    explanation: "Morris, pseudonyme de Maurice de Bevere, dessine la série dès 1946."
+  - question: Quels héros britanniques sont créés par Edgar P. Jacobs ?
+    choices: [Bob Morane, Alix, Ric Hochet, Blake et Mortimer]
+    answer: 3
+    difficulty: medium
+    explanation: "Le duo apparaît en 1946 dans « Le Journal de Tintin »."
+  - question: Quel marin-aventurier, créé par Hugo Pratt, est le héros de « La Ballade de la mer salée » ?
+    choices: [Corto Maltese, Largo Winch, Michel Vaillant, Blueberry]
+    answer: 0
+    difficulty: medium
+    explanation: "Hugo Pratt publie les aventures de Corto à partir de 1967."
+    source: https://fr.wikipedia.org/wiki/Corto_Maltese
+  - question: Quel est le vrai nom de l'auteur de Tintin, Hergé ?
+    choices: [Jacques Martin, Georges Remi, René Goscinny, Joseph Gillain]
+    answer: 1
+    difficulty: medium
+    explanation: "Hergé vient des initiales de Georges Remi, R.G., prononcées à la française."
+  - question: Quel scénariste a créé Astérix avec le dessinateur Albert Uderzo ?
+    choices: [Greg, Pierre Christin, René Goscinny, Jean-Michel Charlier]
+    answer: 2
+    difficulty: medium
+    explanation: "Goscinny lance Astérix en 1959 dans le magazine « Pilote »."
+  - question: Dans quel album de Tintin le reporter part-il à la recherche de son ami Chang dans l'Himalaya ?
+    choices: [Tintin au pays des Soviets, "L'Étoile mystérieuse", Le Lotus bleu, Tintin au Tibet]
+    answer: 3
+    difficulty: medium
+    explanation: "Chang, présumé mort dans un accident d'avion, est retrouvé vivant au Tibet."
+  - question: Quel dessinateur est l'auteur de « Rubrique-à-brac » ?
+    choices: [Gotlib, Uderzo, Franquin, Mœbius]
+    answer: 0
+    difficulty: medium
+    explanation: "Gotlib y crée notamment Gai-Luron, un personnage devenu culte."
+  - question: Quel prix littéraire, fondé en 1904, est décerné par un jury entièrement féminin ?
+    choices: [Prix Renaudot, Prix Femina, Prix Interallié, Prix Médicis]
+    answer: 1
+    difficulty: hard
+    explanation: "Le prix est attribué chaque année en novembre."
+  - question: Combien de fauteuils compte l'Académie française ?
+    choices: ["30", "50", "40", "60"]
+    answer: 2
+    difficulty: easy
+    explanation: "Ses membres sont surnommés les « Immortels »."
+  - question: Quel étudiant pauvre, héros de « Crime et Châtiment », assassine une vieille usurière ?
+    choices: [Karamazov, Bazarov, Oblomov, Raskolnikov]
+    answer: 3
+    difficulty: medium
+    explanation: "Dostoïevski publie ce roman en 1866 ; son héros erre dans Saint-Pétersbourg."

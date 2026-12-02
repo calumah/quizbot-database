@@ -1,0 +1,118 @@
+theme: literature
+lang: en
+time_per_question: 20
+questions:
+  - question: Which Shakespeare play contains the soliloquy beginning "To be, or not to be"?
+    choices: [Hamlet, Macbeth, Othello, King Lear]
+    answer: 0
+    difficulty: easy
+    explanation: "The soliloquy comes in Act 3, Scene 1 of a play written around 1600."
+    source: https://en.wikipedia.org/wiki/Hamlet
+  - question: Which Charles Dickens novel begins with the line "It was the best of times, it was the worst of times"?
+    choices: [Great Expectations, A Tale of Two Cities, Bleak House, Oliver Twist]
+    answer: 1
+    difficulty: easy
+    explanation: "Set in London and Paris during the French Revolution, the novel was published in 1859."
+    source: https://en.wikipedia.org/wiki/A_Tale_of_Two_Cities
+  - question: Which English poet wrote the epic Paradise Lost, published in 1667?
+    choices: [John Donne, Edmund Spenser, John Milton, Andrew Marvell]
+    answer: 2
+    difficulty: hard
+    explanation: "Milton, blind by then, dictated the poem to amanuenses."
+  - question: In Animal Farm, which pig is driven out by Napoleon and becomes his enemy?
+    choices: [Squealer, Boxer, Old Major, Snowball]
+    answer: 3
+    difficulty: medium
+    explanation: "Snowball is widely read as a portrait of Leon Trotsky."
+    source: https://en.wikipedia.org/wiki/Animal_Farm
+  - question: Which Brontë sister wrote Wuthering Heights?
+    choices: [Emily, Anne, Charlotte, Branwell]
+    answer: 0
+    difficulty: easy
+    explanation: "Published in 1847 under the pseudonym Ellis Bell, the novel was poorly received at first."
+    source: https://en.wikipedia.org/wiki/Wuthering_Heights
+  - question: Which Hemingway novel takes its title from a line of John Donne's Devotions?
+    choices: [A Farewell to Arms, For Whom the Bell Tolls, The Sun Also Rises, The Old Man and the Sea]
+    answer: 1
+    difficulty: hard
+    explanation: "The title comes from Donne's Devotions upon Emergent Occasions, a meditation on death."
+    source: https://en.wikipedia.org/wiki/For_Whom_the_Bell_Tolls
+  - question: Which James Joyce novel follows Leopold Bloom around Dublin on 16 June 1904?
+    choices: [Dubliners, Finnegans Wake, Ulysses, A Portrait of the Artist as a Young Man]
+    answer: 2
+    difficulty: medium
+    explanation: "The day is now celebrated around the world as Bloomsday."
+    source: https://en.wikipedia.org/wiki/Ulysses_(novel)
+  - question: What is the first name of the heroine of Virginia Woolf's Mrs Dalloway?
+    choices: [Lucy, Eleanor, Dorothy, Clarissa]
+    answer: 3
+    difficulty: medium
+    explanation: "The novel follows one June day in London in 1923, as Clarissa prepares a party."
+  - question: Who wrote the 1922 poem The Waste Land?
+    choices: [T. S. Eliot, Ezra Pound, W. B. Yeats, Wallace Stevens]
+    answer: 0
+    difficulty: medium
+    explanation: "Ezra Pound, a friend of Eliot, cut the poem considerably before it was published."
+    source: https://en.wikipedia.org/wiki/The_Waste_Land
+  - question: Who wrote the poem "Do not go gentle into that good night"?
+    choices: [W. H. Auden, Dylan Thomas, Philip Larkin, Ted Hughes]
+    answer: 1
+    difficulty: medium
+    explanation: "Thomas wrote the poem in 1951 for his dying father."
+  - question: Which playwright wrote Death of a Salesman in 1949?
+    choices: [Tennessee Williams, "Eugene O'Neill", Arthur Miller, Edward Albee]
+    answer: 2
+    difficulty: easy
+    explanation: "The play follows Willy Loman, a travelling salesman whose dreams collapse."
+  - question: In which Tennessee Williams play does the faded Southern belle Blanche DuBois appear?
+    choices: [The Glass Menagerie, Cat on a Hot Tin Roof, Sweet Bird of Youth, A Streetcar Named Desire]
+    answer: 3
+    difficulty: medium
+    explanation: "Blanche's arrival at her sister Stella's New Orleans flat sets the drama in motion."
+    source: https://en.wikipedia.org/wiki/A_Streetcar_Named_Desire
+  - question: Who was the first American woman to win the Nobel Prize in Literature?
+    choices: [Pearl S. Buck, Toni Morrison, Willa Cather, Edith Wharton]
+    answer: 0
+    difficulty: hard
+    explanation: "Buck received the prize in 1938, mainly for her novels about rural China."
+    source: https://en.wikipedia.org/wiki/Pearl_S._Buck
+  - question: Which novel won the Booker Prize in 1989?
+    choices: [Possession, The Remains of the Day, "Midnight's Children", Wolf Hall]
+    answer: 1
+    difficulty: hard
+    explanation: "Kazuo Ishiguro's novel follows a butler at an English country house between the wars."
+    source: https://en.wikipedia.org/wiki/The_Remains_of_the_Day
+  - question: Who created the comic strip Peanuts?
+    choices: [Bill Watterson, Gary Larson, Charles M. Schulz, Jim Davis]
+    answer: 2
+    difficulty: easy
+    explanation: "Peanuts ran from 1950 until Schulz's death in 2000."
+    source: https://en.wikipedia.org/wiki/Peanuts
+  - question: In Calvin and Hobbes, what kind of animal is Hobbes?
+    choices: [A dog, A rabbit, A lion, A tiger]
+    answer: 3
+    difficulty: easy
+    explanation: "Only Calvin sees Hobbes as a living tiger; for everyone else he is a stuffed toy."
+    source: https://en.wikipedia.org/wiki/Calvin_and_Hobbes
+  - question: Which Ray Bradbury book is set on Mars?
+    choices: [The Martian Chronicles, Fahrenheit 451, Something Wicked This Way Comes, Dandelion Wine]
+    answer: 0
+    difficulty: medium
+    explanation: "Published in 1950, the book is a series of linked stories about human settlers on Mars."
+    source: https://en.wikipedia.org/wiki/The_Martian_Chronicles
+  - question: Which Chilean poet won the Nobel Prize in Literature in 1971?
+    choices: [Gabriela Mistral, Pablo Neruda, Octavio Paz, Vicente Huidobro]
+    answer: 1
+    difficulty: hard
+    explanation: "Gabriela Mistral, also Chilean, had won the same prize in 1945."
+  - question: Which Nigerian novelist wrote Things Fall Apart, published in 1958?
+    choices: [Wole Soyinka, Ben Okri, Chinua Achebe, "Ngũgĩ wa Thiong'o"]
+    answer: 2
+    difficulty: medium
+    explanation: "The novel depicts Igbo society confronting British colonial rule."
+    source: https://en.wikipedia.org/wiki/Things_Fall_Apart
+  - question: In Homer's Odyssey, what is the name of the one-eyed giant whom Odysseus blinds?
+    choices: [Argus, Geryon, Antaeus, Polyphemus]
+    answer: 3
+    difficulty: medium
+    explanation: "Polyphemus is a Cyclops, a son of the sea god Poseidon."

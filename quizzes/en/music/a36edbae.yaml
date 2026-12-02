@@ -1,0 +1,116 @@
+theme: music
+lang: en
+time_per_question: 20
+questions:
+  - question: "What does the musical term 'forte' mean?"
+    choices: [Loud, Soft, Fast, Slow]
+    answer: 0
+    difficulty: easy
+    explanation: "Piano means soft; forte means loud."
+
+  - question: "How many musicians play in a standard string quartet?"
+    choices: [Three, Five, Four, Six]
+    answer: 2
+    difficulty: easy
+
+  - question: "Which band released the album 'Rumours' in 1977?"
+    choices: [Eagles, Fleetwood Mac, Steely Dan, The Carpenters]
+    answer: 1
+    difficulty: medium
+    explanation: "The album sold tens of millions of copies worldwide."
+    source: https://en.wikipedia.org/wiki/Rumours_(album)
+
+  - question: "Who wrote the song 'Hallelujah', famously covered by Jeff Buckley?"
+    choices: [Joni Mitchell, Neil Young, Bryan Adams, Leonard Cohen]
+    answer: 3
+    difficulty: medium
+    explanation: "Cohen released it in 1984 on the album Various Positions."
+
+  - question: "Which band recorded 'Mr. Brightside'?"
+    choices: [The Killers, Kings of Leon, Arctic Monkeys, The Strokes]
+    answer: 0
+    difficulty: medium
+    explanation: "The song appears on the 2004 album Hot Fuss."
+
+  - question: "Which Beatles song opens with the line 'Yesterday, all my troubles seemed so far away'?"
+    choices: [Let It Be, Help!, Yesterday, Something]
+    answer: 2
+    difficulty: easy
+
+  - question: "Which Jamaican style of the late 1960s came after ska, with slower tempos and smoother vocals?"
+    choices: [Dub, Rocksteady, Dancehall, Calypso]
+    answer: 1
+    difficulty: medium
+    explanation: "It led directly to reggae."
+
+  - question: "Which record label, founded in Memphis by Sam Phillips in 1952, launched Elvis Presley?"
+    choices: [Atlantic, Stax, Chess, Sun Records]
+    answer: 3
+    difficulty: hard
+    explanation: "Elvis recorded his first single there in 1954."
+    source: https://en.wikipedia.org/wiki/Sun_Records
+
+  - question: "Which bebop trumpeter was nicknamed 'Dizzy'?"
+    choices: [Charlie Parker, Thelonious Monk, Dizzy Gillespie, Max Roach]
+    answer: 2
+    difficulty: medium
+
+  - question: "Which London band featured the brothers Ray and Dave Davies?"
+    choices: [The Hollies, The Kinks, The Zombies, The Animals]
+    answer: 1
+    difficulty: hard
+
+  - question: "Which country is the home of K-pop?"
+    choices: [South Korea, Japan, China, Thailand]
+    answer: 0
+    difficulty: easy
+
+  - question: "Which instrument family does the oboe belong to?"
+    choices: [Brass, Percussion, Strings, Woodwind]
+    answer: 3
+    difficulty: easy
+
+  - question: "Which British composer wrote the opera 'Peter Grimes', first staged in 1945?"
+    choices: [Vaughan Williams, Elgar, Britten, Delius]
+    answer: 2
+    difficulty: hard
+    explanation: "It premiered at Sadler's Wells in London."
+    source: https://en.wikipedia.org/wiki/Peter_Grimes
+
+  - question: "Which British singer released 'Rolling in the Deep' in 2010?"
+    choices: [Amy Winehouse, Adele, Duffy, Florence Welch]
+    answer: 1
+    difficulty: medium
+
+  - question: "Which singer fronts both Blur and the virtual band Gorillaz?"
+    choices: [Thom Yorke, Jarvis Cocker, Brett Anderson, Damon Albarn]
+    answer: 3
+    difficulty: medium
+
+  - question: "Which boy band released the album 'Millennium' in 1999?"
+    choices: [Backstreet Boys, "*NSYNC", Westlife, Take That]
+    answer: 0
+    difficulty: hard
+    explanation: "'I Want It That Way' is on that album."
+
+  - question: "Which Beatles album contains 'Lucy in the Sky with Diamonds'?"
+    choices: [Revolver, Rubber Soul, Sgt. Pepper's Lonely Hearts Club Band, Let It Be]
+    answer: 2
+    difficulty: medium
+
+  - question: "Who wrote the music, lyrics and book of the musical 'Hamilton'?"
+    choices: [Stephen Sondheim, Lin-Manuel Miranda, Andrew Lloyd Webber, Jonathan Larson]
+    answer: 1
+    difficulty: medium
+    explanation: "It premiered on Broadway in 2015."
+
+  - question: "What is the highest female singing voice?"
+    choices: [Alto, Contralto, Mezzo-soprano, Soprano]
+    answer: 3
+    difficulty: easy
+
+  - question: "Which producer is credited with the 'Wall of Sound' technique?"
+    choices: [Brian Wilson, Phil Spector, George Martin, Berry Gordy]
+    answer: 1
+    difficulty: hard
+    explanation: "Spector layered many instruments to build a dense, echoing sound in the 1960s."

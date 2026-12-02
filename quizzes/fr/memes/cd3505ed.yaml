@@ -1,0 +1,504 @@
+theme: memes
+lang: fr
+time_per_question: 20
+questions:
+  - question: "Quelle est la première vidéo mise en ligne sur YouTube, en avril 2005 ?"
+    choices: ["Me at the zoo", "Charlie bit my finger", "Numa Numa", "Chocolate Rain"]
+    answer: 0
+    difficulty: hard
+    explanation: "Publiée le 23 avril 2005 par Jawed Karim, cofondateur de YouTube, elle montre une courte scène filmée au zoo de San Diego."
+    source: https://fr.wikipedia.org/wiki/YouTube
+
+  - question: "En quelle année le forum d'images 4chan a-t-il été lancé ?"
+    choices: ["2005", "2003", "2008", "2010"]
+    answer: 1
+    difficulty: hard
+    explanation: "Créé par Christopher Poole, ce forum anonyme est à l'origine de nombreux mèmes."
+    source: https://fr.wikipedia.org/wiki/4chan
+
+  - question: "Quel réseau social lancé en 2006 a pour logo un oiseau bleu ?"
+    choices: ["Tumblr", "Snapchat", "Twitter", "Instagram"]
+    answer: 2
+    difficulty: easy
+    explanation: "Ses messages courts, limités à 140 caractères à l'origine, ont popularisé les hashtags et les tendances."
+
+  - question: "Quelle application a absorbé Musical.ly en 2018 ?"
+    choices: ["Snapchat", "Vine", "Twitch", "TikTok"]
+    answer: 3
+    difficulty: medium
+    explanation: "Très populaire chez les adolescents, Musical.ly a été fusionnée dans TikTok, l'application de vidéos courtes de ByteDance."
+    source: https://fr.wikipedia.org/wiki/TikTok
+
+  - question: "Le service de vidéos de six secondes Vine a fermé en quelle année ?"
+    choices: ["2017", "2015", "2019", "2021"]
+    answer: 0
+    difficulty: medium
+    explanation: "Lancé en 2013, Vine a inspiré de nombreux créateurs avant de fermer en janvier 2017."
+
+  - question: "En quelle année le format GIF a-t-il été créé ?"
+    choices: ["1979", "1987", "1994", "2001"]
+    answer: 1
+    difficulty: medium
+    explanation: "Mis au point par l'entreprise CompuServe, le format GIF est devenu le support favori des réactions animées."
+
+  - question: "Qui a conçu les premiers émojis, en 1999, pour l'opérateur japonais NTT DoCoMo ?"
+    choices: ["Hayao Miyazaki", "Akira Toriyama", "Shigetaka Kurita", "Osamu Tezuka"]
+    answer: 2
+    difficulty: hard
+    explanation: "Ses 176 petites icônes pour le service i-mode sont à l'origine des émojis actuels."
+
+  - question: "En quelle année Scott Fahlman a-t-il proposé le smiley :-) sur un forum de l'université Carnegie-Mellon ?"
+    choices: ["1972", "1992", "2002", "1982"]
+    answer: 3
+    difficulty: hard
+    explanation: "Il l'a suggéré pour distinguer les messages plaisantins des messages sérieux."
+
+  - question: "Instagram, lancé en 2010, a été racheté en 2012 par quelle entreprise ?"
+    choices: ["Facebook", "Google", "Twitter", "Yahoo"]
+    answer: 0
+    difficulty: medium
+    explanation: "Le rachat, annoncé en avril 2012, a été conclu pour environ un milliard de dollars."
+    source: https://fr.wikipedia.org/wiki/Instagram
+
+  - question: "Sur quel site, lancé en 2005, les communautés thématiques s'appellent-elles « subreddits » ?"
+    choices: ["Digg", "Reddit", "Quora", "Pinterest"]
+    answer: 1
+    difficulty: medium
+    explanation: "Les subreddits, créés par les utilisateurs, ont vu naître de nombreux mèmes."
+    source: https://fr.wikipedia.org/wiki/Reddit
+
+  - question: "Que signifie le 💀 (tête de mort) dans les messages en ligne ?"
+    choices: ["« J'ai très peur »", "« Je suis fatigué »", "« Je suis mort de rire »", "« Je n'ai pas faim »"]
+    answer: 2
+    difficulty: easy
+    explanation: "Après une blague réussie, on écrit simplement 💀 pour dire qu'on est mort de rire."
+
+  - question: "Que signifie l'abréviation « mdr » ?"
+    choices: ["Mange du riz", "Mieux de rien", "Message de remerciement", "Mort de rire"]
+    answer: 3
+    difficulty: easy
+    explanation: "C'est l'équivalent francophone de « lol » dans les messageries."
+
+  - question: "Quelle abréviation signifie « j'en peux plus » ?"
+    choices: ["jpp", "jsp", "ptdr", "osef"]
+    answer: 0
+    difficulty: medium
+    explanation: "« jsp » veut dire « je sais pas », « ptdr » « pété de rire » et « osef » « on s'en fiche »."
+
+  - question: "Que signifie « osef » ?"
+    choices: ["On se fait avoir", "On s'en fiche", "On se voit demain", "On sait faire"]
+    answer: 1
+    difficulty: medium
+    explanation: "Abréviation de « on s'en fiche », très répandue à l'oral comme à l'écrit."
+
+  - question: "Que signifie « bg » en argot ?"
+    choices: ["Bon gars", "Bel oiseau", "Beau gosse", "Brave gueule"]
+    answer: 2
+    difficulty: easy
+    explanation: "L'abréviation désigne quelqu'un de séduisant."
+
+  - question: "Que signifie le verbe « kiffer » ?"
+    choices: ["Détester", "Courir vite", "Dormir profondément", "Aimer beaucoup"]
+    answer: 3
+    difficulty: easy
+    explanation: "« Kiffer » s'emploie pour dire qu'on adore quelque chose ou quelqu'un."
+
+  - question: "Que signifie « chelou » ?"
+    choices: ["Bizarre ou louche", "Très beau", "Bien élevé", "Très riche"]
+    answer: 0
+    difficulty: medium
+    explanation: "Ce mot familier qualifie quelqu'un ou quelque chose d'étrange, voire de suspect."
+
+  - question: "Dans le verlan, « meuf » vient de quel mot ?"
+    choices: ["Frère", "Femme", "Fête", "Mère"]
+    answer: 1
+    difficulty: easy
+    explanation: "Le verlan inverse les syllabes : « femme » devient « meuf »."
+
+  - question: "Quel mot est le verlan de « fou » ?"
+    choices: ["Fouf", "Four", "Ouf", "Feu"]
+    answer: 2
+    difficulty: medium
+    explanation: "« Ouf » s'emploie aussi pour dire que quelque chose est incroyable."
+
+  - question: "Quel anglicisme désigne une situation qui met mal à l'aise, ou une personne très gênante ?"
+    choices: ["Hype", "Flex", "Lit", "Cringe"]
+    answer: 3
+    difficulty: easy
+    explanation: "Le terme s'emploie pour un moment ou une vidéo qui donne envie de se cacher."
+
+  - question: "Que signifie un « spoiler » dans une discussion sur une série ou un jeu ?"
+    choices: ["Une révélation qui gâche l'intrigue", "Un cadeau surprise", "Une question", "Une photo"]
+    answer: 0
+    difficulty: easy
+    explanation: "Le mot vient de l'anglais « to spoil », gâcher."
+
+  - question: "Que veut dire « relou » dans le langage familier ?"
+    choices: ["Très léger", "Pénible ou ennuyeux", "Très sympa", "Très rapide"]
+    answer: 1
+    difficulty: medium
+    explanation: "Le mot familier qualifie ce qui agace ou fatigue."
+
+  - question: "Dans le jeu en ligne, que signifie « GG » en fin de partie ?"
+    choices: ["Gros gâteau", "Gare aux gardiens", "Good game", "Gagnant garanti"]
+    answer: 2
+    difficulty: easy
+    explanation: "Abréviation de l'anglais « good game » : on salue l'adversaire, même après une défaite."
+
+  - question: "Dans la publicité virale « The Epic Split » (2013), Jean-Claude Van Damme fait le grand écart entre quoi ?"
+    choices: ["Deux bateaux", "Deux grues", "Deux avions", "Deux camions"]
+    answer: 3
+    difficulty: medium
+    explanation: "Publicité pour la marque de camions Volvo, très largement partagée sur internet."
+
+  - question: "Quelle musique accompagne le « Coffin Dance », mème de porteurs de cercueil dansant au Ghana ?"
+    choices: ["Astronomia", "Macarena", "Despacito", "Hips Don't Lie"]
+    answer: 0
+    difficulty: hard
+    explanation: "Le morceau « Astronomia », du producteur Tony Igy, a explosé avec ces vidéos en 2020."
+
+  - question: "Qui chante « Ça plane pour moi », tube de la fin des années 1970 devenu mème ?"
+    choices: ["Jacques Dutronc", "Plastic Bertrand", "Claude François", "Eddy Mitchell"]
+    answer: 1
+    difficulty: medium
+    explanation: "Son refrain entêtant est devenu un classique du rétro français."
+
+  - question: "« Baby Shark », tube de 2016 devenu un mème mondial, a été produit par quel studio coréen ?"
+    choices: ["Naver", "Kakao", "Pinkfong", "Hybe"]
+    answer: 2
+    difficulty: medium
+    explanation: "Destiné aux jeunes enfants, le clip a dépassé le milliard de vues sur YouTube."
+    source: https://fr.wikipedia.org/wiki/Baby_Shark
+
+  - question: "Le mème « Numa Numa » (2004) montre un jeune Américain qui danse sur une chanson de quel groupe ?"
+    choices: ["Eiffel 65", "Vengaboys", "Ace of Base", "O-Zone"]
+    answer: 3
+    difficulty: hard
+    explanation: "« Dragostea din tei » du groupe moldo-roumain O-Zone est devenue célèbre grâce à la vidéo de Gary Brolsma."
+
+  - question: "La vidéo « Evolution of Dance » (2006) retrace six minutes de danse. Qui en est l'auteur ?"
+    choices: ["Judson Laipply", "Gary Brolsma", "Tay Zonday", "Charlie Schmidt"]
+    answer: 0
+    difficulty: hard
+    explanation: "Ce conférencier américain a enchaîné en six minutes les danses de plusieurs décennies."
+
+  - question: "Le chat du mème « Keyboard Cat » (2007), qui joue du clavier, s'appelait comment ?"
+    choices: ["Tom", "Fatso", "Felix", "Mittens"]
+    answer: 1
+    difficulty: hard
+    explanation: "Son maître, Charlie Schmidt, l'a filmé en train de jouer du clavier, et la vidéo est devenue un classique."
+
+  - question: "Le chat « Maru », star d'internet pour son goût des cartons, vient de quel pays ?"
+    choices: ["Corée du Sud", "Chine", "Japon", "Thaïlande"]
+    answer: 2
+    difficulty: medium
+    explanation: "Ce chat a fait le bonheur des internautes en se glissant dans toutes sortes de boîtes."
+
+  - question: "Quelle réplique de Gandalf, dans « Le Seigneur des anneaux », est devenue un mème ?"
+    choices: ["« Pas le temps de dormir ! »", "« Je suis Groot »", "« Que la Force soit avec toi »", "« Vous ne passerez pas ! »"]
+    answer: 3
+    difficulty: easy
+    explanation: "Gandalf la lance face au Balrog, sur le pont de la Moria."
+
+  - question: "Le mème du visage aux joues serrées, dans un cri, vient de quel film de 1990 ?"
+    choices: ["« Maman, j'ai raté l'avion ! »", "Gremlins", "Retour vers le futur", "Madame Doubtfire"]
+    answer: 0
+    difficulty: medium
+    explanation: "Le jeune Kevin, joué par Macaulay Culkin, se tient les joues en hurlant devant son miroir."
+
+  - question: "Le geste du petit doigt posé sur la lèvre, popularisé par le docteur Evil, vient de quel film ?"
+    choices: ["Men in Black", "Austin Powers", "Scary Movie", "Ocean's Eleven"]
+    answer: 1
+    difficulty: medium
+    explanation: "Le méchant, interprété par Mike Myers, a inspiré ce geste devenu mème."
+
+  - question: "Dans quel film de 2006, remake d'un classique, Nicolas Cage crie « Not the bees! » ?"
+    choices: ["Snakes on a Plane", "Gone in 60 Seconds", "The Wicker Man", "Ghost Rider"]
+    answer: 2
+    difficulty: hard
+    explanation: "Dans ce remake du film de 1973, l'acteur hurle face à un essaim d'abeilles."
+
+  - question: "Quelle cryptomonnaie créée en 2013 a repris le visage du chien du mème Doge ?"
+    choices: ["Litecoin", "Ripple", "Ethereum", "Dogecoin"]
+    answer: 3
+    difficulty: medium
+    explanation: "Son logo reprend le visage du mème, et elle a connu une forte hausse en 2021."
+    source: https://fr.wikipedia.org/wiki/Dogecoin
+
+  - question: "Quel émoji a été élu « mot de l'année » 2015 par le dictionnaire Oxford ?"
+    choices: ["😂 (visage aux larmes de joie)", "🤔 (visage pensif)", "🙃 (visage à l'envers)", "🥳 (visage qui fête)"]
+    answer: 0
+    difficulty: medium
+    explanation: "Ce choix a marqué la place des émojis dans la langue."
+
+  - question: "Quel mot d'argot anglais, lié à la séduction, est élu « mot de l'année » par Oxford en 2023 ?"
+    choices: ["Cap", "Rizz", "Yeet", "Ghosting"]
+    answer: 1
+    difficulty: hard
+    explanation: "Abréviation de « charisma » (charisme), le mot désigne le talent pour séduire."
+
+  - question: "Les Lapins crétins (Rabbids) sont nés dans quelle saga de jeux vidéo d'Ubisoft ?"
+    choices: ["Prince of Persia", "Splinter Cell", "Rayman", "Just Dance"]
+    answer: 2
+    difficulty: medium
+    explanation: "Ces lapins hystériques sont apparus dans « Rayman Raving Rabbids » (2006) avant de devenir une franchise à part."
+
+  - question: "Quelle réplique culte de Sailor Moon est devenue un mème en France ?"
+    choices: ["« Pika Pika ! »", "« Ora, ora, ora ! »", "« Kamehameha ! »", "« Au nom de la Lune, je te punirai ! »"]
+    answer: 3
+    difficulty: easy
+    explanation: "Réplique de la série animée Sailor Moon, très populaire en France dans les années 1990."
+    source: https://fr.wikipedia.org/wiki/Sailor_Moon
+
+  - question: "Quel biologiste a inventé le mot « mème » dans « Le Gène égoïste » (1976) ?"
+    choices: ["Richard Dawkins", "Stephen Jay Gould", "Edward O. Wilson", "Charles Darwin"]
+    answer: 0
+    difficulty: hard
+    explanation: "Il l'a forgé par analogie avec le gène, pour désigner une idée qui se transmet et se réplique."
+    source: https://fr.wikipedia.org/wiki/Richard_Dawkins
+
+  - question: "Le chat Garfield, né en 1978, a été créé par quel dessinateur ?"
+    choices: ["Charles Schulz", "Jim Davis", "Bill Watterson", "Matt Groening"]
+    answer: 1
+    difficulty: medium
+    explanation: "Ce chat paresseux et gourmand est devenu une star mondiale de la bande dessinée."
+
+  - question: "Quel acteur britannique a incarné Mr Bean ?"
+    choices: ["Hugh Laurie", "Stephen Fry", "Rowan Atkinson", "Ricky Gervais"]
+    answer: 2
+    difficulty: medium
+    explanation: "Ce personnage muet, né à la télévision, a inspiré de nombreuses séquences virales."
+
+  - question: "Le ringtone « Crazy Frog », tube des années 2000, reprend quelle mélodie de film ?"
+    choices: ["Sweet Child O' Mine", "Kashmir", "Eye of the Tiger", "Axel F"]
+    answer: 3
+    difficulty: hard
+    explanation: "Le thème « Axel F », composé par Harold Faltermeyer pour « Le Flic de Beverly Hills » (1984), a été repris par ce personnage animé."
+    source: https://fr.wikipedia.org/wiki/Crazy_Frog
+
+  - question: "Le clip « Flat Beat » (1999) met en scène une marionnette nommée Flat Eric. Qui se cache derrière ce projet ?"
+    choices: ["Mr. Oizo", "Bob Sinclar", "Air", "Daft Punk"]
+    answer: 0
+    difficulty: hard
+    explanation: "Derrière ce pseudonyme se trouve le réalisateur Quentin Dupieux."
+
+  - question: "Quel jeu mobile viral de 2013, signé Dong Nguyen, a été retiré des boutiques en 2014 ?"
+    choices: ["Angry Birds", "Flappy Bird", "Crossy Road", "Candy Crush"]
+    answer: 1
+    difficulty: hard
+    explanation: "Son créateur l'a retiré en février 2014, alors qu'il était très populaire."
+    source: https://fr.wikipedia.org/wiki/Flappy_Bird
+
+  - question: "La combinaison de touches « ↑↑↓↓←→←→BA » est devenue célèbre dans quel jeu ?"
+    choices: ["Tetris", "Pac-Man", "Contra", "Super Mario Bros."]
+    answer: 2
+    difficulty: hard
+    explanation: "Ce « Konami Code », apparu dans Gradius, est surtout connu pour Contra (1988), où il donnait 30 vies sur NES."
+
+  - question: "Le refrain de « All Star », devenu un mème, est chanté par quel groupe au générique de Shrek ?"
+    choices: ["Blink-182", "The Offspring", "Green Day", "Smash Mouth"]
+    answer: 3
+    difficulty: hard
+    explanation: "Ce groupe américain de rock a sorti « All Star » en 1999 ; la chanson figure dans la bande originale du film (2001)."
+    source: https://fr.wikipedia.org/wiki/Shrek
+
+  - question: "« Winter is coming » est la devise de quelle maison de Game of Thrones ?"
+    choices: ["Stark", "Lannister", "Targaryen", "Baratheon"]
+    answer: 0
+    difficulty: medium
+    explanation: "Cette devise de la maison Stark est devenue un mème bien au-delà de la série."
+
+  - question: "Que signifie « LOL » en anglais ?"
+    choices: ["Lots Of Love", "Laughing Out Loud", "Life On Line", "Little Old Lady"]
+    answer: 1
+    difficulty: easy
+    explanation: "C'est l'équivalent de « mdr » : on l'écrit souvent sans rire vraiment."
+
+  - question: "Que signifie « FOMO » ?"
+    choices: ["Fun Over My Options", "Feel Off Mood Overall", "Fear Of Missing Out", "Friend Of My Own"]
+    answer: 2
+    difficulty: medium
+    explanation: "C'est la peur de rater quelque chose (une soirée, une tendance) en restant à l'écart."
+
+  - question: "Que signifie « YOLO » ?"
+    choices: ["You Only Love Online", "Yelling Out Loud Often", "Your Own Life Opinion", "You Only Live Once"]
+    answer: 3
+    difficulty: medium
+    explanation: "L'expression a été popularisée par la chanson « The Motto » de Drake en 2011."
+
+  - question: "Que signifie « AFK » dans un jeu en ligne ?"
+    choices: ["Away From Keyboard", "Ask For Kills", "Always Fast Killer", "All Friends Killed"]
+    answer: 0
+    difficulty: medium
+    explanation: "Le joueur est absent de son clavier, par exemple pour aller se faire un café."
+
+  - question: "Que signifie « TL;DR » sous un long message ?"
+    choices: ["Thanks, Love, Dear Reader", "Too Long; Didn't Read", "Time Lost, Don't Ride", "Totally Lost, Drop Rate"]
+    answer: 1
+    difficulty: medium
+    explanation: "Il indique un résumé très court, pour les lecteurs qui ne veulent pas tout lire."
+
+  - question: "Que signifie « IRL » (in real life) ?"
+    choices: ["Sur internet", "En ligne uniquement", "Dans la vraie vie", "En direct à la télé"]
+    answer: 2
+    difficulty: easy
+    explanation: "Il sert à opposer le monde réel au monde virtuel : « IRL, je suis plus timide »."
+
+  - question: "Quel animal de compagnie virtuel de 1996, qu'il faut nourrir et soigner, a été créé par l'entreprise japonaise Bandai ?"
+    choices: ["Pokémon", "Digimon", "Neopets", "Tamagotchi"]
+    answer: 3
+    difficulty: medium
+    explanation: "Ce petit œuf électronique a été un phénomène mondial à la fin des années 1990."
+    source: https://fr.wikipedia.org/wiki/Tamagotchi
+
+  - question: "En quelle année Facebook a-t-il été fondé à l'université Harvard ?"
+    choices: ["2004", "2002", "2006", "2008"]
+    answer: 0
+    difficulty: easy
+    explanation: "Le site était d'abord réservé aux étudiants de Harvard avant de s'ouvrir au public."
+    source: https://fr.wikipedia.org/wiki/Facebook
+
+  - question: "Le créateur de Minecraft, Markus Persson, est connu sous quel pseudo ?"
+    choices: ["Ludwig", "Notch", "Jeb", "Dinnerbone"]
+    answer: 1
+    difficulty: medium
+    explanation: "Le jeu, publié en 2011, est devenu l'un des jeux les plus vendus de l'histoire."
+    source: https://fr.wikipedia.org/wiki/Minecraft
+
+  - question: "Dans Les Simpson, quel personnage a rendu célèbre la réplique « ¡Ay, caramba! » ?"
+    choices: ["Homer", "Krusty", "Bart", "Moe"]
+    answer: 2
+    difficulty: easy
+    explanation: "Ce cri est la marque de fabrique du fils de la famille, dans la série d'animation."
+
+  - question: "Quel studio a sorti le jeu Angry Birds en 2009 ?"
+    choices: ["Supercell", "King", "Zynga", "Rovio"]
+    answer: 3
+    difficulty: easy
+    explanation: "Cette entreprise finlandaise a fait de son oiseau colérique l'un des jeux mobiles les plus connus."
+    source: https://fr.wikipedia.org/wiki/Angry_Birds
+
+  - question: "Quel pronom, employé ici au singulier pour une personne, a été élu « Word of the Year » 2019 par Merriam-Webster ?"
+    choices: ["They", "Cap", "Woke", "Bae"]
+    answer: 0
+    difficulty: hard
+    explanation: "Son usage au singulier pour désigner une personne dont on ignore le genre a marqué l'année 2019."
+
+  - question: "Que signifie « IDK » ?"
+    choices: ["I Did Know", "I Don't Know", "Input Data Key", "In Dreams Kingdom"]
+    answer: 1
+    difficulty: easy
+    explanation: "C'est l'équivalent de « je ne sais pas » dans les messages."
+
+  - question: "Que signifie « OMG » ?"
+    choices: ["Oh My Gosh Cake", "Our Music Group", "Oh My God", "Oops, My Glasses"]
+    answer: 2
+    difficulty: easy
+    explanation: "Exclamation de surprise, de peur ou d'admiration, proche de « oh mon Dieu »."
+
+  - question: "Que signifie « BFF » ?"
+    choices: ["Big Fat Food", "Brave Friends Forum", "Be Funny First", "Best Friends Forever"]
+    answer: 3
+    difficulty: easy
+    explanation: "Terme affectueux entre amis, souvent employé sur les réseaux sociaux."
+
+  - question: "Que signifie « GOAT » en argot ?"
+    choices: ["Greatest Of All Time", "Good Old Animal Tale", "Gold Oats And Tea", "Game Of Adult Teens"]
+    answer: 0
+    difficulty: medium
+    explanation: "Le « plus grand de tous les temps », souvent employé pour un sportif ou un artiste."
+
+  - question: "Quel mot a été élu « Word of the Year » 2013 par Oxford ?"
+    choices: ["Hashtag", "Selfie", "Emoji", "Vape"]
+    answer: 1
+    difficulty: medium
+    explanation: "L'autoportrait photographié avec un smartphone, devenu incontournable."
+    source: https://fr.wikipedia.org/wiki/Selfie
+
+  - question: "Quel mot a été élu « Word of the Year » 2016 par Oxford ?"
+    choices: ["Brexit", "Hashtag", "Post-truth", "Vape"]
+    answer: 2
+    difficulty: hard
+    explanation: "Il désigne les débats où les émotions et les opinions pèsent plus que les faits."
+
+  - question: "Quel jeu de réalité augmentée, sorti en 2016, a fait sortir des foules dans les rues ?"
+    choices: ["Ingress", "Minecraft Earth", "Zombies, Run!", "Pokémon GO"]
+    answer: 3
+    difficulty: easy
+    explanation: "Édité par Niantic, il a fait sortir des millions de joueurs de chez eux en quelques semaines."
+
+  - question: "Quel défi viral de 2018 consistait à sortir de sa voiture en marche pour danser à côté ?"
+    choices: ["Kiki Challenge", "Floss Challenge", "Hot Chip Challenge", "Running Man Challenge"]
+    answer: 0
+    difficulty: hard
+    explanation: "Il s'inspire de la chanson « In My Feelings » de Drake, sortie en 2018."
+
+  - question: "« Nobody expects the Spanish Inquisition » est une réplique culte de quel groupe comique ?"
+    choices: ["Les Inconnus", "Monty Python", "Les Nuls", "Benny Hill"]
+    answer: 1
+    difficulty: hard
+    explanation: "Cette réplique surgit de nulle part dans les sketchs du groupe britannique."
+    source: https://fr.wikipedia.org/wiki/Monty_Python
+
+  - question: "« I am the one who knocks » est la réplique culte de quelle série ?"
+    choices: ["The Sopranos", "Dexter", "Breaking Bad", "Narcos"]
+    answer: 2
+    difficulty: easy
+    explanation: "Walter White la prononce dans la série diffusée entre 2008 et 2013."
+    source: https://fr.wikipedia.org/wiki/Breaking_Bad
+
+  - question: "« Bazinga ! » est le cri culte de quel personnage de The Big Bang Theory ?"
+    choices: ["Howard Wolowitz", "Leonard Hofstadter", "Raj Koothrappali", "Sheldon Cooper"]
+    answer: 3
+    difficulty: easy
+    explanation: "Sheldon l'utilise pour annoncer une blague ou un piège."
+
+  - question: "Quel amiral prononce « It's a trap ! » dans « Le Retour du Jedi » ?"
+    choices: ["Ackbar", "Piett", "Tarkin", "Motti"]
+    answer: 0
+    difficulty: medium
+    explanation: "Sa réplique, lancée lors d'une bataille spatiale, est devenue un mème."
+
+  - question: "Dans quel film est prononcée la réplique « One does not simply walk into Mordor » ?"
+    choices: ["Le Hobbit : Un voyage inattendu", "La Communauté de l'anneau", "Le Retour du roi", "Les Deux Tours"]
+    answer: 1
+    difficulty: medium
+    explanation: "Boromir la prononce lors du conseil d'Elrond, dans le premier volet de la trilogie (2001)."
+
+  - question: "« Hakuna matata » est une expression swahilie qui signifie quoi ?"
+    choices: ["Il pleut", "Au revoir", "Pas de soucis", "Je t'aime"]
+    answer: 2
+    difficulty: easy
+    explanation: "Le refrain du film Le Roi lion (1994) reprend cette expression d'Afrique de l'Est."
+
+  - question: "Qui prête sa voix à Groot dans « Les Gardiens de la Galaxie » ?"
+    choices: ["Dwayne Johnson", "Bradley Cooper", "Chris Pratt", "Vin Diesel"]
+    answer: 3
+    difficulty: easy
+    explanation: "Le personnage ne dit presque que « Je suis Groot », une réplique devenue un mème."
+
+  - question: "La réplique « La vie, c'est comme une boîte de chocolats » vient de quel film ?"
+    choices: ["Forrest Gump", "Chocolat", "Le Parrain", "Titanic"]
+    answer: 0
+    difficulty: easy
+    explanation: "La mère du personnage, joué par Tom Hanks, la prononce à son fils."
+    source: https://fr.wikipedia.org/wiki/Forrest_Gump
+
+  - question: "Dans quel film d'action l'expression « Hasta la vista, baby » a-t-elle été popularisée ?"
+    choices: ["Predator", "Terminator 2", "Total Recall", "RoboCop"]
+    answer: 1
+    difficulty: easy
+    explanation: "Prononcée par Arnold Schwarzenegger dans le rôle du Terminator, en 1991."
+
+  - question: "« Yippee-ki-yay » est la réplique de quel film d'action culte ?"
+    choices: ["Lethal Weapon", "Commando", "Die Hard", "Rambo"]
+    answer: 2
+    difficulty: medium
+    explanation: "John McClane la lance dans ce film de 1988, avec Bruce Willis."
+    source: https://fr.wikipedia.org/wiki/Die_Hard
+
+  - question: "« Mon précieux » est la phrase obsédante prononcée par quel personnage de Tolkien ?"
+    choices: ["Sauron", "Saroumane", "Bilbo", "Gollum"]
+    answer: 3
+    difficulty: medium
+    explanation: "Gollum répète sans cesse ces mots en parlant de l'Anneau unique."

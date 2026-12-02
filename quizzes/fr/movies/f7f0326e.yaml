@@ -1,0 +1,489 @@
+theme: movies
+lang: fr
+time_per_question: 20
+questions:
+  - question: "Dans quelle ville les frères Lumière donnent-ils, en décembre 1895, la première projection payante de cinéma ?"
+    choices: ["Lyon", "Paris", "Marseille", "Nice"]
+    answer: 1
+    difficulty: easy
+    explanation: "La séance a eu lieu au Grand Café, boulevard des Capucines."
+
+  - question: "Quel film de Georges Méliès (1902) montre une fusée qui se plante dans l'œil de la Lune ?"
+    choices: ["Cendrillon", "Le Dîner de démolition", "L'Homme à la tête en caoutchouc", "Le Voyage dans la Lune"]
+    answer: 3
+    difficulty: medium
+    explanation: "Ce film fait partie des tout premiers films de science-fiction de l'histoire."
+
+  - question: "Quel film de Sergueï Eisenstein (1925) est célèbre pour sa scène de l'escalier d'Odessa ?"
+    choices: ["Octobre", "La Ligne générale", "Alexandre Nevski", "Le Cuirassé Potemkine"]
+    answer: 3
+    difficulty: hard
+    explanation: "La séquence de la répression sur l'escalier d'Odessa est l'une des plus imitées de l'histoire du cinéma."
+
+  - question: "Quel film muet de F. W. Murnau (1922) est une adaptation non autorisée de Dracula ?"
+    choices: ["Metropolis", "Le Cabinet du docteur Caligari", "Nosferatu", "Faust"]
+    answer: 2
+    difficulty: medium
+    explanation: "Le film est condamné pour plagiat et ses copies devaient être détruites, mais quelques-unes ont survécu."
+
+  - question: "Qui a réalisé Metropolis (1927), la fresque sur une cité futuriste divisée entre riches et ouvriers ?"
+    choices: ["Robert Wiene", "F. W. Murnau", "Fritz Lang", "Georg Wilhelm Pabst"]
+    answer: 2
+    difficulty: medium
+    explanation: "Fritz Lang quitte l'Allemagne nazie en 1933 et poursuit sa carrière à Hollywood."
+    source: "https://fr.wikipedia.org/wiki/Fritz_Lang"
+
+  - question: "Quel cinéaste soviétique a donné son nom à « l'effet Koulechov », qui montre comment le montage crée du sens ?"
+    choices: ["Dziga Vertov", "Sergueï Eisenstein", "Vsevolod Poudovkine", "Lev Koulechov"]
+    answer: 3
+    difficulty: hard
+    explanation: "Dans son expérience, le même plan d'un visage neutre paraît tour à tour affamé, triste ou amoureux selon le plan qui le précède."
+
+  - question: "Quel film de Jean Renoir (1937) se déroule dans un camp de prisonniers pendant la Première Guerre mondiale ?"
+    choices: ["La Grande Illusion", "La Règle du jeu", "La Chienne", "Boudu sauvé des eaux"]
+    answer: 0
+    difficulty: medium
+    explanation: "Jean Gabin et Pierre Fresnay y incarnent des officiers, dont l'un est un aristocrate."
+    source: "https://fr.wikipedia.org/wiki/Jean_Renoir"
+
+  - question: "Dans quel film de Marcel Carné et Jacques Prévert (1945) le « boulevard du Crime » sert-il de décor principal ?"
+    choices: ["Hôtel du Nord", "Le Jour se lève", "Les Enfants du paradis", "Drôle de drame"]
+    answer: 2
+    difficulty: medium
+    explanation: "Le « boulevard du Crime » est le surnom du boulevard du Temple, où se jouaient les mélodrames au XIXe siècle."
+
+  - question: "Qui a réalisé Les Quatre Cents Coups (1959) ?"
+    choices: ["Claude Chabrol", "François Truffaut", "Louis Malle", "Jacques Rivette"]
+    answer: 1
+    difficulty: easy
+    explanation: "Le film, qui suit le jeune Antoine Doinel, est l'un des manifestes de la Nouvelle Vague."
+
+  - question: "Quel acteur a incarné Antoine Doinel dans les films de François Truffaut, de 1959 à 1979 ?"
+    choices: ["Jean-Pierre Cassel", "Jean-Paul Belmondo", "Pierre Étaix", "Jean-Pierre Léaud"]
+    answer: 3
+    difficulty: medium
+    explanation: "Le personnage revient dans quatre longs-métrages de Truffaut, de 1959 à 1979."
+
+  - question: "Dans Vivre sa vie (1962) de Jean-Luc Godard, quel est le prénom du personnage joué par Anna Karina ?"
+    choices: ["Juliette", "Cléo", "Patricia", "Nana"]
+    answer: 3
+    difficulty: hard
+    explanation: "Vivre sa vie raconte la chute d'une jeune femme qui devient prostituée, en douze tableaux."
+    source: "https://fr.wikipedia.org/wiki/Jean-Luc_Godard"
+
+  - question: "Dans quel film de Claude Sautet (1970) Michel Piccoli revit-il ses derniers instants après un accident de voiture ?"
+    choices: ["Les Choses de la vie", "Max et les ferrailleurs", "Vincent, François, Paul et les autres", "Les Granges brûlées"]
+    answer: 0
+    difficulty: hard
+    explanation: "Romy Schneider partage l'affiche avec Michel Piccoli dans ce drame sur la mémoire."
+    source: "https://fr.wikipedia.org/wiki/Claude_Sautet"
+
+  - question: "Quelle actrice française a remporté l'Oscar de la meilleure actrice en 2008 pour La Môme ?"
+    choices: ["Juliette Binoche", "Isabelle Adjani", "Léa Seydoux", "Marion Cotillard"]
+    answer: 3
+    difficulty: easy
+    explanation: "Elle y incarne Édith Piaf, dans le film d'Olivier Dahan."
+
+  - question: "Quel film de Luc Besson (1994) met en scène Jean Reno en tueur à gages et une adolescente nommée Mathilda ?"
+    choices: ["Nikita", "Subway", "Léon", "Le Grand Bleu"]
+    answer: 2
+    difficulty: medium
+    explanation: "Natalie Portman y tient l'un de ses premiers grands rôles."
+
+  - question: "Quel film de Luc Besson (1988) suit deux plongeurs en apnée joués par Jean-Marc Barr et Jean Reno ?"
+    choices: ["Subway", "Nikita", "Le Grand Bleu", "Angel-A"]
+    answer: 2
+    difficulty: medium
+    explanation: "Le film a été un immense succès en salles, en France comme à l'étranger."
+
+  - question: "Qui joue le rôle principal du Fabuleux Destin d'Amélie Poulain (2001) ?"
+    choices: ["Sophie Marceau", "Juliette Binoche", "Audrey Tautou", "Emmanuelle Béart"]
+    answer: 2
+    difficulty: easy
+    explanation: "Le film, de Jean-Pierre Jeunet, a été un succès mondial."
+
+  - question: "Quel réalisateur a signé Delicatessen (1991) et Le Fabuleux Destin d'Amélie Poulain ?"
+    choices: ["Luc Besson", "Jean-Pierre Jeunet", "Jean-Pierre Melville", "Michel Gondry"]
+    answer: 1
+    difficulty: medium
+    explanation: "Jeunet a co-réalisé Delicatessen avec Marc Caro."
+
+  - question: "Quel film de Jacques Tati (1967) satirise l'architecture moderne et ses immeubles de verre ?"
+    choices: ["Playtime", "Mon oncle", "Les Vacances de monsieur Hulot", "Jour de fête"]
+    answer: 0
+    difficulty: medium
+    explanation: "Monsieur Hulot, personnage fétiche de Tati, se perd dans un Paris ultramoderne."
+    source: "https://fr.wikipedia.org/wiki/Jacques_Tati"
+
+  - question: "Qui a réalisé Le Cercle rouge (1970), avec Alain Delon et Yves Montand ?"
+    choices: ["Jean-Pierre Melville", "Henri-Georges Clouzot", "Jules Dassin", "Jean Becker"]
+    answer: 0
+    difficulty: medium
+    explanation: "Jean-Pierre Melville, maître du polar français, y retrouve Alain Delon."
+
+  - question: "Qui a réalisé La Guerre des boutons (1962) ?"
+    choices: ["Claude Berri", "Yves Robert", "Jean Becker", "Henri Verneuil"]
+    answer: 1
+    difficulty: easy
+    explanation: "Yves Robert adapte le roman de Louis Pergaud, publié en 1912."
+
+  - question: "Quel personnage Louis de Funès incarne-t-il dans la série de films « Le Gendarme » ?"
+    choices: ["Jacques Clouseau", "Gaston Lagaffe", "Ludovic Cruchot", "Antoine Bardin"]
+    answer: 2
+    difficulty: easy
+    explanation: "Le gendarme Cruchot, de Saint-Tropez, est l'un des grands succès du box-office français."
+
+  - question: "Qui a réalisé Les Bronzés font du ski (1979) ?"
+    choices: ["Claude Zidi", "Patrice Leconte", "Gérard Oury", "Michel Blanc"]
+    answer: 1
+    difficulty: medium
+    explanation: "Il s'agit de la suite des Bronzés (1978), tournée avec la troupe du Splendid."
+
+  - question: "Qui a écrit et réalisé Le Dîner de cons (1998) ?"
+    choices: ["Claude Zidi", "Édouard Molinaro", "Francis Veber", "Gérard Oury"]
+    answer: 2
+    difficulty: medium
+    explanation: "Francis Veber a aussi signé La Chèvre et Les Compères, deux grands succès de la comédie française."
+
+  - question: "Quel film de Claude Berri (1986) adapte Marcel Pagnol avec Gérard Depardieu et Yves Montand ?"
+    choices: ["Manon des sources", "Tchao Pantin", "Le Grand Blond", "Jean de Florette"]
+    answer: 3
+    difficulty: hard
+    explanation: "Manon des sources, sorti la même année, en est la suite."
+
+  - question: "Qui a réalisé Le Salaire de la peur (1953) ?"
+    choices: ["Jean Renoir", "Julien Duvivier", "Jacques Becker", "Henri-Georges Clouzot"]
+    answer: 3
+    difficulty: medium
+    explanation: "Le film suit des chauffeurs qui transportent de la nitroglycérine, avec Yves Montand et Charles Vanel."
+
+  - question: "Quelle trilogie de Marcel Pagnol, tournée à Marseille, réunit Marius, Fanny et César ?"
+    choices: ["La Trilogie marseillaise", "La Trilogie provençale", "La Trilogie du Panier", "La Trilogie du Vieux-Port"]
+    answer: 0
+    difficulty: medium
+    explanation: "Marius (1931), Fanny (1932) et César (1936) suivent les habitants du Vieux-Port."
+
+  - question: "Quel film de Robert Bresson (1966) suit la vie d'un âne ?"
+    choices: ["Pickpocket", "Mouchette", "Un condamné à mort s'est échappé", "Au hasard Balthazar"]
+    answer: 3
+    difficulty: medium
+    explanation: "Bresson suit l'âne à travers les mains de ses différents maîtres, de la tendresse à la cruauté."
+
+  - question: "Quel acteur tient le rôle principal du Samouraï (1967) de Jean-Pierre Melville ?"
+    choices: ["Jean-Paul Belmondo", "Lino Ventura", "Jean Gabin", "Alain Delon"]
+    answer: 3
+    difficulty: hard
+    explanation: "Son personnage, Jef Costello, est un tueur à gages silencieux."
+    source: "https://fr.wikipedia.org/wiki/Alain_Delon"
+
+  - question: "Quelle actrice joue Catherine dans Jules et Jim (1962) de François Truffaut ?"
+    choices: ["Anna Karina", "Jeanne Moreau", "Bulle Ogier", "Brigitte Bardot"]
+    answer: 1
+    difficulty: medium
+    explanation: "Le film raconte une histoire d'amour à trois qui s'étend sur plusieurs décennies."
+
+  - question: "Quel film de Marcel Carné (1938), avec Jean Gabin et Michèle Morgan, se déroule dans un port brumeux ?"
+    choices: ["Hôtel du Nord", "Le Quai des brumes", "Le Jour se lève", "Les Visiteurs du soir"]
+    answer: 1
+    difficulty: medium
+    explanation: "Le film est adapté d'un roman de Pierre Mac Orlan."
+
+  - question: "Qui interprète Casque d'or dans le film de Jacques Becker (1952) ?"
+    choices: ["Simone Signoret", "Danielle Darrieux", "Michèle Morgan", "Edwige Feuillère"]
+    answer: 0
+    difficulty: hard
+    explanation: "Le film, situé dans le Paris de la Belle Époque, raconte un amour passionnel."
+
+  - question: "Qui a réalisé Le Mépris (1963), avec Brigitte Bardot et Michel Piccoli ?"
+    choices: ["François Truffaut", "Jacques Rivette", "Éric Rohmer", "Jean-Luc Godard"]
+    answer: 3
+    difficulty: medium
+    explanation: "Le film est adapté du roman Le Mépris d'Alberto Moravia."
+
+  - question: "Dans quel film de Godard (1965), Eddie Constantine incarne-t-il l'agent Lemmy Caution ?"
+    choices: ["Pierrot le fou", "Alphaville", "Le Mépris", "Week-end"]
+    answer: 1
+    difficulty: hard
+    explanation: "Le film se déroule dans une cité futuriste régie par un ordinateur, Alpha 60."
+
+  - question: "Quel acteur joue Obélix dans Astérix et Obélix contre César (1999) ?"
+    choices: ["Christian Clavier", "Roberto Benigni", "Gérard Depardieu", "Jean Reno"]
+    answer: 2
+    difficulty: easy
+    explanation: "Christian Clavier incarne Astérix dans le même film."
+
+  - question: "Qui a réalisé Intouchables (2011) ?"
+    choices: ["Olivier Nakache et Éric Toledano", "Dany Boon", "Michel Hazanavicius", "Gilles Lellouche"]
+    answer: 0
+    difficulty: medium
+    explanation: "Le film s'inspire de l'histoire vraie de Philippe Pozzo di Borgo et de son aide à domicile."
+
+  - question: "Quel film de René Clément (1960), adapté de Patricia Highsmith, fait jouer Alain Delon ?"
+    choices: ["Plein soleil", "Le Cercle rouge", "Le Samouraï", "Monsieur Ripley"]
+    answer: 0
+    difficulty: medium
+    explanation: "Alain Delon y incarne Tom Ripley, le héros du roman The Talented Mr. Ripley."
+
+  - question: "Qui a composé la musique des Dents de la mer (1975) ?"
+    choices: ["Ennio Morricone", "Hans Zimmer", "John Williams", "Howard Shore"]
+    answer: 2
+    difficulty: medium
+    explanation: "Son thème, fait de deux notes répétées, est l'un des plus reconnaissables du cinéma."
+
+  - question: "Qui a composé la musique du western Il était une fois dans l'Ouest (1968) ?"
+    choices: ["Ennio Morricone", "Nino Rota", "Riz Ortolani", "Armando Trovajoli"]
+    answer: 0
+    difficulty: hard
+    explanation: "Morricone a composé la plupart des musiques des westerns de Sergio Leone."
+
+  - question: "Qui a composé la musique du Fabuleux Destin d'Amélie Poulain ?"
+    choices: ["Yann Tiersen", "Éric Serra", "Michel Legrand", "Vincent Delerm"]
+    answer: 0
+    difficulty: medium
+    explanation: "Le morceau « Comptine d'un autre été » est devenu un succès mondial."
+
+  - question: "Quel réalisateur a signé La Grande Vadrouille (1966) ?"
+    choices: ["Yves Robert", "Gérard Oury", "Jean Girault", "Claude Zidi"]
+    answer: 1
+    difficulty: medium
+    explanation: "Avec Bourvil et Louis de Funès, le film est l'un des plus gros succès du cinéma français."
+
+  - question: "Quel duo d'acteurs forme le cœur de La Grande Vadrouille (1966) ?"
+    choices: ["Jean Gabin et Lino Ventura", "Pierre Richard et Gérard Depardieu", "Bourvil et Louis de Funès", "Coluche et Thierry Lhermitte"]
+    answer: 2
+    difficulty: easy
+    explanation: "Bourvil y incarne Augustin Bouvier, un peintre en bâtiment."
+
+  - question: "Dans Les Visiteurs (1993), quel est le nom du personnage joué par Jean Reno ?"
+    choices: ["Godefroy de Montmirail", "Jacquouille la Fripouille", "Hubert de Montmirail", "Ginette"]
+    answer: 0
+    difficulty: easy
+    explanation: "Le film a eu une suite, Les Visiteurs en Amérique (2000)."
+
+  - question: "Quel film de Jacques Audiard (2009), avec Tahar Rahim, a obtenu le Grand Prix du Festival de Cannes ?"
+    choices: ["De rouille et d'os", "Un prophète", "Dheepan", "Les Frères Sisters"]
+    answer: 1
+    difficulty: hard
+    explanation: "Tahar Rahim y incarne un jeune détenu qui entre dans un gang en prison."
+
+  - question: "Quel film de Louis Malle (1974) suit un adolescent qui rejoint la Gestapo pendant l'Occupation ?"
+    choices: ["Au revoir les enfants", "Lacombe Lucien", "Zazie dans le métro", "Les Amants"]
+    answer: 1
+    difficulty: hard
+    explanation: "Louis Malle dépeint un jeune homme ordinaire qui devient collaborateur, sans héroïsme ni condamnation facile."
+
+  - question: "Dans Ratatouille (2007), quel rat rêve de devenir chef cuisinier ?"
+    choices: ["Rémy", "Émile", "Alfredo", "Gusteau"]
+    answer: 0
+    difficulty: easy
+    explanation: "Le film de Pixar est situé à Paris, dans le restaurant du chef Gusteau."
+
+  - question: "Quel film d'animation japonais de Mamoru Oshii (1995) suit une cyborg de la police ?"
+    choices: ["Akira", "Ghost in the Shell", "Perfect Blue", "Paprika"]
+    answer: 1
+    difficulty: hard
+    explanation: "Adapté du manga de Masamune Shirow, il a inspiré les sœurs Wachowski pour Matrix."
+
+  - question: "Qui a réalisé Paprika (2006), film d'animation sur les rêves ?"
+    choices: ["Mamoru Oshii", "Hayao Miyazaki", "Satoshi Kon", "Katsuhiro Otomo"]
+    answer: 2
+    difficulty: medium
+    explanation: "Satoshi Kon est aussi l'auteur de Perfect Blue et de Millennium Actress."
+
+  - question: "Quel studio a produit Le Roi lion (1994) ?"
+    choices: ["DreamWorks", "Pixar", "Walt Disney Pictures", "Warner Bros."]
+    answer: 2
+    difficulty: easy
+    explanation: "Le film compte parmi les plus gros succès de l'animation traditionnelle."
+
+  - question: "Dans la version originale du Roi lion (1994), quel acteur prête sa voix à Simba adulte ?"
+    choices: ["Jeremy Irons", "Nathan Lane", "Matthew Broderick", "Robert Guillaume"]
+    answer: 2
+    difficulty: hard
+    explanation: "Jeremy Irons prête sa voix à Scar, l'oncle maléfique."
+
+  - question: "Quel est le premier long-métrage d'animation de Walt Disney, sorti en 1937 ?"
+    choices: ["Blanche-Neige et les Sept Nains", "Pinocchio", "Fantasia", "Bambi"]
+    answer: 0
+    difficulty: easy
+    explanation: "Ce succès spectaculaire a lancé le long-métrage d'animation américain."
+
+  - question: "Quel film du studio Ghibli a été réalisé par Isao Takahata en 1988 ?"
+    choices: ["Le Tombeau des lucioles", "Mon voisin Totoro", "Le Vent se lève", "Pompoko"]
+    answer: 0
+    difficulty: hard
+    explanation: "Ce drame de guerre, sorti en 1988, est souvent cité parmi les films les plus poignants de l'animation."
+
+  - question: "Dans Le Monde de Nemo (2003), quel poisson-clown cherche son fils ?"
+    choices: ["Dory", "Bruce", "Gill", "Marin"]
+    answer: 3
+    difficulty: easy
+    explanation: "Le film est signé Andrew Stanton, réalisateur de WALL-E."
+
+  - question: "Quel est le prix suprême du Festival de Cannes ?"
+    choices: ["Lion d'or", "Ours d'or", "Palme d'or", "Léopard d'or"]
+    answer: 2
+    difficulty: easy
+    explanation: "Elle récompense le meilleur film de la sélection officielle."
+
+  - question: "Dans quelle ville se tient la Mostra, le plus ancien festival de cinéma du monde ?"
+    choices: ["Cannes", "Venise", "Berlin", "Locarno"]
+    answer: 1
+    difficulty: medium
+    explanation: "La Mostra a été créée en 1932 ; son prix suprême est le Lion d'or."
+
+  - question: "Quel prix récompense le meilleur film au Festival de Berlin ?"
+    choices: ["Lion d'or", "Léopard d'or", "Palme d'or", "Ours d'or"]
+    answer: 3
+    difficulty: medium
+    explanation: "La Berlinale a lieu chaque année en février."
+
+  - question: "Quelle cérémonie récompense chaque année le cinéma français ?"
+    choices: ["Les Molières", "Les Victoires", "Les Golden Globes", "Les Césars"]
+    answer: 3
+    difficulty: easy
+    explanation: "Créés en 1976, les Césars sont remis par l'Académie des arts et techniques du cinéma."
+
+  - question: "Quelle réplique célèbre prononce Arnold Schwarzenegger dans Terminator (1984) ?"
+    choices: ["Hasta la vista, bébé", "Yippee-ki-yay", "Je reviendrai", "Vous ne passerez pas"]
+    answer: 2
+    difficulty: easy
+    explanation: "En version originale, la réplique est « I'll be back »."
+
+  - question: "Dans Le Parrain (1972), quel acteur incarne Michael Corleone ?"
+    choices: ["Robert De Niro", "James Caan", "Al Pacino", "Marlon Brando"]
+    answer: 2
+    difficulty: easy
+    explanation: "Marlon Brando joue le patriarche, Vito Corleone."
+
+  - question: "Quel film de Sergio Leone (1966) réunit Clint Eastwood, Lee Van Cleef et Eli Wallach ?"
+    choices: ["Le Bon, la Brute et le Truand", "Pour une poignée de dollars", "Et pour quelques dollars de plus", "Il était une fois dans l'Ouest"]
+    answer: 0
+    difficulty: medium
+    explanation: "Eli Wallach y incarne Tuco, le « Truand »."
+
+  - question: "Quel western de Sergio Leone (1968) confie à Henry Fonda le rôle d'un tueur impitoyable ?"
+    choices: ["Le Bon, la Brute et le Truand", "Il était une fois dans l'Ouest", "Pour une poignée de dollars", "Il était une fois la révolution"]
+    answer: 1
+    difficulty: hard
+    explanation: "Charles Bronson y incarne un mystérieux joueur d'harmonica."
+
+  - question: "En quelle année est sorti Le Chanteur de jazz, souvent considéré comme le premier long-métrage parlant ?"
+    choices: ["1921", "1927", "1931", "1935"]
+    answer: 1
+    difficulty: medium
+    explanation: "Al Jolson y chante, et le film intègre des séquences sonores et des dialogues."
+
+  - question: "Quel film de D. W. Griffith (1915) est à la fois une prouesse technique et un film profondément raciste ?"
+    choices: ["Naissance d'une nation", "Intolérance", "Le Lys brisé", "Le Roi des rois"]
+    answer: 0
+    difficulty: hard
+    explanation: "Le film a été dénoncé dès sa sortie pour sa vision raciste, et il reste débattu aujourd'hui."
+
+  - question: "Qui incarne Indiana Jones dans la saga de Steven Spielberg ?"
+    choices: ["Sean Connery", "Harrison Ford", "Tom Selleck", "Mel Gibson"]
+    answer: 1
+    difficulty: easy
+    explanation: "Sean Connery joue son père, Henry Jones, dans Indiana Jones et la Dernière Croisade."
+
+  - question: "Dans Les Dents de la mer (1975), quel est le nom du shérif joué par Roy Scheider ?"
+    choices: ["Martin Brody", "Matt Hooper", "Quint", "Ellen Brody"]
+    answer: 0
+    difficulty: medium
+    explanation: "Quint, le capitaine du bateau, est interprété par Robert Shaw."
+
+  - question: "Quel film d'Akira Kurosawa (1950) raconte un même crime vu par plusieurs témoins ?"
+    choices: ["Rashomon", "Ikiru", "Dersou Ouzala", "Ran"]
+    answer: 0
+    difficulty: hard
+    explanation: "Le film a donné son nom à « l'effet Rashomon », sur la subjectivité des témoignages."
+
+  - question: "Quel film de Ridley Scott (1979) met en scène Ellen Ripley face à une créature extraterrestre ?"
+    choices: ["Blade Runner", "Alien, le huitième passager", "Prometheus", "Gladiator"]
+    answer: 1
+    difficulty: medium
+    explanation: "Sigourney Weaver y incarne Ripley, qui devient une icône du cinéma de science-fiction."
+
+  - question: "Dans quel film de Ridley Scott (1982) l'enquêteur Rick Deckard traque des réplicants à Los Angeles en 2019 ?"
+    choices: ["Alien", "Total Recall", "Minority Report", "Blade Runner"]
+    answer: 3
+    difficulty: medium
+    explanation: "Le film est adapté d'un roman de Philip K. Dick, Les androïdes rêvent-ils de moutons électriques ?"
+
+  - question: "Quel film de Stanley Kubrick (1971) suit Alex, un jeune délinquant soumis à une thérapie par la violence ?"
+    choices: ["Shining", "Full Metal Jacket", "Barry Lyndon", "Orange mécanique"]
+    answer: 3
+    difficulty: hard
+    explanation: "Kubrick a fait retirer le film des salles britanniques pendant plusieurs années."
+
+  - question: "Qui joue Hannibal Lecter dans Le Silence des agneaux (1991) ?"
+    choices: ["Robert De Niro", "Michael Caine", "Anthony Hopkins", "Gene Hackman"]
+    answer: 2
+    difficulty: easy
+    explanation: "Le rôle vaut à Anthony Hopkins l'Oscar du meilleur acteur en 1992."
+
+  - question: "Quel personnage de Star Wars est le père de Luke Skywalker ?"
+    choices: ["Dark Vador", "Obi-Wan Kenobi", "Han Solo", "Yoda"]
+    answer: 0
+    difficulty: medium
+    explanation: "La révélation a lieu dans L'Empire contre-attaque (1980)."
+
+  - question: "Quel acteur incarne Gandalf dans la trilogie du Seigneur des anneaux de Peter Jackson ?"
+    choices: ["Christopher Lee", "Patrick Stewart", "Ian McKellen", "Michael Gambon"]
+    answer: 2
+    difficulty: medium
+    explanation: "Christopher Lee, lui, incarne Saroumane dans la même trilogie."
+
+  - question: "Qui joue Travis Bickle dans Taxi Driver (1976) de Martin Scorsese ?"
+    choices: ["Al Pacino", "Dustin Hoffman", "Harvey Keitel", "Robert De Niro"]
+    answer: 3
+    difficulty: hard
+    explanation: "Harvey Keitel tient un second rôle dans le même film."
+
+  - question: "Quel film d'horreur de Tobe Hooper (1974) met en scène Leatherface ?"
+    choices: ["Halloween", "Massacre à la tronçonneuse", "Vendredi 13", "Les Dents de la mer"]
+    answer: 1
+    difficulty: easy
+    explanation: "Le film a été tourné avec un budget très modeste et reste une référence du cinéma d'horreur."
+
+  - question: "Qui a réalisé Le Parrain (1972) ?"
+    choices: ["Martin Scorsese", "Francis Ford Coppola", "Brian De Palma", "Sidney Lumet"]
+    answer: 1
+    difficulty: easy
+    explanation: "Le film a remporté l'Oscar du meilleur film en 1973."
+
+  - question: "Dans Retour vers le futur (1985), en quelle année Marty McFly se retrouve-t-il après son premier voyage dans le temps ?"
+    choices: ["1958", "1955", "1962", "1967"]
+    answer: 1
+    difficulty: easy
+    explanation: "Il y rencontre ses parents adolescents, Lorraine et George McFly."
+
+  - question: "Qui joue Marty McFly dans Retour vers le futur ?"
+    choices: ["Michael J. Fox", "Eric Stoltz", "Christopher Lloyd", "Crispin Glover"]
+    answer: 0
+    difficulty: hard
+    explanation: "Eric Stoltz avait été choisi au départ, avant d'être remplacé par Michael J. Fox."
+
+  - question: "Qui joue Vivian Ward dans Pretty Woman (1990) ?"
+    choices: ["Meg Ryan", "Sandra Bullock", "Demi Moore", "Julia Roberts"]
+    answer: 3
+    difficulty: easy
+    explanation: "Richard Gere y incarne Edward Lewis, un homme d'affaires."
+
+  - question: "Quel réalisateur italien a tourné Le Dernier Tango à Paris (1972) ?"
+    choices: ["Pier Paolo Pasolini", "Luchino Visconti", "Dario Argento", "Bernardo Bertolucci"]
+    answer: 3
+    difficulty: medium
+    explanation: "Marlon Brando et Maria Schneider y tiennent les rôles principaux."
+
+  - question: "Quel film de John Carpenter (1978) se déroule à Haddonfield, dans l'Illinois ?"
+    choices: ["Carrie", "Scream", "Sueurs froides", "Halloween"]
+    answer: 3
+    difficulty: easy
+    explanation: "Michael Myers y traque Laurie Strode, jouée par Jamie Lee Curtis."
+
+  - question: "Quel film de François Truffaut (1980) raconte la vie d'une troupe de théâtre pendant l'Occupation ?"
+    choices: ["La Nuit américaine", "L'Homme qui aimait les femmes", "Le Dernier Métro", "Baisers volés"]
+    answer: 2
+    difficulty: medium
+    explanation: "Catherine Deneuve y dirige la troupe d'un théâtre parisien, dont le directeur juif est caché."

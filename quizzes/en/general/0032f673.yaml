@@ -1,0 +1,115 @@
+theme: general
+lang: en
+time_per_question: 20
+questions:
+  - question: "What do you call a baby kangaroo?"
+    choices: [Joey, Cub, Kid, Calf]
+    answer: 0
+    difficulty: easy
+    explanation: "A joey stays in its mother's pouch until it is large enough to hop out on its own."
+
+  - question: "How many legs does a spider have?"
+    choices: ["6", "10", "8", "4"]
+    answer: 2
+    difficulty: easy
+
+  - question: "Which season comes after winter in the Northern Hemisphere?"
+    choices: [Autumn, Spring, Summer, Winter]
+    answer: 1
+    difficulty: easy
+
+  - question: "At what temperature in degrees Celsius does water freeze at sea level?"
+    choices: ["32", "100", "-10", "0"]
+    answer: 3
+    difficulty: easy
+
+  - question: "Which mammal is the only one capable of true, sustained flight?"
+    choices: [Bat, Flying squirrel, Sugar glider, Colugo]
+    answer: 0
+    difficulty: medium
+    explanation: "Gliders such as flying squirrels and colugos only glide; bats flap their wings to fly."
+    source: https://en.wikipedia.org/wiki/Bat
+
+  - question: "What is a group of crows called?"
+    choices: [Parliament, Gaggle, Murder, Pride]
+    answer: 2
+    difficulty: hard
+
+  - question: "Which gas makes up most of the air we breathe?"
+    choices: [Oxygen, Nitrogen, Argon, Carbon dioxide]
+    answer: 1
+    difficulty: medium
+    explanation: "Nitrogen accounts for about 78 percent of dry air, and oxygen for about 21 percent."
+
+  - question: "Which chess piece can only move diagonally?"
+    choices: [Knight, Rook, Queen, Bishop]
+    answer: 3
+    difficulty: easy
+
+  - question: "What is the name of the bone that protects the front of the knee?"
+    choices: [Patella, Femur, Tibia, Fibula]
+    answer: 0
+    difficulty: medium
+    source: https://en.wikipedia.org/wiki/Patella
+
+  - question: "Which element has the chemical symbol Fe?"
+    choices: [Lead, Tin, Iron, Copper]
+    answer: 2
+    difficulty: medium
+
+  - question: "How many cards are there in each suit of a standard 52-card deck?"
+    choices: ["12", "13", "14", "11"]
+    answer: 1
+    difficulty: medium
+
+  - question: "What colour do you get by mixing red and white paint?"
+    choices: [Purple, Orange, Brown, Pink]
+    answer: 3
+    difficulty: easy
+
+  - question: "Which Roman numeral stands for 50?"
+    choices: ["L", "C", "D", "M"]
+    answer: 0
+    difficulty: medium
+
+  - question: "Which ancient Greek philosopher founded the school called the Lyceum?"
+    choices: [Plato, Socrates, Aristotle, Pythagoras]
+    answer: 2
+    difficulty: hard
+    source: https://en.wikipedia.org/wiki/Aristotle
+
+  - question: "Which unit measures electric charge?"
+    choices: [Ampere, Coulomb, Volt, Ohm]
+    answer: 1
+    difficulty: hard
+    source: https://en.wikipedia.org/wiki/Coulomb
+
+  - question: "Which vitamin does the skin produce when exposed to sunlight?"
+    choices: [Vitamin A, Vitamin C, Vitamin K, Vitamin D]
+    answer: 3
+    difficulty: medium
+    explanation: "Skin makes vitamin D when ultraviolet B rays from the sun reach it."
+
+  - question: "Which bird is the national symbol of New Zealand?"
+    choices: [Kiwi, Kea, Tui, Moa]
+    answer: 0
+    difficulty: medium
+
+  - question: "Which Japanese art is the folding of paper into figures?"
+    choices: [Ikebana, Bonsai, Origami, Kintsugi]
+    answer: 2
+    difficulty: medium
+    source: https://en.wikipedia.org/wiki/Origami
+
+  - question: "In which year did the Gregorian calendar begin to be used?"
+    choices: ["1492", "1582", "1620", "1700"]
+    answer: 1
+    difficulty: hard
+    explanation: "Pope Gregory XIII introduced it in 1582, first in Catholic countries."
+    source: https://en.wikipedia.org/wiki/Gregorian_calendar
+
+  - question: "Who invented the first true electric battery, in 1800?"
+    choices: [Michael Faraday, Thomas Edison, Nikola Tesla, Alessandro Volta]
+    answer: 3
+    difficulty: hard
+    source: https://en.wikipedia.org/wiki/Alessandro_Volta

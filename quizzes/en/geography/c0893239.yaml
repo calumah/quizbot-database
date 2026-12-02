@@ -1,0 +1,114 @@
+theme: geography
+lang: en
+title: Geography
+time_per_question: 20
+questions:
+
+  - question: "Which is the largest ocean on Earth?"
+    choices: ["Pacific", "Atlantic", "Indian", "Arctic"]
+    answer: 0
+    difficulty: easy
+
+  - question: "Which river flows through London?"
+    choices: ["Severn", "Thames", "Mersey", "Trent"]
+    answer: 1
+    difficulty: medium
+
+  - question: "What is the capital of New Zealand?"
+    choices: ["Auckland", "Christchurch", "Wellington", "Dunedin"]
+    answer: 2
+    difficulty: easy
+    explanation: "Auckland is the largest city, but the seat of government is in Wellington."
+
+  - question: "Which sea lies between Italy and Croatia?"
+    choices: ["Ionian", "Aegean", "Tyrrhenian", "Adriatic"]
+    answer: 3
+    difficulty: medium
+
+  - question: "Which is the highest mountain in Africa?"
+    choices: ["Kilimanjaro", "Mount Kenya", "Toubkal", "Ruwenzori"]
+    answer: 0
+    difficulty: medium
+    explanation: "Kilimanjaro, in Tanzania, is a dormant volcano rising to nearly 5,900 metres."
+
+  - question: "Which is the largest hot desert in the world?"
+    choices: ["Gobi", "Sahara", "Kalahari", "Atacama"]
+    answer: 1
+    difficulty: medium
+    explanation: "The Sahara covers most of North Africa. Antarctica is larger overall, but it is a cold desert."
+
+  - question: "Which country is entirely surrounded by South Africa?"
+    choices: ["Eswatini", "Namibia", "Lesotho", "Botswana"]
+    answer: 2
+    difficulty: hard
+    explanation: "Lesotho is a mountainous kingdom, and one of only a few countries completely enclosed by another."
+
+  - question: "What is the capital of Turkey?"
+    choices: ["Istanbul", "Izmir", "Antalya", "Ankara"]
+    answer: 3
+    difficulty: medium
+    explanation: "Ankara became the capital in 1923, when the Republic of Turkey was founded."
+
+  - question: "Which country has the largest land area in the world?"
+    choices: ["Russia", "Canada", "China", "United States"]
+    answer: 0
+    difficulty: easy
+
+  - question: "Which is the only country whose national flag is not a quadrilateral?"
+    choices: ["Switzerland", "Nepal", "Jamaica", "Libya"]
+    answer: 1
+    difficulty: hard
+    explanation: "The flag of Nepal is made of two stacked pennants, which makes it unique among national flags."
+
+  - question: "Which lake is the deepest in the world?"
+    choices: ["Tanganyika", "Victoria", "Baikal", "Ladoga"]
+    answer: 2
+    difficulty: medium
+    explanation: "Lake Baikal in Siberia plunges more than 1,600 metres, deeper than any other lake."
+
+  - question: "Which country is home to the city of Kyoto?"
+    choices: ["China", "South Korea", "Vietnam", "Japan"]
+    answer: 3
+    difficulty: easy
+
+  - question: "Which river forms much of the border between Slovakia and Hungary?"
+    choices: ["Danube", "Tisza", "Drava", "Oder"]
+    answer: 0
+    difficulty: hard
+
+  - question: "Which is the largest island in the Mediterranean Sea?"
+    choices: ["Cyprus", "Sicily", "Sardinia", "Crete"]
+    answer: 1
+    difficulty: medium
+
+  - question: "What is the capital of Morocco?"
+    choices: ["Casablanca", "Marrakesh", "Rabat", "Fez"]
+    answer: 2
+    difficulty: hard
+    explanation: "Casablanca is the largest city, but Rabat is the political capital and seat of government."
+
+  - question: "Which river is the longest in Asia?"
+    choices: ["Ganges", "Mekong", "Indus", "Yangtze"]
+    answer: 3
+    difficulty: medium
+
+  - question: "Which tiny state lies entirely within the city of Rome?"
+    choices: ["Vatican City", "San Marino", "Monaco", "Liechtenstein"]
+    answer: 0
+    difficulty: easy
+
+  - question: "What is the capital of Bhutan?"
+    choices: ["Paro", "Thimphu", "Kathmandu", "Gangtok"]
+    answer: 1
+    difficulty: hard
+    explanation: "Thimphu is the capital and largest city of Bhutan, a kingdom in the Eastern Himalayas."
+
+  - question: "Which strait separates Spain from Morocco?"
+    choices: ["Bosphorus", "Dardanelles", "Strait of Gibraltar", "Bab-el-Mandeb"]
+    answer: 2
+    difficulty: medium
+
+  - question: "Which is the largest island in the Caribbean?"
+    choices: ["Hispaniola", "Jamaica", "Puerto Rico", "Cuba"]
+    answer: 3
+    difficulty: easy

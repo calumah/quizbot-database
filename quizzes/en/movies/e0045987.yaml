@@ -1,0 +1,137 @@
+theme: movies
+lang: en
+time_per_question: 20
+questions:
+  - question: "In the 1990 film Home Alone, what is the name of the boy left behind by his family?"
+    choices: ["Marv", "Kevin", "Harry", "Peter"]
+    answer: 1
+    difficulty: easy
+    explanation: "Macaulay Culkin plays the boy."
+
+  - question: "Which Disney film features the song 'Hakuna Matata'?"
+    choices: ["Aladdin", "Tarzan", "Mulan", "The Lion King"]
+    answer: 3
+    difficulty: easy
+    explanation: "Nathan Lane and Ernie Sabella sing the song as Timon and Pumbaa."
+
+  - question: "Who wrote the novel on which Jurassic Park (1993) is based?"
+    choices: ["Stephen King", "Peter Benchley", "Dan Brown", "Michael Crichton"]
+    answer: 3
+    difficulty: easy
+    explanation: "Crichton also wrote The Lost World, the novel that followed."
+    source: "https://en.wikipedia.org/wiki/Jurassic_Park_(novel)"
+
+  - question: "Which actor plays Forrest Gump in Robert Zemeckis's 1994 film?"
+    choices: ["Tom Cruise", "Robin Williams", "Tom Hanks", "Matt Damon"]
+    answer: 2
+    difficulty: easy
+    explanation: "The film won the Oscar for Best Picture, and Hanks won Best Actor."
+    source: "https://en.wikipedia.org/wiki/Forrest_Gump"
+
+  - question: "Which actor plays Maverick in Top Gun (1986)?"
+    choices: ["Val Kilmer", "Anthony Edwards", "Michael Douglas", "Tom Cruise"]
+    answer: 3
+    difficulty: easy
+    explanation: "Val Kilmer plays Iceman, Maverick's rival."
+    source: "https://en.wikipedia.org/wiki/Top_Gun"
+
+  - question: "Who played Rose DeWitt Bukater in Titanic (1997)?"
+    choices: ["Gwyneth Paltrow", "Winona Ryder", "Kate Winslet", "Cate Blanchett"]
+    answer: 2
+    difficulty: easy
+    explanation: "Leonardo DiCaprio plays Jack Dawson opposite her."
+    source: "https://en.wikipedia.org/wiki/Titanic_(1997_film)"
+
+  - question: "Which director made Pan's Labyrinth (2006)?"
+    choices: ["Alejandro González Iñárritu", "Alfonso Cuarón", "Pedro Almodóvar", "Guillermo del Toro"]
+    answer: 3
+    difficulty: medium
+    explanation: "The film won three Oscars: cinematography, art direction and makeup."
+    source: "https://en.wikipedia.org/wiki/Guillermo_del_Toro"
+
+  - question: "Which Quentin Tarantino film (2009) reimagines World War II with Brad Pitt as Lieutenant Aldo Raine?"
+    choices: ["Django Unchained", "Kill Bill", "The Hateful Eight", "Inglourious Basterds"]
+    answer: 3
+    difficulty: medium
+    explanation: "Christoph Waltz won the Oscar for Best Supporting Actor for his role as Hans Landa."
+    source: "https://en.wikipedia.org/wiki/Inglourious_Basterds"
+
+  - question: "In Dune (2021), what is the name of the desert planet where the spice melange is found?"
+    choices: ["Caladan", "Giedi Prime", "Arrakis", "Kaitain"]
+    answer: 2
+    difficulty: medium
+    explanation: "Arrakis is the only known source of the spice melange."
+
+  - question: "Which studio produced the animated film Shrek (2001)?"
+    choices: ["DreamWorks Animation", "Pixar", "Illumination", "Blue Sky Studios"]
+    answer: 0
+    difficulty: medium
+    explanation: "Shrek won the first Oscar for Best Animated Feature, in 2002."
+    source: "https://en.wikipedia.org/wiki/Shrek"
+
+  - question: "What is the name of the hotel in Stanley Kubrick's The Shining (1980)?"
+    choices: ["Grand Budapest Hotel", "Overlook Hotel", "Bates Motel", "Hotel California"]
+    answer: 1
+    difficulty: medium
+    explanation: "The film adapts a 1977 novel by Stephen King."
+    source: "https://en.wikipedia.org/wiki/The_Shining_(film)"
+
+  - question: "Who directed Her (2013), in which Joaquin Phoenix falls in love with an operating system?"
+    choices: ["Sofia Coppola", "Spike Jonze", "Wes Anderson", "Charlie Kaufman"]
+    answer: 1
+    difficulty: medium
+    explanation: "Scarlett Johansson voices Samantha, the operating system."
+    source: "https://en.wikipedia.org/wiki/Her_(film)"
+
+  - question: "Which film franchise introduced the character Ethan Hunt?"
+    choices: ["Mission: Impossible", "The Bourne Identity", "Jack Ryan", "Casino Royale"]
+    answer: 0
+    difficulty: medium
+    explanation: "Tom Cruise has played Ethan Hunt in every film since 1996."
+
+  - question: "Which Coen brothers film (1998) features Jeff Bridges as 'The Dude'?"
+    choices: ["The Big Lebowski", "Fargo", "O Brother, Where Art Thou?", "Barton Fink"]
+    answer: 0
+    difficulty: medium
+    explanation: "The Dude is loosely inspired by a real Los Angeles activist."
+    source: "https://en.wikipedia.org/wiki/The_Big_Lebowski"
+
+  - question: "Which comic-book writer made cameo appearances in most Marvel Cinematic Universe films, starting with Iron Man (2008)?"
+    choices: ["Kevin Feige", "Stan Lee", "Jon Favreau", "Sam Raimi"]
+    answer: 1
+    difficulty: medium
+    explanation: "Stan Lee's cameos became a running gag, and he appears in Iron Man as a party guest."
+    source: "https://en.wikipedia.org/wiki/Stan_Lee"
+
+  - question: "Which 1985 film by Akira Kurosawa adapts Shakespeare's King Lear?"
+    choices: ["Throne of Blood", "Kagemusha", "Ran", "Dreams"]
+    answer: 2
+    difficulty: hard
+    explanation: "Throne of Blood, Kurosawa's 1957 film, adapts Macbeth."
+    source: "https://en.wikipedia.org/wiki/Ran_(film)"
+
+  - question: "In Blade Runner (1982), what is the name of the replicant leader played by Rutger Hauer?"
+    choices: ["Leon Kowalski", "Roy Batty", "Pris Stratton", "Zhora"]
+    answer: 1
+    difficulty: hard
+    explanation: "Hauer improvised the famous 'tears in rain' speech."
+
+  - question: "Who directed The Third Man (1949)?"
+    choices: ["Carol Reed", "Alfred Hitchcock", "David Lean", "Michael Powell"]
+    answer: 0
+    difficulty: hard
+    explanation: "Graham Greene wrote the story, and the film is known for its zither score by Anton Karas."
+    source: "https://en.wikipedia.org/wiki/The_Third_Man"
+
+  - question: "Who composed the score of Psycho (1960)?"
+    choices: ["Bernard Herrmann", "Franz Waxman", "Miklós Rózsa", "Alfred Newman"]
+    answer: 0
+    difficulty: hard
+    explanation: "Herrmann's score for the shower scene is built on screeching strings."
+    source: "https://en.wikipedia.org/wiki/Bernard_Herrmann"
+
+  - question: "Which film, directed by Miloš Forman, earned Louise Fletcher an Oscar as Nurse Ratched?"
+    choices: ["Amadeus", "Hair", "One Flew Over the Cuckoo's Nest", "The Graduate"]
+    answer: 2
+    difficulty: hard
+    explanation: "It is one of only three films to win all five major Oscars: Picture, Director, Actor, Actress and Screenplay."

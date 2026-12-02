@@ -1,0 +1,429 @@
+theme: internet
+lang: fr
+time_per_question: 20
+questions:
+
+  # --- Histoire, protocoles & acronymes ---
+
+  - question: "Que signifie l'acronyme « URL » ?"
+    choices: ["Universal Remote Link", "Uniform Resource Locator", "Unified Record List", "User Routing Language"]
+    answer: 1
+    difficulty: easy
+    explanation: "Une URL est l'adresse d'une ressource sur le web : une page, une image, un fichier."
+
+  - question: "Que signifie l'abréviation « FAQ », très répandue sur les sites web ?"
+    choices: ["Fast Answer Query", "Frequently Asked Questions", "Free Access Quest", "Final Advice Quiz"]
+    answer: 1
+    difficulty: easy
+    explanation: "FAQ signifie « Frequently Asked Questions », les questions fréquemment posées."
+
+  - question: "Quel navigateur est développé par Apple ?"
+    choices: [Chrome, Firefox, Safari, Edge]
+    answer: 2
+    difficulty: easy
+
+  - question: "Quel moteur de recherche appartient à Microsoft ?"
+    choices: [Yahoo, Qwant, Ecosia, Bing]
+    answer: 3
+    difficulty: easy
+
+  - question: "Quelle entreprise a créé le navigateur Internet Explorer ?"
+    choices: [Netscape, Microsoft, Mozilla, Apple]
+    answer: 1
+    difficulty: easy
+    explanation: "Internet Explorer, lancé en 1995, a été le navigateur dominant de Microsoft pendant des années."
+
+  - question: "Quel est le port par défaut du protocole HTTPS ?"
+    choices: ["21", "80", "443", "8443"]
+    answer: 2
+    difficulty: medium
+    explanation: "HTTP utilise le port 80 et HTTPS le port 443 par défaut."
+
+  - question: "Quel est le port par défaut du protocole SSH ?"
+    choices: ["25", "22", "110", "143"]
+    answer: 1
+    difficulty: medium
+    explanation: "SSH utilise le port 22, SMTP le 25, POP3 le 110 et IMAP le 143."
+
+  - question: "Quel protocole sert à envoyer des courriels d'un serveur à un autre ?"
+    choices: [POP3, IMAP, FTP, SMTP]
+    answer: 3
+    difficulty: medium
+
+  - question: "Que fait le DNS (Domain Name System) ?"
+    choices: ["Chiffre les mots de passe", "Traduit un nom de domaine en adresse IP", "Compresse les vidéos en streaming", "Gère les paiements en ligne"]
+    answer: 1
+    difficulty: medium
+    explanation: "Le DNS fait office d'annuaire : il associe un nom lisible à l'adresse numérique du serveur."
+
+  - question: "En quelle année Ray Tomlinson a-t-il envoyé le premier courriel entre deux ordinateurs ?"
+    choices: ["1965", "1971", "1980", "1985"]
+    answer: 1
+    difficulty: hard
+    explanation: "En 1971, sur ARPANET, Ray Tomlinson choisit aussi le symbole @ pour séparer le nom de l'utilisateur de celui de la machine."
+    source: https://fr.wikipedia.org/wiki/Ray_Tomlinson
+
+  - question: "Qui a conçu le langage JavaScript en 1995, en une dizaine de jours, chez Netscape ?"
+    choices: ["Brendan Eich", "Guido van Rossum", "James Gosling", "Larry Wall"]
+    answer: 0
+    difficulty: hard
+    explanation: "Brendan Eich a écrit la première version de JavaScript pour Netscape Navigator."
+
+  - question: "Quel navigateur graphique, né au NCSA en 1993, a largement popularisé le web auprès du grand public ?"
+    choices: [Lynx, Gopher, Mosaic, Arena]
+    answer: 2
+    difficulty: hard
+    explanation: "Mosaic, premier navigateur graphique à succès, a ouvert la voie à Netscape puis à Internet Explorer."
+
+  - question: "Quel fut le premier message transmis sur ARPANET, en octobre 1969 ?"
+    choices: [LOGIN, HELLO, LO, TEST]
+    answer: 2
+    difficulty: hard
+    explanation: "Le système ayant planté, seules les deux premières lettres de « LOGIN » sont arrivées à destination."
+
+  - question: "Que signifie l'acronyme « CSS » dans la création de pages web ?"
+    choices: [Cascading Style Sheets, Computer Style Syntax, Creative Structure System, Coded Site Script]
+    answer: 0
+    difficulty: medium
+    explanation: "Les feuilles de style en cascade définissent l'apparence des pages écrites en HTML."
+
+  - question: "Quelles deux personnes ont conçu le protocole TCP/IP au milieu des années 1970 ?"
+    choices: ["Bill Gates et Paul Allen", "Tim Berners-Lee et Robert Cailliau", "Larry Page et Sergey Brin", "Vint Cerf et Bob Kahn"]
+    answer: 3
+    difficulty: hard
+
+  - question: "Quel terme, popularisé en 2004 par Tim O'Reilly, désigne un web centré sur les contenus créés par les internautes ?"
+    choices: ["Web 2.0", "Web 3.0", "Web sémantique", "Web profond"]
+    answer: 0
+    difficulty: medium
+
+  - question: "Quel terme a été forgé par Ted Nelson en 1963 pour désigner des documents reliés entre eux par des liens ?"
+    choices: [Hypertexte, Cyberespace, Multimédia, Infobahn]
+    answer: 0
+    difficulty: hard
+
+  - question: "Quel protocole, né en 1991 à l'université du Minnesota, permettait de naviguer dans des menus de fichiers avant le web ?"
+    choices: [Telnet, Usenet, Kermit, Gopher]
+    answer: 3
+    difficulty: hard
+
+  # --- Entreprises & fondateurs ---
+
+  - question: "Qui a fondé Amazon en 1994 ?"
+    choices: [Steve Jobs, Jeff Bezos, Mark Zuckerberg, Reed Hastings]
+    answer: 1
+    difficulty: easy
+
+  - question: "Qui a fondé Wikipédia avec Larry Sanger en 2001 ?"
+    choices: [Jimmy Wales, Jack Dorsey, Pierre Omidyar, Ben Silbermann]
+    answer: 0
+    difficulty: medium
+
+  - question: "Qui a fondé eBay en 1995 sous le nom d'Auction Web ?"
+    choices: [Jeff Bezos, Reed Hastings, Pierre Omidyar, Chad Hurley]
+    answer: 2
+    difficulty: medium
+
+  - question: "En quelle année Netflix, à l'origine service de location de DVD par correspondance, a-t-il été fondé ?"
+    choices: ["1995", "1997", "1999", "2001"]
+    answer: 1
+    difficulty: medium
+
+  - question: "Quels trois fondateurs ont créé YouTube en 2005 ?"
+    choices: ["Mark Zuckerberg et Dustin Moskovitz", "Sergey Brin et Larry Page", "Jack Dorsey et Biz Stone", "Chad Hurley, Steve Chen et Jawed Karim"]
+    answer: 3
+    difficulty: hard
+    explanation: "Les trois anciens employés de PayPal ont lancé YouTube en février 2005."
+
+  - question: "Quel site communautaire, créé en 2005 par Steve Huffman et Alexis Ohanian, est organisé en forums thématiques ?"
+    choices: [Reddit, Digg, Tumblr, Pinterest]
+    answer: 0
+    difficulty: medium
+
+  - question: "Quel site de questions-réponses pour développeurs a été lancé en 2008 par Jeff Atwood et Joel Spolsky ?"
+    choices: [Quora, GitHub, "Stack Overflow", "Hacker News"]
+    answer: 2
+    difficulty: medium
+
+  - question: "Quelle société a été rebaptisée Meta en octobre 2021 ?"
+    choices: [Google, Twitter, Microsoft, Facebook]
+    answer: 3
+    difficulty: easy
+
+  - question: "Quel géant a racheté la plateforme GitHub en 2018 pour environ 7,5 milliards de dollars ?"
+    choices: [Google, Microsoft, Amazon, IBM]
+    answer: 1
+    difficulty: medium
+
+  - question: "Quelle entreprise a acquis la start-up Android en 2005 ?"
+    choices: [Google, Apple, Samsung, Nokia]
+    answer: 0
+    difficulty: medium
+
+  - question: "Quel entrepreneur chinois a fondé Alibaba à Hangzhou en 1999 ?"
+    choices: ["Jack Ma", "Robin Li", "Pony Ma", "Ren Zhengfei"]
+    answer: 0
+    difficulty: hard
+
+  - question: "Quel entrepreneur français a fondé l'opérateur Free ?"
+    choices: [Patrick Drahi, Vincent Bolloré, Pierre Kosciusko-Morizet, Xavier Niel]
+    answer: 3
+    difficulty: hard
+
+  - question: "Qui a fondé la messagerie Telegram en 2013 ?"
+    choices: ["Pavel Durov", "Evan Spiegel", "Kevin Systrom", "Jan Koum"]
+    answer: 0
+    difficulty: medium
+
+  - question: "Quel réseau social de tableaux d'épingles d'idées, lancé en 2010, a été fondé par Ben Silbermann ?"
+    choices: [Tumblr, Flickr, Instagram, Pinterest]
+    answer: 3
+    difficulty: medium
+
+  - question: "Quel service de microblogging a été cofondé en 2006 par Jack Dorsey ?"
+    choices: [Tumblr, Twitter, Digg, Vine]
+    answer: 1
+    difficulty: medium
+
+  - question: "Dans quel pays nordique a été fondée la plateforme de streaming musical Spotify, en 2006 ?"
+    choices: [Norvège, Danemark, Suède, Finlande]
+    answer: 2
+    difficulty: medium
+
+  # --- Réseaux sociaux, messagerie & streaming ---
+
+  - question: "En quelle année Gmail a-t-il été lancé par Google ?"
+    choices: ["2002", "2004", "2006", "2008"]
+    answer: 1
+    difficulty: medium
+    explanation: "Gmail a été annoncé le 1er avril 2004, ce qui a fait douter beaucoup d'internautes de son sérieux."
+
+  - question: "Quelle application de vidéos courtes en boucle de six secondes, lancée en 2013, a fermé en 2017 ?"
+    choices: [Instagram, Dailymotion, Vine, Periscope]
+    answer: 2
+    difficulty: easy
+
+  - question: "Quelle chaîne de streaming vidéo a été rachetée par Amazon en 2014 ?"
+    choices: [Twitch, Dailymotion, Vimeo, Mixer]
+    answer: 0
+    difficulty: easy
+
+  - question: "Quelle application, lancée en 2011, a popularisé les messages photo éphémères qui s'effacent après consultation ?"
+    choices: [Facebook, Instagram, WeChat, Snapchat]
+    answer: 3
+    difficulty: easy
+
+  - question: "Quel réseau social a popularisé le bouton « J'aime » en 2009 ?"
+    choices: [Twitter, "Google+", MySpace, Facebook]
+    answer: 3
+    difficulty: easy
+
+  - question: "Quelle application chinoise, développée par Tencent, combine messagerie, paiement et réseau social ?"
+    choices: [WeChat, Weibo, Douyin, Taobao]
+    answer: 0
+    difficulty: hard
+
+  - question: "Quel réseau social, lancé par Meta en juillet 2023, vise à concurrencer X ?"
+    choices: [Threads, Bluesky, Mastodon, Snapchat]
+    answer: 0
+    difficulty: easy
+
+  - question: "Quelle application de messagerie chiffrée est éditée par la Signal Foundation ?"
+    choices: [Telegram, Threema, Signal, Viber]
+    answer: 2
+    difficulty: medium
+
+  - question: "Qui a proposé en 2007 l'usage du hashtag « # » sur Twitter ?"
+    choices: [Jack Dorsey, Biz Stone, Chris Messina, Evan Williams]
+    answer: 2
+    difficulty: hard
+
+  - question: "Quel réseau social a lancé les Reels, de courtes vidéos verticales, en 2020 ?"
+    choices: [TikTok, Snapchat, YouTube, Instagram]
+    answer: 3
+    difficulty: easy
+
+  - question: "Quelle application de messagerie appartient à Meta et est reconnaissable à son logo vert ?"
+    choices: [Messenger, Telegram, Viber, WhatsApp]
+    answer: 3
+    difficulty: easy
+
+  - question: "Sur Reddit, comment appelle-t-on un vote positif sous un message ?"
+    choices: [Downvote, Upvote, Like, Star]
+    answer: 1
+    difficulty: medium
+
+  # --- Culture internet, mèmes & jargon ---
+
+  - question: "Que désigne le mot « spam » en informatique ?"
+    choices: ["Des messages non sollicités envoyés en masse", "Un virus qui efface le disque", "Un réseau privé virtuel", "Un format de fichier audio"]
+    answer: 0
+    difficulty: easy
+
+  - question: "Quel mot français, né de la contraction de « poubelle » et « courriel », désigne un courriel indésirable ?"
+    choices: [Pourriel, Spamel, Mélocourriel, Indésirmail]
+    answer: 0
+    difficulty: medium
+
+  - question: "Que signifie l'abréviation « GIF » ?"
+    choices: [Global Image Format, Graphics Interchange Format, General Image Filter, Graphic Internet File]
+    answer: 1
+    difficulty: easy
+
+  - question: "Quel mot japonais, signifiant « image de caractère », a donné son nom aux pictogrammes des messageries ?"
+    choices: [Kawaii, Manga, Otaku, Emoji]
+    answer: 3
+    difficulty: easy
+
+  - question: "Quel mot, élu « mot de l'année » par Oxford en 2013, désigne un autoportrait pris avec un smartphone ?"
+    choices: [Selfie, Hashtag, Emoji, Podcast]
+    answer: 0
+    difficulty: medium
+
+  - question: "Quel est le nom du mème du chien shiba, popularisé vers 2013 avec des textes colorés en comic sans ?"
+    choices: [Akita, Corgi, Doge, Husky]
+    answer: 2
+    difficulty: medium
+
+  - question: "Quel mème, une vidéo de chat aux couleurs de l'arc-en-ciel lancée en 2011, est devenu célèbre ?"
+    choices: ["Grumpy Cat", "Keyboard Cat", "Lil Bub", "Nyan Cat"]
+    answer: 3
+    difficulty: medium
+
+  - question: "Quel mème de 2013, mettant en scène des danseurs déguisés qui s'agitent à tour de rôle, a donné lieu à des milliers de versions ?"
+    choices: [Gangnam Style, "Harlem Shake", Macarena, Floss]
+    answer: 1
+    difficulty: medium
+
+  - question: "Quel mème né en 2005 dans World of Warcraft montre un joueur qui charge seul dans un donjon en criant son nom ?"
+    choices: [Pwned, Noob, "Leeroy Jenkins", Lolcat]
+    answer: 2
+    difficulty: hard
+
+  - question: "Dans quel sens le biologiste Richard Dawkins a-t-il employé le mot « mème » en 1976 ?"
+    choices: ["Une vidéo virale", "Une légende urbaine", "Un élément culturel transmis par imitation", "Une blague en ligne"]
+    answer: 2
+    difficulty: hard
+
+  - question: "Quel terme désigne un contenu sensationnel et racoleur, conçu pour attirer les clics ?"
+    choices: [Clickbait, Spoiler, Teaser, Trailer]
+    answer: 0
+    difficulty: medium
+
+  - question: "Dans le jargon des forums, qu'est-ce qu'un « lurker » ?"
+    choices: ["Un hacker", "Un modérateur", "Un programmeur", "Un membre qui lit sans jamais écrire"]
+    answer: 3
+    difficulty: medium
+
+  - question: "Quel lycéen québécois, diffusé en 2003 après avoir été filmé en train de mimer un sabre laser, est devenu le mème « Star Wars Kid » ?"
+    choices: ["Numa Numa", "Chocolate Rain", "Star Wars Kid", "Charlie bit my finger"]
+    answer: 2
+    difficulty: hard
+    explanation: "Ghyslain Raza, dont la vidéo a été diffusée sans son accord, est devenu l'un des premiers mèmes viraux de l'histoire."
+
+  - question: "Quel défi viral de 2014, consistant à se verser un seau d'eau glacée sur la tête, soutenait la recherche sur la SLA ?"
+    choices: ["Mannequin Challenge", "Ice Bucket Challenge", "Cold Shower Trend", "Frozen Water Game"]
+    answer: 1
+    difficulty: medium
+
+  - question: "Que signifie « MDR » dans une conversation en ligne ?"
+    choices: ["Mise à jour de référence", "Mode de recherche", "Ma date de retour", "Mort de rire"]
+    answer: 3
+    difficulty: easy
+
+  - question: "Sur internet, que signifie l'abréviation « PTDR » ?"
+    choices: ["Pas trop de rire", "Pour tout de rien", "Parle trop direct", "Pété de rire"]
+    answer: 3
+    difficulty: medium
+
+  # --- Sécurité, événements & cadre légal ---
+
+  - question: "Quel ver informatique, créé en 1988 par un étudiant de Cornell, a touché une part importante d'internet naissant ?"
+    choices: [ILOVEYOU, "Morris Worm", Melissa, "Code Red"]
+    answer: 1
+    difficulty: hard
+
+  - question: "Quel rançongiciel mondial de mai 2017 a exploité une faille de Windows ?"
+    choices: [WannaCry, Petya, Stuxnet, Conficker]
+    answer: 0
+    difficulty: hard
+
+  - question: "Quelle faille de sécurité, découverte en 2014, a touché la bibliothèque de chiffrement OpenSSL ?"
+    choices: [Shellshock, Meltdown, Heartbleed, Log4Shell]
+    answer: 2
+    difficulty: medium
+
+  - question: "Comment appelle-t-on une attaque qui sature un serveur de requêtes envoyées depuis de nombreuses machines ?"
+    choices: [Phishing, Spoofing, Sniffing, DDoS]
+    answer: 3
+    difficulty: hard
+
+  - question: "Comment appelle-t-on une escroquerie qui imite un site ou un message pour voler des identifiants ?"
+    choices: [Le spoiler, "Le phishing (hameçonnage)", Le streaming, Le cloud]
+    answer: 1
+    difficulty: medium
+
+  - question: "Que signifie l'acronyme « VPN » ?"
+    choices: [Virtual Private Network, Verified Public Node, Video Protocol Network, Virtual Phone Number]
+    answer: 0
+    difficulty: medium
+
+  - question: "Quel est le nom de la réglementation européenne sur les données personnelles, applicable depuis mai 2018 ?"
+    choices: ["La loi Hadopi", "La loi Informatique et Libertés", "Le RGPD", "Le DMA"]
+    answer: 2
+    difficulty: medium
+
+  - question: "Comment s'appelle la loi française de 2009 qui a créé l'Hadopi ?"
+    choices: ["Loi Informatique", "Loi Numérique", "Loi Internet Libre", "Loi Création et Internet"]
+    answer: 3
+    difficulty: hard
+
+  - question: "Quel service de partage de musique en pair à pair, fermé en 2001 après des procès, a popularisé le téléchargement ?"
+    choices: [Megaupload, Napster, Kazaa, Limewire]
+    answer: 1
+    difficulty: hard
+
+  - question: "Quel protocole de partage de fichiers, créé par Bram Cohen en 2001, télécharge un fichier par morceaux depuis plusieurs sources à la fois ?"
+    choices: [eMule, Gnutella, BitTorrent, FastTrack]
+    answer: 2
+    difficulty: medium
+
+  - question: "Quel réseau social a longtemps eu pour symbole un petit oiseau bleu ?"
+    choices: [Facebook, Twitter, Instagram, Snapchat]
+    answer: 1
+    difficulty: easy
+
+  - question: "Quel navigateur a pour logo un renard roux ?"
+    choices: [Firefox, Chrome, Safari, Opera]
+    answer: 0
+    difficulty: easy
+
+  - question: "Quel réseau social est connu pour ses photos partagées avec des filtres ?"
+    choices: [Flickr, Tumblr, Pinterest, Instagram]
+    answer: 3
+    difficulty: easy
+
+  - question: "Quel moteur de recherche a pour logo un « G » multicolore ?"
+    choices: [Bing, Qwant, Google, Yahoo]
+    answer: 2
+    difficulty: easy
+
+  - question: "Quel service de vidéos, propriété de Google, est né en 2005 ?"
+    choices: [Dailymotion, Vimeo, YouTube, Twitch]
+    answer: 2
+    difficulty: easy
+
+  - question: "Dans une adresse courriel, comment s'appelle le symbole qui sépare le nom de l'utilisateur du domaine ?"
+    choices: ["L'arobase", "Le dièse", "Le tilde", "Le tiret"]
+    answer: 0
+    difficulty: easy
+
+  - question: "Quelle société a développé le langage de programmation Java ?"
+    choices: [Apple, IBM, "Sun Microsystems", Borland]
+    answer: 2
+    difficulty: medium
+
+  - question: "Quel terminal télématique, distribué massivement en France à partir des années 1980, précédait l'internet grand public ?"
+    choices: [Webtel, Minitel, Intelcom, Cyberphone]
+    answer: 1
+    difficulty: medium

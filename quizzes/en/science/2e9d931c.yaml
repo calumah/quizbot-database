@@ -1,0 +1,131 @@
+theme: science
+lang: en
+title: Science
+time_per_question: 20
+questions:
+
+
+  - question: "What is the largest planet in the Solar System?"
+    choices: [Jupiter, Saturn, Neptune, Uranus]
+    answer: 0
+    difficulty: easy
+    explanation: "Jupiter is more than twice as massive as all the other planets combined."
+
+  - question: "Which organ pumps blood through the human body?"
+    choices: [Liver, Heart, Lungs, Kidneys]
+    answer: 1
+    difficulty: easy
+    explanation: "It beats roughly 100,000 times a day."
+
+  - question: "What is the hardest natural substance?"
+    choices: [Gold, Iron, Diamond, Quartz]
+    answer: 2
+    difficulty: easy
+    explanation: "Diamond scores 10 on the Mohs hardness scale."
+
+  - question: "How many legs does a spider have?"
+    choices: ["6", "10", "12", "8"]
+    answer: 3
+    difficulty: easy
+    explanation: "Spiders are arachnids, not insects, which have six legs."
+
+  - question: "What force keeps the Moon in orbit around the Earth?"
+    choices: [Gravity, Magnetism, Friction, Tension]
+    answer: 0
+    difficulty: easy
+    explanation: "Gravity also causes the tides on Earth."
+
+  - question: "At sea level, at what temperature in degrees Celsius does water boil?"
+    choices: ["50", "100", "80", "120"]
+    answer: 1
+    difficulty: easy
+    explanation: "At standard atmospheric pressure, water boils at 100 degrees Celsius."
+
+  - question: "Who formulated the theory of general relativity?"
+    choices: [Niels Bohr, Isaac Newton, Albert Einstein, Max Planck]
+    answer: 2
+    difficulty: medium
+    explanation: "Einstein published general relativity in 1915."
+    source: "https://en.wikipedia.org/wiki/Albert_Einstein"
+
+  - question: "What is the most abundant gas in Earth's atmosphere?"
+    choices: [Oxygen, Argon, Carbon dioxide, Nitrogen]
+    answer: 3
+    difficulty: medium
+    explanation: "Nitrogen makes up about 78 percent of dry air."
+
+  - question: "Which element has the atomic number 6?"
+    choices: [Carbon, Oxygen, Nitrogen, Boron]
+    answer: 0
+    difficulty: medium
+    explanation: "Carbon is the basis of organic chemistry."
+
+  - question: "Who discovered penicillin in 1928?"
+    choices: [Louis Pasteur, Alexander Fleming, Robert Koch, Joseph Lister]
+    answer: 1
+    difficulty: medium
+    explanation: "He noticed a mould killing bacteria in a culture dish."
+    source: "https://en.wikipedia.org/wiki/Alexander_Fleming"
+
+  - question: "How many chromosomes does a typical human body cell contain?"
+    choices: ["23", "48", "46", "92"]
+    answer: 2
+    difficulty: medium
+    explanation: "That makes 23 pairs, one chromosome of each pair from each parent."
+
+  - question: "What is the SI unit of electrical resistance?"
+    choices: [Volt, Ampere, Watt, Ohm]
+    answer: 3
+    difficulty: medium
+    explanation: "It is named after the German physicist Georg Ohm."
+
+  - question: "Which planet has the fastest winds in the Solar System?"
+    choices: [Neptune, Uranus, Jupiter, Saturn]
+    answer: 0
+    difficulty: medium
+    explanation: "Its winds can exceed 2,000 km/h."
+
+  - question: "What is the energy unit in the SI system?"
+    choices: [Newton, Joule, Watt, Pascal]
+    answer: 1
+    difficulty: medium
+    explanation: "One joule is the work done by a force of one newton over one metre."
+
+  - question: "Who proved Fermat's Last Theorem?"
+    choices: [Grigori Perelman, Terence Tao, Andrew Wiles, Henri Poincaré]
+    answer: 2
+    difficulty: hard
+    explanation: "Wiles proved it in 1995, more than three centuries after Fermat wrote the claim."
+    source: "https://en.wikipedia.org/wiki/Andrew_Wiles"
+
+  - question: "What particle mediates the electromagnetic force?"
+    choices: [Gluon, W boson, Graviton, Photon]
+    answer: 3
+    difficulty: hard
+    explanation: "The photon is the force carrier of electromagnetism."
+
+  - question: "Who discovered the neutron in 1932?"
+    choices: [James Chadwick, Ernest Rutherford, Niels Bohr, J. J. Thomson]
+    answer: 0
+    difficulty: hard
+    explanation: "He received the Nobel Prize in Physics in 1935 for this discovery."
+    source: "https://en.wikipedia.org/wiki/James_Chadwick"
+
+  - question: "Which disease was declared eradicated worldwide in 1980?"
+    choices: [Polio, Smallpox, Measles, Tuberculosis]
+    answer: 1
+    difficulty: hard
+    explanation: "It is the only human disease eradicated so far."
+
+  - question: "What is the name of the number 1 followed by 100 zeros?"
+    choices: [Million, Billion, Googol, Googolplex]
+    answer: 2
+    difficulty: hard
+    explanation: "A googolplex is 10 raised to the power of a googol."
+
+  - question: "Which metal is the best conductor of electricity at room temperature?"
+    choices: [Copper, Gold, Aluminium, Silver]
+    answer: 3
+    difficulty: medium
+    explanation: "Copper is far cheaper, so it is the one used in most wiring."
+

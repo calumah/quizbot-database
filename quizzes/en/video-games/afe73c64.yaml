@@ -1,0 +1,106 @@
+theme: video-games
+lang: en
+time_per_question: 20
+questions:
+  - question: "Which company developed Pokémon Red and Blue?"
+    choices: [Game Freak, HAL Laboratory, Capcom, Konami]
+    answer: 0
+    difficulty: hard
+    explanation: "Nintendo published the games, while Game Freak developed them."
+  - question: "What is the name of the power-up that lets Mario throw fireballs in Super Mario Bros.?"
+    choices: [Super Star, Fire Flower, Super Mushroom, Super Leaf]
+    answer: 1
+    difficulty: easy
+    explanation: "The Fire Flower lets Mario throw fireballs in Super Mario Bros. (1985)."
+  - question: "Which Japanese company created Pac-Man?"
+    choices: [Taito, Sega, Namco, Konami]
+    answer: 2
+    difficulty: medium
+    explanation: "Pac-Man was released in 1980 and became a global arcade hit."
+    source: https://en.wikipedia.org/wiki/Pac-Man
+  - question: "Which video game series is known for its mascot Vault Boy?"
+    choices: [BioShock, Doom, Half-Life, Fallout]
+    answer: 3
+    difficulty: medium
+    explanation: "Vault Boy is a thumbs-up mascot who appears throughout the Fallout series."
+  - question: "What does RPG stand for in video games?"
+    choices: [Role-playing game, Rapid Pixel Generator, Real-time Physics Game, Remote Play Gateway]
+    answer: 0
+    difficulty: easy
+    explanation: "Role-playing games let players develop a character's stats and story."
+  - question: "What kind of creature is Kazooie, Banjo's partner in Banjo-Kazooie?"
+    choices: [A squirrel, A bird, A dragon, A rabbit]
+    answer: 1
+    difficulty: medium
+    explanation: "Kazooie is a red breegull who rides in Banjo's backpack."
+  - question: "What is the name of the protagonist of Hades (2020)?"
+    choices: [Orpheus, Achilles, Zagreus, Theseus]
+    answer: 2
+    difficulty: medium
+    explanation: "Zagreus is the son of Hades, trying to escape the Underworld."
+  - question: "Which Street Fighter II fighter is a Brazilian with green skin and electric attacks?"
+    choices: [Zangief, Dhalsim, Guile, Blanka]
+    answer: 3
+    difficulty: hard
+    explanation: "Blanka was raised in the Brazilian jungle after a plane crash."
+  - question: "Which Sony mascot is a purple dragon?"
+    choices: [Spyro, Crash, Ratchet, Sly Cooper]
+    answer: 0
+    difficulty: medium
+    explanation: "Spyro the Dragon was created by Insomniac Games for PlayStation in 1998."
+  - question: "In The Elder Scrolls V: Skyrim, what title lets the player absorb dragon souls?"
+    choices: [Greybeard, Dragonborn, Harbinger, Nightingale]
+    answer: 1
+    difficulty: medium
+    explanation: "The Dragonborn can use the \"Thu'um\", the language of dragons."
+  - question: "Which engine powers Half-Life 2 (2004)?"
+    choices: [Unreal Engine, id Tech, Source, CryEngine]
+    answer: 2
+    difficulty: hard
+    explanation: "Valve's Source engine also powered Portal and Team Fortress 2."
+    source: https://en.wikipedia.org/wiki/Half-Life_2
+  - question: "Which Grand Theft Auto game is set in the fictional city of Vice City?"
+    choices: [Grand Theft Auto III, "Grand Theft Auto: San Andreas", Grand Theft Auto IV, "Grand Theft Auto: Vice City"]
+    answer: 3
+    difficulty: medium
+    explanation: "Vice City, released in 2002, is set in a fictional 1980s city."
+  - question: "In which game can you find the Companion Cube?"
+    choices: [Portal, Half-Life, Left 4 Dead, Team Fortress 2]
+    answer: 0
+    difficulty: easy
+    explanation: "The Companion Cube is a cube with a heart drawn on one of its faces."
+  - question: "Which company created the Street Fighter series?"
+    choices: [SNK, Capcom, Konami, Sega]
+    answer: 1
+    difficulty: easy
+    explanation: "Street Fighter debuted in arcades in 1987."
+  - question: "What does MMO stand for in video games?"
+    choices: [Mobile media overlay, Multi-monitor output, Massively multiplayer online, Mouse and motion orientation]
+    answer: 2
+    difficulty: easy
+    explanation: "MMO games such as World of Warcraft host thousands of players in the same world."
+  - question: "Which company released the Steam Deck handheld?"
+    choices: [Nintendo, Razer, Sony, Valve]
+    answer: 3
+    difficulty: easy
+    explanation: "The Steam Deck, released in 2022, runs Steam games on a portable device."
+  - question: "What does the acronym DotA, origin of Dota 2, stand for?"
+    choices: [Defense of the Ancients, Dawn of the Ancients, Destroyers of the Abyss, Dungeons of the Ancients]
+    answer: 0
+    difficulty: hard
+    explanation: "DotA was a custom map for Warcraft III before Valve made Dota 2."
+  - question: "Which company completed its acquisition of ZeniMax Media, parent of Bethesda, in 2021?"
+    choices: [Sony, Microsoft, Tencent, Electronic Arts]
+    answer: 1
+    difficulty: hard
+    explanation: "The deal, announced in 2020, brought Bethesda, id Software and Arkane under Microsoft."
+  - question: "Which video game series features the Chocobo, a large yellow bird?"
+    choices: [Dragon Quest, Persona, Final Fantasy, Xenoblade Chronicles]
+    answer: 2
+    difficulty: medium
+    explanation: "Chocobos are riding birds that appear across many Final Fantasy games."
+  - question: "Which Nintendo console, released in 2012, featured a controller with a built-in touchscreen?"
+    choices: [Wii, Nintendo 3DS, GameCube, Wii U]
+    answer: 3
+    difficulty: medium
+    explanation: "The Wii U's GamePad screen let players use the game without the TV."

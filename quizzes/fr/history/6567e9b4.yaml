@@ -1,0 +1,534 @@
+theme: history
+lang: fr
+title: Histoire
+time_per_question: 20
+questions:
+
+  - question: "Qui a fait construire la grande pyramide de Gizeh ?"
+    choices: ["Ramsès II", "Toutânkhamon", "Akhenaton", "Khéops"]
+    answer: 3
+    difficulty: easy
+    explanation: "Khéops, pharaon de la IVe dynastie, vers 2560 av. J.-C."
+
+  - question: "Quel peuple de Mésopotamie a inventé l'écriture cunéiforme ?"
+    choices: ["Les Égyptiens", "Les Phéniciens", "Les Sumériens", "Les Hittites"]
+    answer: 2
+    difficulty: easy
+    explanation: "Ils l'utilisent dès la fin du IVe millénaire av. J.-C."
+
+  - question: "Quel général carthaginois a traversé les Alpes avec des éléphants pendant la deuxième guerre punique ?"
+    choices: ["Hamilcar", "Hannibal", "Massinissa", "Magon"]
+    answer: 1
+    difficulty: medium
+    explanation: "En 218 av. J.-C., il surprend Rome en franchissant les Alpes."
+    source: https://fr.wikipedia.org/wiki/Hannibal
+
+  - question: "Qui a conquis la Gaule entre 58 et 50 av. J.-C. ?"
+    choices: ["Pompée", "Auguste", "Jules César", "Crassus"]
+    answer: 2
+    difficulty: easy
+    explanation: "Il raconte cette conquête dans ses Commentaires sur la guerre des Gaules."
+    source: https://fr.wikipedia.org/wiki/Guerre_des_Gaules
+
+  - question: "Quel philosophe athénien a été condamné à boire la ciguë en 399 av. J.-C. ?"
+    choices: ["Platon", "Aristote", "Diogène", "Socrate"]
+    answer: 3
+    difficulty: medium
+    explanation: "Accusé d'impiété et de corruption de la jeunesse."
+    source: https://fr.wikipedia.org/wiki/Socrate
+
+  - question: "Lors de quelle bataille de 480 av. J.-C. Léonidas et ses Spartiates ont-ils tenu tête à l'armée perse ?"
+    choices: ["Marathon", "Les Thermopyles", "Salamine", "Platées"]
+    answer: 1
+    difficulty: medium
+    explanation: "Un sentier de contournement permet aux Perses de les encercler."
+    source: https://fr.wikipedia.org/wiki/Bataille_des_Thermopyles
+
+  - question: "En quelle année a eu lieu la bataille de Marathon ?"
+    choices: ["480 av. J.-C.", "490 av. J.-C.", "431 av. J.-C.", "401 av. J.-C."]
+    answer: 1
+    difficulty: hard
+    explanation: "Victoire athénienne sur l'armée perse de Darius Ier."
+    source: https://fr.wikipedia.org/wiki/Bataille_de_Marathon
+
+  - question: "Quel empereur chinois unifie la Chine en 221 av. J.-C. ?"
+    choices: ["Han Wudi", "Tang Taizong", "Kangxi", "Qin Shi Huangdi"]
+    answer: 3
+    difficulty: hard
+    explanation: "Il impose une écriture, des poids et mesures et une monnaie communs."
+
+  - question: "Quel est le premier empereur romain ?"
+    choices: ["Jules César", "Néron", "Caligula", "Auguste"]
+    answer: 3
+    difficulty: easy
+    explanation: "Octave prend le titre d'Auguste en 27 av. J.-C."
+    source: https://fr.wikipedia.org/wiki/Auguste
+
+  - question: "Quel empereur byzantin fait compiler le droit romain au VIe siècle ?"
+    choices: ["Héraclius", "Justinien Ier", "Basile II", "Constantin Ier"]
+    answer: 1
+    difficulty: hard
+    explanation: "Le Corpus juris civilis est à la base du droit civil de nombreux pays."
+    source: https://fr.wikipedia.org/wiki/Justinien_Ier
+
+  - question: "Quel fleuve a vu naître la civilisation égyptienne ?"
+    choices: ["Le Tigre", "Le Nil", "Le Gange", "L'Euphrate"]
+    answer: 1
+    difficulty: easy
+    explanation: "Ses crues annuelles fertilisent les terres cultivées."
+
+  - question: "Quel roi de Babylone fait graver un code de lois sur une stèle de basalte ?"
+    choices: ["Sargon d'Akkad", "Hammourabi", "Nabuchodonosor II", "Assurbanipal"]
+    answer: 1
+    difficulty: medium
+    explanation: "La stèle rassemble environ 280 articles de droit."
+
+  - question: "Quelle femme règne en pharaon sur l'Égypte vers 1479-1458 av. J.-C. ?"
+    choices: ["Hatchepsout", "Néfertiti", "Cléopâtre VII", "Nefertari"]
+    answer: 0
+    difficulty: medium
+    explanation: "Elle se fait représenter avec une fausse barbe, insigne du pouvoir pharaonique."
+    source: https://fr.wikipedia.org/wiki/Hatchepsout
+
+  - question: "En quelle année Cléopâtre VII meurt-elle ?"
+    choices: ["30 av. J.-C.", "44 av. J.-C.", "27 av. J.-C.", "14 av. J.-C."]
+    answer: 0
+    difficulty: hard
+    explanation: "Son règne prend fin après la défaite d'Actium et la mort de Marc Antoine."
+
+  - question: "Quelle dynastie chinoise bâtit la plus grande partie de la Grande Muraille visible aujourd'hui ?"
+    choices: ["La dynastie Qin", "La dynastie Tang", "La dynastie Ming", "La dynastie Qing"]
+    answer: 2
+    difficulty: medium
+    explanation: "Les Ming la reconstruisent en pierre et en brique entre 1368 et 1644."
+
+  - question: "Quel souverain fonde l'empire Maurya en Inde vers 321 av. J.-C. ?"
+    choices: ["Ashoka", "Kanishka", "Harsha", "Chandragupta Maurya"]
+    answer: 3
+    difficulty: medium
+    explanation: "Grand-père d'Ashoka, il unifie une grande partie du sous-continent indien."
+
+  - question: "Qui a été sacré empereur d'Occident à Rome le jour de Noël 800 ?"
+    choices: ["Charlemagne", "Louis le Pieux", "Pépin le Bref", "Charles le Chauve"]
+    answer: 0
+    difficulty: medium
+    explanation: "Il est couronné par le pape Léon III."
+    source: https://fr.wikipedia.org/wiki/Charlemagne
+
+  - question: "En quelle année la bataille d'Hastings a-t-elle eu lieu ?"
+    choices: ["1066", "1042", "1087", "1095"]
+    answer: 0
+    difficulty: medium
+    explanation: "Guillaume de Normandie bat Harold II et conquiert l'Angleterre."
+
+  - question: "Quel pape lance la première croisade au concile de Clermont en 1095 ?"
+    choices: ["Grégoire VII", "Innocent III", "Urbain II", "Léon IX"]
+    answer: 2
+    difficulty: medium
+    explanation: "Il appelle les chrétiens à délivrer Jérusalem."
+    source: https://fr.wikipedia.org/wiki/Urbain_II
+
+  - question: "Quel roi de France, mort à Tunis en 1270, a été canonisé ?"
+    choices: ["Philippe le Bel", "Louis IX", "Philippe Auguste", "Louis VII"]
+    answer: 1
+    difficulty: medium
+    explanation: "Saint Louis meurt pendant la huitième croisade."
+    source: https://fr.wikipedia.org/wiki/Louis_IX
+
+  - question: "En quelle année a lieu la bataille de Bouvines ?"
+    choices: ["1214", "1204", "1224", "1234"]
+    answer: 0
+    difficulty: hard
+    explanation: "Philippe Auguste y bat une coalition menée par Otton IV."
+    source: https://fr.wikipedia.org/wiki/Bataille_de_Bouvines
+
+  - question: "Quel conflit oppose la France et l'Angleterre de 1337 à 1453 ?"
+    choices: ["La guerre de Trente Ans", "La guerre de Sept Ans", "La guerre de Cent Ans", "La guerre de Succession d'Espagne"]
+    answer: 2
+    difficulty: medium
+    explanation: "Elle s'achève avec la bataille de Castillon en 1453."
+    source: https://fr.wikipedia.org/wiki/Guerre_de_Cent_Ans
+
+  - question: "En quelle année la bataille d'Azincourt a-t-elle eu lieu ?"
+    choices: ["1415", "1346", "1356", "1429"]
+    answer: 0
+    difficulty: medium
+    explanation: "Henri V d'Angleterre y bat l'armée française."
+    source: https://fr.wikipedia.org/wiki/Bataille_d%27Azincourt
+
+  - question: "Qui était la « Pucelle d'Orléans », brûlée à Rouen en 1431 ?"
+    choices: ["Jeanne d'Arc", "Blanche de Castille", "Jeanne Hachette", "Christine de Pizan"]
+    answer: 0
+    difficulty: medium
+    explanation: "Réhabilitée en 1456, elle est canonisée en 1920."
+    source: https://fr.wikipedia.org/wiki/Jeanne_d%27Arc
+
+  - question: "Quelle peste frappe l'Europe entre 1347 et 1352 ?"
+    choices: ["La variole", "Le choléra", "La grippe espagnole", "La peste noire"]
+    answer: 3
+    difficulty: easy
+    explanation: "Elle tue environ un tiers de la population européenne."
+
+  - question: "Quel conquérant fonde l'Empire mongol en 1206 ?"
+    choices: ["Tamerlan", "Attila", "Kubilai Khan", "Gengis Khan"]
+    answer: 3
+    difficulty: medium
+    explanation: "Il unifie les tribus mongoles avant de lancer ses conquêtes."
+    source: https://fr.wikipedia.org/wiki/Gengis_Khan
+
+  - question: "En quelle année Christophe Colomb atteint-il pour la première fois l'Amérique ?"
+    choices: ["1392", "1492", "1592", "1692"]
+    answer: 1
+    difficulty: easy
+    explanation: "Il aborde une île des Bahamas le 12 octobre 1492."
+    source: https://fr.wikipedia.org/wiki/Christophe_Colomb
+
+  - question: "Quel explorateur français plante une croix à Gaspé au nom de François Ier en 1534 ?"
+    choices: ["Samuel de Champlain", "Jean de Verrazane", "Jacques Marquette", "Jacques Cartier"]
+    answer: 3
+    difficulty: medium
+    explanation: "Il explore ensuite le fleuve Saint-Laurent."
+    source: https://fr.wikipedia.org/wiki/Jacques_Cartier
+
+  - question: "Quel traité de 1494 partage les terres découvertes hors d'Europe entre l'Espagne et le Portugal ?"
+    choices: ["Traité de Westphalie", "Traité de Cateau-Cambrésis", "Traité de Nimègue", "Traité de Tordesillas"]
+    answer: 3
+    difficulty: hard
+    explanation: "La ligne de partage passe à 370 lieues à l'ouest des îles du Cap-Vert."
+    source: https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Tordesillas
+
+  - question: "Quel réformateur publie ses 95 thèses à Wittenberg en 1517 ?"
+    choices: ["Jean Calvin", "Érasme", "Martin Luther", "Ignace de Loyola"]
+    answer: 2
+    difficulty: easy
+    explanation: "Son geste marque le point de départ de la Réforme protestante."
+    source: https://fr.wikipedia.org/wiki/Martin_Luther
+
+  - question: "En quelle année l'édit de Nantes est-il signé par Henri IV ?"
+    choices: ["1562", "1572", "1598", "1685"]
+    answer: 2
+    difficulty: medium
+    explanation: "Il accorde la liberté de culte aux protestants ; Louis XIV le révoque en 1685."
+    source: https://fr.wikipedia.org/wiki/%C3%89dit_de_Nantes
+
+  - question: "Quel roi fait construire le château de Versailles ?"
+    choices: ["Louis XIII", "Louis XV", "Louis XIV", "Louis XVI"]
+    answer: 2
+    difficulty: medium
+    explanation: "Il y installe la cour et le gouvernement en 1682."
+    source: https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Versailles
+
+  - question: "Quel cardinal est le principal ministre de Louis XIII de 1624 à 1642 ?"
+    choices: ["Mazarin", "Richelieu", "Colbert", "Sully"]
+    answer: 1
+    difficulty: medium
+    explanation: "Il renforce l'autorité royale et affaiblit les grands du royaume."
+
+  - question: "Quel traité de 1648 met fin à la guerre de Trente Ans ?"
+    choices: ["Traité des Pyrénées", "Traité de Nimègue", "Traité de Ryswick", "Traité de Westphalie"]
+    answer: 3
+    difficulty: hard
+    explanation: "Il met fin au conflit qui ravageait l'Empire germanique depuis 1618."
+    source: https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Westphalie
+
+  - question: "Quel explorateur français descend le Mississippi jusqu'à son embouchure en 1682 ?"
+    choices: ["Samuel de Champlain", "Cavelier de La Salle", "Jacques Marquette", "Louis Jolliet"]
+    answer: 1
+    difficulty: medium
+    explanation: "Il baptise la région Louisiane en l'honneur de Louis XIV."
+
+  - question: "Quel roi de France est exécuté place de la Révolution en janvier 1793 ?"
+    choices: ["Louis XIV", "Louis XV", "Louis XVIII", "Louis XVI"]
+    answer: 3
+    difficulty: easy
+    explanation: "Il est exécuté le 21 janvier 1793."
+
+  - question: "En quelle année a lieu la prise de la Bastille ?"
+    choices: ["1776", "1789", "1792", "1804"]
+    answer: 1
+    difficulty: easy
+    explanation: "Le 14 juillet 1789, une foule parisienne prend la forteresse-prison."
+    source: https://fr.wikipedia.org/wiki/Prise_de_la_Bastille
+
+  - question: "À quelle date est adoptée la Déclaration des droits de l'homme et du citoyen ?"
+    choices: ["4 août 1789", "26 août 1789", "20 juin 1789", "14 juillet 1790"]
+    answer: 1
+    difficulty: medium
+    explanation: "Elle est adoptée par l'Assemblée nationale constituante."
+
+  - question: "Quel événement du 10 août 1792 entraîne la chute de la monarchie ?"
+    choices: ["La fuite à Varennes", "L'assaut des Tuileries", "La prise de la Bastille", "La journée des Tuiles"]
+    answer: 1
+    difficulty: hard
+    explanation: "Insurgés parisiens et fédérés marseillais attaquent le palais royal."
+
+  - question: "Quel général corse se fait sacrer empereur des Français en 1804 ?"
+    choices: ["Joachim Murat", "Jean-Baptiste Bernadotte", "Napoléon Bonaparte", "Joseph Fouché"]
+    answer: 2
+    difficulty: easy
+    explanation: "Il est sacré à Notre-Dame de Paris le 2 décembre 1804."
+    source: https://fr.wikipedia.org/wiki/Napol%C3%A9on_Ier
+
+  - question: "En quelle année a lieu la bataille d'Austerlitz ?"
+    choices: ["1799", "1809", "1805", "1812"]
+    answer: 2
+    difficulty: hard
+    explanation: "Napoléon y bat les armées austro-russes, dite bataille des trois empereurs."
+    source: https://fr.wikipedia.org/wiki/Bataille_d%27Austerlitz
+
+  - question: "Quelle bataille du 18 juin 1815 marque la défaite de Napoléon ?"
+    choices: ["Leipzig", "Trafalgar", "Waterloo", "Friedland"]
+    answer: 2
+    difficulty: medium
+    explanation: "Elle a lieu en Belgique, face à Wellington et Blücher."
+    source: https://fr.wikipedia.org/wiki/Bataille_de_Waterloo
+
+  - question: "Quel code, promulgué en 1804, porte aussi le nom de Code Napoléon ?"
+    choices: ["Code pénal", "Code de commerce", "Code rural", "Code civil"]
+    answer: 3
+    difficulty: medium
+    explanation: "Il inspire de nombreux codes civils à travers le monde."
+    source: https://fr.wikipedia.org/wiki/Code_civil_des_Fran%C3%A7ais
+
+  - question: "Quelle monnaie est instituée par la loi du 7 germinal an XI (1803) ?"
+    choices: ["Le louis d'or", "Le franc germinal", "L'écu", "La livre tournois"]
+    answer: 1
+    difficulty: hard
+    explanation: "Il vaut 5 grammes d'argent fin."
+
+  - question: "Comment appelle-t-on les journées de juillet 1830 qui renversent Charles X ?"
+    choices: ["Les Trois Mousquetaires", "Les Trois Glorieuses", "Les Trois Ordres", "Les Trois Piliers"]
+    answer: 1
+    difficulty: easy
+    explanation: "Elles portent Louis-Philippe au trône."
+
+  - question: "Quelle déclaration de 1776 proclame l'indépendance des treize colonies américaines ?"
+    choices: ["La Déclaration d'indépendance", "La Charte de l'Atlantique", "La Déclaration de Balfour", "Le Bill of Rights"]
+    answer: 0
+    difficulty: medium
+    explanation: "Elle est adoptée le 4 juillet 1776 à Philadelphie."
+
+  - question: "Quel préfet de la Seine transforme Paris sous le Second Empire ?"
+    choices: ["Gustave Eiffel", "Vauban", "Georges-Eugène Haussmann", "Ferdinand de Lesseps"]
+    answer: 2
+    difficulty: medium
+    explanation: "Il perce de larges avenues et des boulevards."
+    source: https://fr.wikipedia.org/wiki/Georges-Eug%C3%A8ne_Haussmann
+
+  - question: "En quelle année la Troisième République est-elle proclamée ?"
+    choices: ["1870", "1848", "1852", "1875"]
+    answer: 0
+    difficulty: medium
+    explanation: "Proclamée le 4 septembre 1870, après la défaite de Sedan."
+
+  - question: "Quel écrivain publie la lettre « J'accuse » dans L'Aurore en 1898 ?"
+    choices: ["Anatole France", "Victor Hugo", "Marcel Proust", "Émile Zola"]
+    answer: 3
+    difficulty: hard
+    explanation: "Lettre ouverte au président de la République, en faveur du capitaine Dreyfus."
+
+  - question: "En quelle année la tour Eiffel est-elle inaugurée ?"
+    choices: ["1889", "1874", "1900", "1906"]
+    answer: 0
+    difficulty: easy
+    explanation: "Elle est construite pour l'Exposition universelle de 1889."
+    source: https://fr.wikipedia.org/wiki/Tour_Eiffel
+
+  - question: "Avec son frère, quel inventeur présente à Paris, en décembre 1895, le cinématographe ?"
+    choices: ["Étienne-Jules Marey", "Georges Méliès", "Léon Gaumont", "Louis Lumière"]
+    answer: 3
+    difficulty: medium
+    explanation: "La première projection payante a lieu au Grand Café le 28 décembre 1895."
+    source: https://fr.wikipedia.org/wiki/Auguste_et_Louis_Lumi%C3%A8re
+
+  - question: "Quel physicien français découvre la radioactivité naturelle en 1896 ?"
+    choices: ["Pierre Curie", "Paul Langevin", "Henri Becquerel", "Louis Pasteur"]
+    answer: 2
+    difficulty: hard
+    explanation: "Marie et Pierre Curie étudient ensuite ce phénomène."
+    source: https://fr.wikipedia.org/wiki/Henri_Becquerel
+
+  - question: "Quel savant met au point un vaccin contre la rage en 1885 ?"
+    choices: ["Louis Pasteur", "Robert Koch", "Edward Jenner", "Joseph Lister"]
+    answer: 0
+    difficulty: medium
+    explanation: "Son premier essai réussi concerne le jeune Joseph Meister."
+    source: https://fr.wikipedia.org/wiki/Louis_Pasteur
+
+  - question: "Où Napoléon III capitule-t-il le 2 septembre 1870 ?"
+    choices: ["Metz", "Sedan", "Reichshoffen", "Gravelotte"]
+    answer: 1
+    difficulty: medium
+    explanation: "Il est fait prisonnier avec son armée."
+    source: https://fr.wikipedia.org/wiki/Bataille_de_Sedan
+
+  - question: "Quel traité de mai 1871 met fin à la guerre franco-prussienne ?"
+    choices: ["Traité de Londres", "Traité de Berlin", "Traité de Vienne", "Traité de Francfort"]
+    answer: 3
+    difficulty: hard
+    explanation: "Il impose à la France la cession de l'Alsace et d'une partie de la Lorraine."
+
+  - question: "Quel événement de 1868 met fin au shogunat Tokugawa au Japon ?"
+    choices: ["La restauration de Meiji", "La révolte de Shimabara", "La bataille de Sekigahara", "L'expédition de Perry"]
+    answer: 0
+    difficulty: hard
+    explanation: "Le pouvoir impérial est rétabli et le shogunat disparaît."
+
+  - question: "Quelle ville est capitale du Brésil de 1763 à 1960 ?"
+    choices: ["Salvador", "São Paulo", "Rio de Janeiro", "Brasília"]
+    answer: 2
+    difficulty: hard
+    explanation: "Brasília la remplace en 1960."
+
+  - question: "Quel explorateur norvégien atteint le pôle Sud en décembre 1911 ?"
+    choices: ["Robert Falcon Scott", "Ernest Shackleton", "Richard Byrd", "Roald Amundsen"]
+    answer: 3
+    difficulty: hard
+    explanation: "Scott arrive un mois plus tard et meurt sur le chemin du retour."
+    source: https://fr.wikipedia.org/wiki/Roald_Amundsen
+
+  - question: "En quelle année l'armistice met-il fin aux combats de la Première Guerre mondiale ?"
+    choices: ["1914", "1916", "1920", "1918"]
+    answer: 3
+    difficulty: easy
+    explanation: "Il est signé le 11 novembre 1918 à Rethondes."
+
+  - question: "Quelle grande bataille de 1916, la plus longue de la Première Guerre mondiale, a lieu autour de Verdun ?"
+    choices: ["La Somme", "Verdun", "Le Chemin des Dames", "La Marne"]
+    answer: 1
+    difficulty: medium
+    explanation: "Elle dure de février à décembre 1916 sur la rive droite de la Meuse."
+    source: https://fr.wikipedia.org/wiki/Bataille_de_Verdun
+
+  - question: "Quel général commande la défense de Verdun en 1916 avant de présider le régime de Vichy ?"
+    choices: ["Philippe Pétain", "Ferdinand Foch", "Joseph Joffre", "Maurice Sarrail"]
+    answer: 0
+    difficulty: hard
+    explanation: "Il devient chef de l'État français en 1940."
+    source: https://fr.wikipedia.org/wiki/Philippe_P%C3%A9tain
+
+  - question: "En quelle année le général de Gaulle lance-t-il l'appel du 18 juin ?"
+    choices: ["1939", "1941", "1944", "1940"]
+    answer: 3
+    difficulty: easy
+    explanation: "Diffusé depuis Londres, il appelle les Français à résister."
+
+  - question: "Quelle ligne de fortifications la France construit-elle dans les années 1930 le long de sa frontière Est ?"
+    choices: ["La ligne Siegfried", "Le mur de l'Atlantique", "La ligne Maginot", "La ligne Gustav"]
+    answer: 2
+    difficulty: easy
+    explanation: "Elle est contournée par les Ardennes en mai 1940."
+    source: https://fr.wikipedia.org/wiki/Ligne_Maginot
+
+  - question: "En quelle année les femmes obtiennent-elles le droit de vote en France ?"
+    choices: ["1944", "1919", "1936", "1956"]
+    answer: 0
+    difficulty: medium
+    explanation: "Elles votent pour la première fois aux municipales d'avril 1945."
+
+  - question: "Quel président de la République, élu en 1981, devient le premier président de gauche de la Ve République ?"
+    choices: ["François Mitterrand", "Valéry Giscard d'Estaing", "Jacques Chirac", "Georges Pompidou"]
+    answer: 0
+    difficulty: medium
+    explanation: "Il est élu le 10 mai 1981."
+    source: https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Mitterrand
+
+  - question: "Quel traité de 1919 impose à l'Allemagne les conditions de paix de la Première Guerre mondiale ?"
+    choices: ["Traité de Saint-Germain", "Traité de Trianon", "Traité de Versailles", "Traité de Sèvres"]
+    answer: 2
+    difficulty: medium
+    explanation: "Il est signé le 28 juin 1919 dans la galerie des Glaces."
+
+  - question: "Quelle loi de 1975 dépénalise l'avortement en France ?"
+    choices: ["La loi Neuwirth", "La loi Gayssot", "La loi Veil", "La loi Badinter"]
+    answer: 2
+    difficulty: medium
+    explanation: "Elle porte le nom de la ministre de la Santé, Simone Veil."
+    source: https://fr.wikipedia.org/wiki/Loi_Veil
+
+  - question: "En quelle année la Communauté européenne du charbon et de l'acier est-elle instituée ?"
+    choices: ["1951", "1945", "1957", "1965"]
+    answer: 0
+    difficulty: hard
+    explanation: "Initiée par Robert Schuman et Jean Monnet, elle précède le traité de Rome."
+
+  - question: "Quelle ville japonaise est détruite par la première bombe atomique utilisée en guerre, en août 1945 ?"
+    choices: ["Nagasaki", "Kyoto", "Hiroshima", "Tokyo"]
+    answer: 2
+    difficulty: easy
+    explanation: "Nagasaki est frappée trois jours plus tard."
+
+  - question: "Quel mur tombe à Berlin en novembre 1989 ?"
+    choices: ["Le mur de Berlin", "Le mur de Chine", "La ligne Maginot", "Le mur d'Hadrien"]
+    answer: 0
+    difficulty: easy
+    explanation: "Son ouverture est annoncée le 9 novembre 1989."
+    source: https://fr.wikipedia.org/wiki/Mur_de_Berlin
+
+  - question: "Quel dirigeant prône la non-violence pour obtenir l'indépendance de l'Inde ?"
+    choices: ["Jawaharlal Nehru", "Muhammad Ali Jinnah", "Mahatma Gandhi", "Subhas Chandra Bose"]
+    answer: 2
+    difficulty: easy
+    explanation: "L'Inde devient indépendante en 1947."
+    source: https://fr.wikipedia.org/wiki/Mohandas_Karamchand_Gandhi
+
+  - question: "Quel libérateur, né à Caracas, mène la lutte pour l'indépendance de plusieurs pays d'Amérique du Sud ?"
+    choices: ["José de San Martín", "Bernardo O'Higgins", "Simón Bolívar", "Antonio José de Sucre"]
+    answer: 2
+    difficulty: medium
+    explanation: "Surnommé « El Libertador »."
+
+  - question: "Qui devient en 1994 le premier président noir élu d'Afrique du Sud ?"
+    choices: ["Thabo Mbeki", "Nelson Mandela", "Jacob Zuma", "Desmond Tutu"]
+    answer: 1
+    difficulty: easy
+    explanation: "Son élection marque la fin de l'apartheid."
+    source: https://fr.wikipedia.org/wiki/Nelson_Mandela
+
+  - question: "Quel empire d'Afrique de l'Ouest est dirigé par Mansa Moussa au XIVe siècle ?"
+    choices: ["L'empire du Ghana", "L'empire songhaï", "L'empire du Bénin", "L'empire du Mali"]
+    answer: 3
+    difficulty: hard
+    explanation: "Son pèlerinage à La Mecque en 1324 marque les esprits."
+    source: https://fr.wikipedia.org/wiki/Mansa_Moussa
+
+  - question: "En quelle année l'Union soviétique est-elle dissoute ?"
+    choices: ["1991", "1985", "1989", "1993"]
+    answer: 0
+    difficulty: medium
+    explanation: "Elle est dissoute le 26 décembre 1991."
+    source: https://fr.wikipedia.org/wiki/Union_sovi%C3%A9tique
+
+  - question: "Quel astronaute américain est le premier homme à marcher sur la Lune ?"
+    choices: ["Youri Gagarine", "Neil Armstrong", "John Glenn", "Alan Shepard"]
+    answer: 1
+    difficulty: easy
+    explanation: "Il pose le pied sur la Lune le 21 juillet 1969."
+    source: https://fr.wikipedia.org/wiki/Neil_Armstrong
+
+  - question: "En quelle année éclate la crise des missiles de Cuba ?"
+    choices: ["1956", "1962", "1968", "1973"]
+    answer: 1
+    difficulty: hard
+    explanation: "Elle oppose Kennedy et Khrouchtchev pendant treize jours."
+
+  - question: "En quelle année ont lieu les attentats du 11 septembre à New York ?"
+    choices: ["2001", "1998", "2003", "2006"]
+    answer: 0
+    difficulty: easy
+    explanation: "Ils font près de 3 000 morts à New York, à Washington et en Pennsylvanie."
+    source: https://fr.wikipedia.org/wiki/Attentats_du_11_septembre_2001
+
+  - question: "Quelle civilisation a bâti la cité de Machu Picchu ?"
+    choices: ["Les Incas", "Les Aztèques", "Les Mayas", "Les Olmèques"]
+    answer: 0
+    difficulty: easy
+    explanation: "Construite au XVe siècle dans les Andes péruviennes."
+    source: https://fr.wikipedia.org/wiki/Machu_Picchu
+
+  - question: "Quel sultan ottoman prend Constantinople en 1453 ?"
+    choices: ["Soliman le Magnifique", "Sélim Ier", "Mourad II", "Mehmed II"]
+    answer: 3
+    difficulty: medium
+    explanation: "Il met fin à l'Empire byzantin."
+    source: https://fr.wikipedia.org/wiki/Mehmed_II

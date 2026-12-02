@@ -1,0 +1,489 @@
+theme: pop-culture
+lang: fr
+time_per_question: 20
+questions:
+  - question: "Qui a créé la série d'animation Les Simpson ?"
+    choices: ["Matt Groening", "Seth MacFarlane", "Mike Judge", "Trey Parker"]
+    answer: 0
+    difficulty: medium
+    explanation: "Matt Groening a imaginé la famille jaune en 1987 pour les courts métrages du Tracey Ullman Show."
+    source: https://fr.wikipedia.org/wiki/Les_Simpson
+
+  - question: "Quel acteur britannique incarne le personnage muet de Mr Bean ?"
+    choices: ["Stephen Fry", "Rowan Atkinson", "Hugh Laurie", "John Cleese"]
+    answer: 1
+    difficulty: easy
+    explanation: "Rowan Atkinson a créé le personnage en 1990 avec le scénariste Richard Curtis."
+
+  - question: "Quel est le prénom du Dr House, médecin cynique de la série éponyme ?"
+    choices: ["Derek", "Robert", "Gregory", "Mark"]
+    answer: 2
+    difficulty: medium
+    explanation: "Interprété par Hugh Laurie, il exerce à l'hôpital Princeton-Plainsboro."
+
+  - question: "Dans Mad Men, quel est le métier de Don Draper ?"
+    choices: ["Architecte", "Avocat", "Médecin", "Publicitaire"]
+    answer: 3
+    difficulty: medium
+    explanation: "Don Draper dirige une agence de publicité new-yorkaise dans les années 1960."
+
+  - question: "Dans Happy Days, quel surnom porte Arthur Fonzarelli, le personnage le plus populaire de la série ?"
+    choices: ["Fonzie", "Richie", "Potsie", "Ralph"]
+    answer: 0
+    difficulty: medium
+    explanation: "Interprété par Henry Winkler, Fonzie est le blouson de cuir emblématique de la série."
+
+  - question: "Dans The Walking Dead, quel personnage se réveille seul dans un hôpital après un coma, dans un monde envahi par les zombies ?"
+    choices: ["Daryl Dixon", "Rick Grimes", "Glenn Rhee", "Maggie Greene"]
+    answer: 1
+    difficulty: easy
+    explanation: "Ancien policier, Rick Grimes devient le leader des survivants."
+
+  - question: "Dans Doctor Who, comment s'appelle la machine à voyager dans le temps du Docteur ?"
+    choices: ["Dalek", "Gallifrey", "TARDIS", "Sonic"]
+    answer: 2
+    difficulty: medium
+    explanation: "Elle a l'apparence d'une cabine téléphonique bleue."
+
+  - question: "Quelle est la profession de Frasier Crane, héros de la sitcom éponyme ?"
+    choices: ["Avocat", "Chef cuisinier", "Journaliste", "Psychiatre"]
+    answer: 3
+    difficulty: medium
+    explanation: "Frasier anime une émission de radio de conseil à Seattle."
+
+  - question: "Dans Les Sopranos, quel personnage est le chef d'une famille mafieuse du New Jersey ?"
+    choices: ["Tony Soprano", "Paulie Walnuts", "Silvio Dante", "Christopher Moltisanti"]
+    answer: 0
+    difficulty: easy
+    explanation: "Le rôle est tenu par James Gandolfini."
+
+  - question: "Dans Dallas, quel est le prénom du méchant J.R. Ewing ?"
+    choices: ["Bobby", "John Ross", "Jock", "Gary"]
+    answer: 1
+    difficulty: hard
+    explanation: "Interprété par Larry Hagman, J.R. est l'un des personnages les plus détestés de la télévision américaine."
+
+  - question: "Quel est le prénom du lieutenant Columbo, héros de la série américaine ?"
+    choices: ["Peter", "Lou", "Frank", "Tom"]
+    answer: 2
+    difficulty: hard
+    explanation: "Peter Falk l'a incarné pendant des décennies, avec son imperméable froissé et son cigare."
+
+  - question: "Dans la série Le Bureau des légendes, quel service de renseignement français est au centre de l'intrigue ?"
+    choices: ["DGSI", "DST", "SDECE", "DGSE"]
+    answer: 3
+    difficulty: hard
+    explanation: "La DGSE, service de renseignement extérieur, est diffusée sur Canal+."
+
+  - question: "Dans quelle ville se déroule la série Plus belle la vie ?"
+    choices: ["Marseille", "Lyon", "Nice", "Toulouse"]
+    answer: 0
+    difficulty: easy
+    explanation: "La série suit les habitants d'un quartier fictif de Marseille."
+    source: https://fr.wikipedia.org/wiki/Plus_belle_la_vie
+
+  - question: "Sur quelle chaîne Les Guignols de l'info sont-ils nés en 1988 ?"
+    choices: ["TF1", "Canal+", "M6", "La Cinq"]
+    answer: 1
+    difficulty: medium
+    explanation: "Ces marionnettes satiriques ont longtemps moqué la vie politique et les célébrités."
+
+  - question: "Sur quelle chaîne le Club Dorothée diffusait-il ses dessins animés japonais à la fin des années 1980 ?"
+    choices: ["Antenne 2", "FR3", "TF1", "La Cinq"]
+    answer: 2
+    difficulty: medium
+    explanation: "Lancé en 1987, ce bloc jeunesse a diffusé des séries comme Olive et Tom."
+
+  - question: "Koh-Lanta est l'adaptation française de quelle émission de télé-réalité américaine ?"
+    choices: ["Big Brother", "Fear Factor", "The Amazing Race", "Survivor"]
+    answer: 3
+    difficulty: hard
+    explanation: "Des aventuriers isolés sur une île sont éliminés un par un."
+
+  - question: "Qui incarne le roi Arthur dans la série Kaamelott ?"
+    choices: ["Alexandre Astier", "Jean Reno", "Dany Boon", "Franck Dubosc"]
+    answer: 0
+    difficulty: easy
+    explanation: "Alexandre Astier a aussi écrit et réalisé la série."
+
+  - question: "Lequel de ces humoristes n'a jamais fait partie du trio Les Inconnus ?"
+    choices: ["Bernard Campan", "Michel Leeb", "Didier Bourdon", "Pascal Légitimus"]
+    answer: 1
+    difficulty: medium
+    explanation: "Les Inconnus, ce sont Bernard Campan, Didier Bourdon et Pascal Légitimus."
+
+  - question: "Qui a créé les Shadoks, dessins animés diffusés par l'ORTF à la fin des années 1960 ?"
+    choices: ["Jean-Jacques Sempé", "Marcel Gotlib", "Jacques Rouxel", "Claude Lelouch"]
+    answer: 2
+    difficulty: hard
+    explanation: "Leur devise, « Pourquoi faire simple quand on peut faire compliqué ? », est restée célèbre."
+
+  - question: "Comment s'appelle Goldorak au Japon ?"
+    choices: ["Mazinger Z", "Gundam", "Voltes V", "Grendizer"]
+    answer: 3
+    difficulty: hard
+    explanation: "Goldorak est l'adaptation française de UFO Robot Grendizer, créé par Go Nagai."
+
+  - question: "Quel est le prénom du héros principal de la série Les Mystérieuses Cités d'or ?"
+    choices: ["Jason", "Esteban", "Tao", "Zia"]
+    answer: 0
+    difficulty: medium
+    explanation: "Jason part à la recherche des cités perdues avec Esteban, Tao et Zia."
+
+  - question: "Quel est le nom du héros principal de Dragon Ball ?"
+    choices: ["Vegeta", "Son Goku", "Piccolo", "Freezer"]
+    answer: 1
+    difficulty: easy
+    explanation: "Créé par Akira Toriyama, le manga est devenu une série d'animation culte."
+
+  - question: "Dans quelle station balnéaire se déroule la série Sous le soleil ?"
+    choices: ["Biarritz", "Deauville", "Saint-Tropez", "Cannes"]
+    answer: 2
+    difficulty: medium
+    explanation: "Diffusée sur TF1 de 1996 à 2008, la série a connu un immense succès."
+
+  - question: "Sur quelle mythologie repose la série d'animation Ulysse 31 ?"
+    choices: ["Mythologie nordique", "Mythologie égyptienne", "Légendes arthuriennes", "Mythologie grecque"]
+    answer: 3
+    difficulty: easy
+    explanation: "Elle transpose l'Odyssée d'Homère dans l'espace."
+
+  - question: "Dans quelle région française se trouve le fort de l'émission Fort Boyard ?"
+    choices: ["Charente-Maritime", "Bretagne", "Normandie", "Corse"]
+    answer: 0
+    difficulty: medium
+    explanation: "Le fort est situé entre l'île d'Aix et l'île d'Oléron, au large de La Rochelle."
+    source: https://fr.wikipedia.org/wiki/Fort_Boyard
+
+  - question: "Dans Les Chevaliers du zodiaque, quel héros porte l'armure de Pégase ?"
+    choices: ["Shun", "Seiya", "Ikki", "Hyoga"]
+    answer: 1
+    difficulty: medium
+    explanation: "Saint Seiya, manga de Masami Kurumada, a été adapté en série d'animation."
+
+  - question: "Quel est le prénom du héros du Prince de Bel-Air ?"
+    choices: ["Carlton", "Jazz", "Will", "Philip"]
+    answer: 2
+    difficulty: easy
+    explanation: "Will Smith, qui joue ce rôle, a lancé sa carrière avec cette sitcom."
+
+  - question: "Quel animateur a présenté Le Grand Échiquier sur Antenne 2 ?"
+    choices: ["Bernard Pivot", "Michel Drucker", "Pierre Desgraupes", "Jacques Chancel"]
+    answer: 3
+    difficulty: hard
+    explanation: "Cette émission culte des années 1970 et 1980 recevait des artistes et des personnalités."
+
+  - question: "En quelle année se déroule la première saison de Stranger Things ?"
+    choices: ["1983", "1979", "1987", "1991"]
+    answer: 0
+    difficulty: medium
+    explanation: "L'intrigue se situe à Hawkins, dans l'Indiana."
+
+  - question: "Qui a créé la série Twin Peaks avec Mark Frost ?"
+    choices: ["David Fincher", "David Lynch", "Tim Burton", "Gus Van Sant"]
+    answer: 1
+    difficulty: hard
+    explanation: "Diffusée à partir de 1990, la série a marqué l'histoire de la télévision."
+
+  - question: "En 1985, quelle association fondée par Coluche a commencé à distribuer des repas aux plus démunis ?"
+    choices: ["Emmaüs", "Secours populaire", "Restos du Cœur", "Médecins du monde"]
+    answer: 2
+    difficulty: medium
+    explanation: "Les Restos du Cœur existent toujours et distribuent encore des repas chaque hiver."
+    source: https://fr.wikipedia.org/wiki/Restos_du_C%C5%93ur
+
+  - question: "Quelle créatrice de mode a lancé le parfum Chanel n°5 en 1921 ?"
+    choices: ["Christian Dior", "Yves Saint Laurent", "Elsa Schiaparelli", "Coco Chanel"]
+    answer: 3
+    difficulty: easy
+    explanation: "Ce parfum est resté l'un des plus célèbres au monde."
+
+  - question: "Quel milliardaire britannique a fondé le groupe Virgin ?"
+    choices: ["Richard Branson", "Alan Sugar", "Freddie Laker", "Tim Martin"]
+    answer: 0
+    difficulty: medium
+    explanation: "Virgin a débuté comme maison de disques avant de s'étendre aux compagnies aériennes."
+
+  - question: "Qui a créé le personnage de Lucky Luke, le cowboy plus rapide que son ombre ?"
+    choices: ["Hergé", "Morris", "Franquin", "Peyo"]
+    answer: 1
+    difficulty: medium
+    explanation: "Morris crée Lucky Luke en 1946, et René Goscinny en écrit les scénarios à partir de 1955."
+    source: https://fr.wikipedia.org/wiki/Lucky_Luke
+
+  - question: "Quel est le cheval de Lucky Luke ?"
+    choices: ["Silver", "Rantanplan", "Jolly Jumper", "Trigger"]
+    answer: 2
+    difficulty: easy
+    explanation: "Jolly Jumper est réputé plus intelligent que son cavalier."
+
+  - question: "Qui a scénarisé les aventures d'Astérix, dessinées par Albert Uderzo ?"
+    choices: ["Morris", "Jacques Martin", "Jean-Michel Charlier", "René Goscinny"]
+    answer: 3
+    difficulty: medium
+    explanation: "Astérix est né en 1959 dans le magazine Pilote."
+
+  - question: "Qui fabrique la potion magique du village d'Astérix ?"
+    choices: ["Panoramix", "Abraracourcix", "Assurancetourix", "Ordralfabétix"]
+    answer: 0
+    difficulty: easy
+    explanation: "Le druide Panoramix garde jalousement la recette."
+
+  - question: "Quel est le métier d'Obélix ?"
+    choices: ["Forgeron", "Livreur de menhirs", "Barde", "Druide"]
+    answer: 1
+    difficulty: easy
+    explanation: "Obélix est tombé enfant dans la marmite de potion magique."
+
+  - question: "Quel écolier à la houppe blonde est le héros d'une BD créée par Zep ?"
+    choices: ["Spirou", "Boule", "Titeuf", "Lucky Luke"]
+    answer: 2
+    difficulty: easy
+    explanation: "Titeuf, la bande dessinée de Zep, est devenue un phénomène chez les jeunes lecteurs."
+
+  - question: "Quel est le nom du chef du village gaulois d'Astérix ?"
+    choices: ["Assurancetourix", "Cétautomatix", "Ordralfabétix", "Abraracourcix"]
+    answer: 3
+    difficulty: medium
+    explanation: "Abraracourcix a peur que le ciel lui tombe sur la tête."
+
+  - question: "Quel employé maladroit, créé par André Franquin, enchaîne les gaffes dans les pages du journal Spirou ?"
+    choices: ["Gaston Lagaffe", "Achille Talon", "Boule", "Tintin"]
+    answer: 0
+    difficulty: medium
+    explanation: "Gaston Lagaffe est apparu en 1957."
+
+  - question: "Qui a créé la série Blake et Mortimer ?"
+    choices: ["Hergé", "Edgar P. Jacobs", "Jacques Martin", "Jean Van Hamme"]
+    answer: 1
+    difficulty: hard
+    explanation: "La série débute en 1946 dans le journal Tintin."
+
+  - question: "Qui a créé le marin aventurier Corto Maltese ?"
+    choices: ["Enki Bilal", "Jean Giraud", "Hugo Pratt", "Jacques Martin"]
+    answer: 2
+    difficulty: hard
+    explanation: "Le personnage apparaît pour la première fois en 1967 dans une histoire publiée en Italie."
+
+  - question: "Qui a créé les Schtroumpfs ?"
+    choices: ["Franquin", "Morris", "Goscinny", "Peyo"]
+    answer: 3
+    difficulty: medium
+    explanation: "Les Schtroumpfs apparaissent en 1958 dans une histoire de Johan et Pirlouit."
+    source: https://fr.wikipedia.org/wiki/Les_Schtroumpfs
+
+  - question: "Quel est le nom du chien de Tintin ?"
+    choices: ["Milou", "Idéfix", "Rantanplan", "Bill"]
+    answer: 0
+    difficulty: easy
+    explanation: "Milou s'appelle Snowy dans la version anglaise."
+
+  - question: "Quel est le prénom du capitaine Haddock, compagnon de Tintin ?"
+    choices: ["Hector", "Archibald", "Gaston", "Léon"]
+    answer: 1
+    difficulty: medium
+    explanation: "Haddock est un marin au caractère colérique, adepte de jurons imaginatifs."
+
+  - question: "Quel dessinateur belge a créé le personnage du Chat, félin philosophe ?"
+    choices: ["Tibet", "Jean-Claude Mézières", "Philippe Geluck", "Marcel Gotlib"]
+    answer: 2
+    difficulty: hard
+    explanation: "Le Chat est un dessin de presse devenu célèbre en Belgique et en France."
+
+  - question: "Quel métal fictif, quasi indestructible, recouvre le squelette et les griffes de Wolverine ?"
+    choices: ["Vibranium", "Titanium", "Carbonadium", "Adamantium"]
+    answer: 3
+    difficulty: hard
+    explanation: "Ce métal est l'un des plus célèbres de l'univers Marvel."
+
+  - question: "De quel pays fictif Marvel provient le vibranium, métal du bouclier de Captain America ?"
+    choices: ["Wakanda", "Latveria", "Sokovia", "Madripoor"]
+    answer: 0
+    difficulty: hard
+    explanation: "Le vibranium est extrait des sols de Wakanda, pays africain imaginaire."
+
+  - question: "Comment s'appelle le marteau de Thor dans l'univers Marvel ?"
+    choices: ["Gungnir", "Mjolnir", "Excalibur", "Aegis"]
+    answer: 1
+    difficulty: medium
+    explanation: "Dans la mythologie nordique, seuls ceux jugés dignes peuvent le soulever."
+
+  - question: "Quel est le nom du mentor des X-Men ?"
+    choices: ["Nick Fury", "Magneto", "Charles Xavier", "Tony Stark"]
+    answer: 2
+    difficulty: easy
+    explanation: "Charles Xavier, alias le Professeur X, dirige une école pour mutants."
+
+  - question: "Sur quelle planète Superman est-il né ?"
+    choices: ["Asgard", "Vulcain", "Gallifrey", "Krypton"]
+    answer: 3
+    difficulty: easy
+    explanation: "Kal-El est envoyé sur Terre avant la destruction de Krypton."
+
+  - question: "Quelle est la ville fictive où vit Batman ?"
+    choices: ["Gotham City", "Metropolis", "Central City", "Star City"]
+    answer: 0
+    difficulty: easy
+    explanation: "Metropolis est la ville de Superman."
+
+  - question: "En quelle année Superman apparaît-il pour la première fois, dans Action Comics n°1 ?"
+    choices: ["1933", "1938", "1941", "1954"]
+    answer: 1
+    difficulty: hard
+    explanation: "Créé par Jerry Siegel et Joe Shuster, le héros fait ses débuts en juin 1938."
+
+  - question: "Quel chasseur tente sans succès de capturer Bugs Bunny ?"
+    choices: ["Yosemite Sam", "Sylvestre", "Elmer Fudd", "Wile E. Coyote"]
+    answer: 2
+    difficulty: medium
+    explanation: "Il apparaît dans les cartoons de la Warner depuis les années 1940."
+
+  - question: "Quel coyote poursuit en vain le Bip-Bip ?"
+    choices: ["Sylvestre", "Yosemite Sam", "Pépé le Putois", "Wile E. Coyote"]
+    answer: 3
+    difficulty: medium
+    explanation: "Ce duo, créé en 1949, a inspiré de nombreux gags de cartoons."
+
+  - question: "Qui a créé le dessin animé Tom et Jerry ?"
+    choices: ["William Hanna et Joseph Barbera", "Chuck Jones", "Walt Disney", "Ub Iwerks"]
+    answer: 0
+    difficulty: hard
+    explanation: "Créé en 1940 pour la MGM, Tom et Jerry a remporté plusieurs Oscars."
+
+  - question: "Quelle entreprise de pneumatiques a pour mascotte le Bibendum, bonhomme fait de pneus ?"
+    choices: ["Goodyear", "Michelin", "Pirelli", "Dunlop"]
+    answer: 1
+    difficulty: medium
+    explanation: "Le Bibendum est né en 1898 et compte parmi les plus anciennes mascottes publicitaires."
+
+  - question: "Quelle marque de chocolat a pour emblème une vache violette ?"
+    choices: ["Suchard", "Toblerone", "Milka", "Côte d'Or"]
+    answer: 2
+    difficulty: easy
+    explanation: "Milka est une marque suisse créée en 1901."
+
+  - question: "Quel clown sert de mascotte à la chaîne McDonald's ?"
+    choices: ["Bozo", "Krusty", "Pennywise", "Ronald McDonald"]
+    answer: 3
+    difficulty: easy
+    explanation: "Ronald McDonald apparaît dans les publicités américaines depuis les années 1960."
+
+  - question: "Quel tigre est la mascotte des céréales Frosties ?"
+    choices: ["Tony le Tigre", "Felix", "Garfield", "Sylvestre"]
+    answer: 0
+    difficulty: easy
+    explanation: "Tony le Tigre est né en 1952 pour la marque Kellogg's."
+
+  - question: "Dans quelle ville allemande la marque Haribo a-t-elle été fondée en 1920 ?"
+    choices: ["Cologne", "Bonn", "Munich", "Hambourg"]
+    answer: 1
+    difficulty: hard
+    explanation: "Son fondateur, Hans Riegel, a donné à la marque un nom issu de son prénom et de sa ville."
+
+  - question: "Dans quel pays est fabriqué le chocolat Toblerone ?"
+    choices: ["Belgique", "Italie", "Suisse", "Autriche"]
+    answer: 2
+    difficulty: medium
+    explanation: "Le Toblerone, en forme de triangle, est né à Berne."
+
+  - question: "Quelle marque de sport a pour logo un swoosh, une virgule stylisée ?"
+    choices: ["Asics", "Reebok", "Puma", "Nike"]
+    answer: 3
+    difficulty: easy
+    explanation: "Le logo a été dessiné en 1971 par une étudiante, Carolyn Davidson."
+
+  - question: "Quelle entreprise a pour logo une pomme croquée ?"
+    choices: ["Apple", "Samsung", "Dell", "Lenovo"]
+    answer: 0
+    difficulty: easy
+    explanation: "Le logo a été dessiné en 1977 par le graphiste Rob Janoff."
+
+  - question: "Quelle marque de confitures reconnaît-on à ses couvercles en tissu vichy ?"
+    choices: ["Andros", "Bonne Maman", "Hero", "Materne"]
+    answer: 1
+    difficulty: medium
+    explanation: "Les couvercles vichy rouges ou bleus sont la signature de la marque."
+
+  - question: "Quelle marque de yaourts a été fondée à Barcelone par Isaac Carasso ?"
+    choices: ["Yoplait", "Ehrmann", "Danone", "Müller"]
+    answer: 2
+    difficulty: hard
+    explanation: "Elle a pris le nom de Daniel, le fils de son fondateur."
+
+  - question: "De quel pays nordique est originaire la marque de jouets Lego ?"
+    choices: ["Suède", "Norvège", "Finlande", "Danemark"]
+    answer: 3
+    difficulty: easy
+    explanation: "Lego est né en 1932 à Billund, au Danemark."
+
+  - question: "Qui a inventé le Rubik's Cube en 1974 ?"
+    choices: ["Ernő Rubik", "Ferenc Molnár", "Karel Čapek", "Béla Bartók"]
+    answer: 0
+    difficulty: medium
+    explanation: "L'inventeur hongrois a conçu le cube à Budapest."
+
+  - question: "En quelle année la poupée Barbie est-elle apparue ?"
+    choices: ["1949", "1959", "1969", "1979"]
+    answer: 1
+    difficulty: medium
+    explanation: "Barbie a été présentée à New York par la société Mattel."
+
+  - question: "Quel Pokémon porte le numéro 001 dans le Pokédex ?"
+    choices: ["Salamèche", "Carapuce", "Bulbizarre", "Pikachu"]
+    answer: 2
+    difficulty: easy
+    explanation: "Bulbizarre ouvre le Pokédex national depuis les premiers jeux."
+
+  - question: "Quel animal électronique virtuel, vendu dans un œuf en plastique, faut-il nourrir et soigner ?"
+    choices: ["Furby", "Digimon", "Gigapets", "Tamagotchi"]
+    answer: 3
+    difficulty: medium
+    explanation: "Lancé par Bandai en 1996, il est devenu un phénomène mondial."
+
+  - question: "Quel jouet électronique, sorti en 1998, parle une langue inventée ?"
+    choices: ["Furby", "Teddy Ruxpin", "Tickle Me Elmo", "Chatty Cathy"]
+    answer: 0
+    difficulty: medium
+    explanation: "Le Furby a été commercialisé par Tiger Electronics."
+
+  - question: "Quelle entreprise allemande fabrique les Playmobil ?"
+    choices: ["Ravensburger", "Geobra Brandstätter", "Haba", "Schleich"]
+    answer: 1
+    difficulty: hard
+    explanation: "Les Playmobil sont nés en 1974 à Zirndorf, près de Nuremberg."
+
+  - question: "Quel petit objet à faire tourner entre les doigts a envahi les cours de récréation en 2017 ?"
+    choices: ["Yo-yo", "Kendama", "Fidget spinner", "Toupie"]
+    answer: 2
+    difficulty: easy
+    explanation: "Ce jouet anti-stress a connu une mode mondiale fulgurante."
+
+  - question: "Quel défi viral de 2016 consistait à rester immobile comme un mannequin pendant qu'une caméra filmait la scène ?"
+    choices: ["Harlem Shake", "Cinnamon Challenge", "Tide Pod Challenge", "Mannequin Challenge"]
+    answer: 3
+    difficulty: medium
+    explanation: "Des équipes sportives et des entreprises l'ont repris dans le monde entier."
+
+  - question: "Quelle pose de danse, qui consiste à baisser la tête dans le creux du coude, est devenue un mème mondial ?"
+    choices: ["Le Dab", "Le Floss", "Le Shuffle", "La Macarena"]
+    answer: 0
+    difficulty: medium
+    explanation: "Popularisé à partir de 2015 par des sportifs, le geste a été repris partout."
+
+  - question: "Quel mot a été élu mot de l'année 2013 par le dictionnaire Oxford ?"
+    choices: ["Twerk", "Selfie", "Emoji", "Bitcoin"]
+    answer: 1
+    difficulty: hard
+    explanation: "Un selfie est un autoportrait pris avec un smartphone."
+
+  - question: "Quelle race de chien japonaise est au centre du mème « Doge » ?"
+    choices: ["Akita", "Corgi", "Shiba Inu", "Husky"]
+    answer: 2
+    difficulty: medium
+    explanation: "Le mème, apparu vers 2013, montre un Shiba Inu accompagné de légendes en mauvais anglais."
+
+  - question: "Quel réseau social a popularisé le hashtag (#) dès 2007 ?"
+    choices: ["Facebook", "MySpace", "Vine", "Twitter"]
+    answer: 3
+    difficulty: medium
+    explanation: "Le signe # servait à regrouper les messages sur un même sujet."

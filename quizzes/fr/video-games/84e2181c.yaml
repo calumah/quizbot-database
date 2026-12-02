@@ -1,0 +1,423 @@
+theme: video-games
+lang: fr
+time_per_question: 20
+questions:
+
+  # --- Rétro & matériel ---
+
+  - question: "Quel jeu d'arcade, sorti en 1972 par Atari, simule un match de tennis de table en noir et blanc ?"
+    choices: [Pong, Breakout, Tank, Asteroids]
+    answer: 0
+    difficulty: easy
+    explanation: "Pong, conçu par Allan Alcorn chez Atari, est l'un des premiers succès commerciaux du jeu vidéo."
+    source: https://fr.wikipedia.org/wiki/Pong
+  - question: "Quel ingénieur américain d'origine allemande est considéré comme le père des consoles de salon, grâce à la Magnavox Odyssey (1972) ?"
+    choices: [Nolan Bushnell, Ralph Baer, Steve Wozniak, Gunpei Yokoi]
+    answer: 1
+    difficulty: hard
+    explanation: "Ralph Baer a conçu la « Brown Box », prototype de la Magnavox Odyssey, première console de salon commercialisée."
+  - question: "En quelle année la PlayStation de Sony est-elle sortie au Japon ?"
+    choices: ["1992", "1996", "1994", "1998"]
+    answer: 2
+    difficulty: medium
+    explanation: "La PlayStation est sortie au Japon en décembre 1994, et en Europe l'année suivante."
+  - question: "Quelle a été la dernière console de salon fabriquée par Sega, sortie au Japon en 1998 ?"
+    choices: [Saturn, Master System, Game Gear, Dreamcast]
+    answer: 3
+    difficulty: medium
+    explanation: "La Dreamcast a clos la production de consoles de salon chez Sega, qui s'est ensuite retiré du matériel."
+  - question: "Quel personnage robot bleu de Capcom, apparu en 1987, absorbe les pouvoirs des robots qu'il vainc ?"
+    choices: [Mega Man, Sonic, Bomberman, Alex Kidd]
+    answer: 0
+    difficulty: medium
+    explanation: "Mega Man (Rockman au Japon) reprend l'arme de chaque robot vaincu."
+  - question: "Quelle licence de Konami met en scène la famille Belmont face à Dracula ?"
+    choices: [Metal Gear, Castlevania, Contra, Silent Hill]
+    answer: 1
+    difficulty: easy
+    explanation: "Castlevania est sorti en 1986 au Japon, sur Famicom (NES)."
+  - question: "Le genre « metroidvania » tire son nom de la contraction de deux séries. Lesquelles ?"
+    choices: [Metroid et Zelda, Mega Man et Castlevania, Metroid et Castlevania, Zelda et Castlevania]
+    answer: 2
+    difficulty: medium
+    explanation: "Le genre combine l'exploration non linéaire de Metroid et la progression de Castlevania."
+  - question: "Quel concepteur japonais de Nintendo a créé Donkey Kong, Super Mario et The Legend of Zelda ?"
+    choices: [Hideo Kojima, Yu Suzuki, Hironobu Sakaguchi, Shigeru Miyamoto]
+    answer: 3
+    difficulty: medium
+    explanation: "Shigeru Miyamoto a imaginé certaines des licences les plus célèbres de l'histoire du jeu vidéo."
+  - question: "Quel concepteur japonais est à l'origine de la série Metal Gear ?"
+    choices: [Hideo Kojima, Yu Suzuki, Keiji Inafune, Suda51]
+    answer: 0
+    difficulty: medium
+    explanation: "Hideo Kojima a créé Metal Gear chez Konami, avant de fonder son propre studio, Kojima Productions."
+  - question: "Quel concepteur de Namco a créé Pac-Man ?"
+    choices: [Shigeru Miyamoto, Toru Iwatani, Tomohiro Nishikado, Yu Suzuki]
+    answer: 1
+    difficulty: hard
+    explanation: "Pac-Man est sorti en 1980 chez Namco."
+    source: https://fr.wikipedia.org/wiki/Pac-Man
+  - question: "Qui a conçu Space Invaders, sorti en 1978 chez Taito ?"
+    choices: [Toru Iwatani, Hideo Kojima, Tomohiro Nishikado, Yu Suzuki]
+    answer: 2
+    difficulty: hard
+    explanation: "Space Invaders a contribué à l'essor des salles d'arcade au début des années 1980."
+    source: https://fr.wikipedia.org/wiki/Space_Invaders
+  - question: "Quel scientifique, héros de Half-Life, travaille au complexe Black Mesa ?"
+    choices: [Alyx Vance, Chell, Cloud Strife, Gordon Freeman]
+    answer: 3
+    difficulty: easy
+    explanation: "Half-Life est un jeu de Valve sorti en 1998."
+  - question: "Dans quel jeu de Valve l'héroïne Chell utilise-t-elle un pistolet capable de créer des portails ?"
+    choices: [Portal, Half-Life, Left 4 Dead, Team Fortress 2]
+    answer: 0
+    difficulty: easy
+    explanation: "Portal, sorti en 2007, se déroule dans les laboratoires de la société fictive Aperture Science."
+  - question: "Quelle héroïne d'aventure, archéologue britannique, a été créée en 1996 pour Tomb Raider ?"
+    choices: [Bayonetta, Lara Croft, Jill Valentine, Chun-Li]
+    answer: 1
+    difficulty: easy
+    explanation: "Lara Croft est devenue une icône du jeu vidéo, portée à l'écran au début des années 2000."
+  - question: "Quel studio japonais a créé la série Resident Evil (Biohazard) ?"
+    choices: [Konami, Square Enix, Capcom, Namco]
+    answer: 2
+    difficulty: easy
+    explanation: "Resident Evil est sorti en 1996 sur PlayStation."
+  - question: "Quelle console de Nintendo, sortie en 2006, est connue pour sa manette détectant les mouvements ?"
+    choices: [GameCube, Wii U, Nintendo DS, Wii]
+    answer: 3
+    difficulty: easy
+    explanation: "La Wii a fait découvrir les jeux de mouvement à un public très large."
+  - question: "Quelle console de Nintendo, sortie en 2001, utilisait des disques propriétaires de 8 cm ?"
+    choices: [GameCube, Nintendo 64, Virtual Boy, Game Boy Advance]
+    answer: 0
+    difficulty: hard
+    explanation: "La GameCube lisait des mini-DVD de 8 cm, à la capacité plus limitée que les DVD classiques."
+  - question: "Quelle console portable de Nintendo, sortie en 2004, possède deux écrans dont un tactile ?"
+    choices: [Game Boy Advance, Nintendo DS, PSP, N-Gage]
+    answer: 1
+    difficulty: medium
+    explanation: "La Nintendo DS est l'une des consoles portables les plus vendues de l'histoire."
+  - question: "Quel constructeur japonais est à l'origine de la Neo Geo, lancée en 1990 ?"
+    choices: [Konami, Capcom, SNK, Taito]
+    answer: 2
+    difficulty: hard
+    explanation: "La Neo Geo était une console haut de gamme dont les cartouches coûtaient très cher."
+  - question: "En quelle année Nintendo a-t-elle été fondée, à l'origine comme fabricant de cartes à jouer ?"
+    choices: ["1902", "1923", "1946", "1889"]
+    answer: 3
+    difficulty: hard
+    explanation: "Fusajiro Yamauchi a fondé l'entreprise à Kyoto pour fabriquer des cartes hanafuda."
+  - question: "Quel constructeur a lancé la console PC Engine au Japon en 1987 ?"
+    choices: [NEC, Sega, Bandai, Sony]
+    answer: 0
+    difficulty: hard
+    explanation: "La PC Engine a été développée par NEC en collaboration avec Hudson Soft."
+  - question: "Quel accessoire de la NES, en forme de pistolet, servait à tirer sur des canards en carton dans Duck Hunt ?"
+    choices: [Power Glove, Zapper, Game Genie, Four Score]
+    answer: 1
+    difficulty: easy
+    explanation: "Le Zapper est un pistolet à lumière, sorti avec la NES en Amérique du Nord."
+  - question: "En quelle année Super Mario Bros. est-il sorti au Japon ?"
+    choices: ["1983", "1987", "1985", "1990"]
+    answer: 2
+    difficulty: medium
+    explanation: "Super Mario Bros. est sorti en 1985 sur Famicom, la console japonaise de Nintendo."
+  - question: "En quelle année est sorti le premier The Legend of Zelda au Japon ?"
+    choices: ["1984", "1988", "1990", "1986"]
+    answer: 3
+    difficulty: medium
+    explanation: "Le premier Zelda est sorti sur Famicom Disk System, un périphérique à disquettes."
+
+  # --- Consoles & personnages ---
+
+  - question: "Quelle entreprise a lancé la console Xbox ?"
+    choices: [Microsoft, Sony, Nintendo, Atari]
+    answer: 0
+    difficulty: easy
+    explanation: "La Xbox est sortie en Amérique du Nord en 2001."
+  - question: "Quel jeu de Nintendo met en scène de petites créatures appelées Pikmin ?"
+    choices: [Lemmings, Pikmin, Spore, Pingus]
+    answer: 1
+    difficulty: easy
+    explanation: "Pikmin est une série créée par Shigeru Miyamoto, sortie en 2001."
+  - question: "Quel Pokémon jaune et électrique est la mascotte de la franchise ?"
+    choices: [Évoli, Psykokwak, Pikachu, Ronflex]
+    answer: 2
+    difficulty: easy
+    explanation: "Pikachu est devenu la mascotte de la franchise grâce au dessin animé, dès 1997."
+  - question: "Quel créateur japonais est à l'origine de la série Final Fantasy ?"
+    choices: [Hideo Kojima, Yu Suzuki, Keiji Inafune, Hironobu Sakaguchi]
+    answer: 3
+    difficulty: medium
+    explanation: "Le premier Final Fantasy est sorti en 1987 au Japon."
+  - question: "Quel est le nom du héros de Final Fantasy VII, qui manie une épée immense ?"
+    choices: [Cloud Strife, Squall Leonhart, Tidus, Lightning]
+    answer: 0
+    difficulty: medium
+    explanation: "Cloud Strife manie la Buster Sword dans Final Fantasy VII (1997)."
+  - question: "Quel compositeur japonais a signé la musique de Final Fantasy VII ?"
+    choices: [Koji Kondo, Nobuo Uematsu, Hirokazu Tanaka, Yuzo Koshiro]
+    answer: 1
+    difficulty: hard
+    explanation: "Nobuo Uematsu a composé la musique de la plupart des épisodes de la série Final Fantasy."
+  - question: "Quel compositeur japonais a créé la musique de la plupart des jeux Mario et Zelda ?"
+    choices: [Nobuo Uematsu, Hirokazu Tanaka, Koji Kondo, Yuzo Koshiro]
+    answer: 2
+    difficulty: medium
+    explanation: "Koji Kondo a composé la musique de nombreux jeux Mario et Zelda de Nintendo."
+  - question: "Quel designer, créateur de Super Smash Bros., a conçu les premiers jeux Kirby ?"
+    choices: [Hideo Kojima, Tetsuya Nomura, Suda51, Masahiro Sakurai]
+    answer: 3
+    difficulty: hard
+    explanation: "Masahiro Sakurai a conçu les premiers Kirby chez HAL Laboratory, avant Super Smash Bros."
+  - question: "Quel créateur japonais est à l'origine de la franchise Pokémon ?"
+    choices: [Satoshi Tajiri, Shigeru Miyamoto, Shinji Mikami, Hideo Kojima]
+    answer: 0
+    difficulty: medium
+    explanation: "Satoshi Tajiri s'est inspiré de son enfance passée à collectionner des insectes."
+  - question: "Quel concepteur américain est le créateur de la série Les Sims ?"
+    choices: [Sid Meier, Will Wright, Peter Molyneux, Chris Sawyer]
+    answer: 1
+    difficulty: medium
+    explanation: "Les Sims est sorti en 2000 et reste l'une des franchises les plus vendues de l'histoire."
+  - question: "Quel directeur de Bethesda est à la tête de Skyrim et de Fallout 4 ?"
+    choices: [Ken Levine, Cliff Bleszinski, Todd Howard, Tim Schafer]
+    answer: 2
+    difficulty: medium
+    explanation: "Todd Howard a dirigé de nombreux RPG de Bethesda, dont Skyrim."
+  - question: "Quel directeur créatif est à l'origine de la série BioShock ?"
+    choices: [Warren Spector, Tim Schafer, Cliff Bleszinski, Ken Levine]
+    answer: 3
+    difficulty: medium
+    explanation: "BioShock, sorti en 2007, se déroule dans la cité sous-marine de Rapture."
+  - question: "Quel auteur américain est à l'origine de Prince of Persia (1989) ?"
+    choices: [Jordan Mechner, Tim Schafer, Will Wright, Warren Spector]
+    answer: 0
+    difficulty: hard
+    explanation: "Jordan Mechner a filmé ses propres mouvements pour animer le prince, par rotoscopie."
+  - question: "Quel auteur américain de romans d'espionnage a donné son nom à la licence Rainbow Six, éditée par Ubisoft ?"
+    choices: [Robert Ludlum, Tom Clancy, John le Carré, Frederick Forsyth]
+    answer: 1
+    difficulty: medium
+    explanation: "Le nom de Tom Clancy figure aussi sur Splinter Cell et Ghost Recon, chez Ubisoft."
+  - question: "Dans le premier Assassin's Creed (2007), quel assassin du XIIe siècle est le héros ?"
+    choices: [Ezio Auditore, Connor Kenway, "Altaïr Ibn-La'Ahad", Edward Kenway]
+    answer: 2
+    difficulty: medium
+    explanation: "Le premier Assassin's Creed se déroule pendant la troisième croisade, en Terre sainte."
+  - question: "Quel tueur à gages, héros de Hitman, est reconnaissable à son crâne rasé marqué d'un code-barres ?"
+    choices: [Sam Fisher, Solid Snake, Garrett, Agent 47]
+    answer: 3
+    difficulty: medium
+    explanation: "La série Hitman est développée par IO Interactive, un studio danois."
+  - question: "Quel est le nom de code du héros de Metal Gear Solid (1998) ?"
+    choices: [Solid Snake, Liquid Snake, Raiden, Big Boss]
+    answer: 0
+    difficulty: medium
+    explanation: "Liquid Snake, son frère jumeau, est l'antagoniste principal du jeu."
+  - question: "Dans The Last of Us, comment s'appelle la jeune fille que Joel doit escorter à travers les États-Unis ?"
+    choices: [Sarah, Ellie, Tess, Riley]
+    answer: 1
+    difficulty: easy
+    explanation: "Joel et Ellie forment le duo central du jeu de Naughty Dog, sorti en 2013."
+  - question: "Quel développeur suédois a créé à l'origine Minecraft ?"
+    choices: [Gabe Newell, John Carmack, Markus Persson, Chris Roberts]
+    answer: 2
+    difficulty: hard
+    explanation: "Markus Persson, dit Notch, a créé Minecraft avant de céder son studio Mojang à Microsoft."
+  - question: "Quel concepteur japonais dirige les jeux de FromSoftware comme Dark Souls et Elden Ring ?"
+    choices: [Keiji Inafune, Yoshinori Kitase, Tetsuya Nomura, Hidetaka Miyazaki]
+    answer: 3
+    difficulty: medium
+    explanation: "Hidetaka Miyazaki a dirigé Demon's Souls, avant Dark Souls et Elden Ring."
+  - question: "Quel développeur est l'unique créateur de Stardew Valley (2016) ?"
+    choices: [Eric Barone, Toby Fox, Phil Fish, Jonathan Blow]
+    answer: 0
+    difficulty: hard
+    explanation: "Eric Barone, alias ConcernedApe, a développé Stardew Valley seul, pendant plusieurs années."
+  - question: "Qui a créé Undertale (2015), jeu où l'on peut épargner tous ses adversaires ?"
+    choices: [Phil Fish, Toby Fox, Jonathan Blow, Edmund McMillen]
+    answer: 1
+    difficulty: medium
+    explanation: "Toby Fox a aussi composé la musique d'Undertale."
+
+  # --- Studios & éditeurs français ---
+
+  - question: "Quel studio français, fondé en 1986 par les frères Guillemot, a été créé à Carentan ?"
+    choices: [Infogrames, Titus Interactive, Ubisoft, Dontnod]
+    answer: 2
+    difficulty: hard
+    explanation: "Ubisoft est l'un des plus grands éditeurs de jeux vidéo au monde."
+    source: https://fr.wikipedia.org/wiki/Ubisoft
+  - question: "Quel éditeur français a acquis la marque Atari en 2001 ?"
+    choices: [Ubisoft, Titus Interactive, Ankama, Infogrames]
+    answer: 3
+    difficulty: hard
+    explanation: "Infogrames a acquis la marque Atari en 2001, un rachat marquant pour l'histoire du jeu vidéo."
+  - question: "Quel studio français a développé Life is Strange (2015) ?"
+    choices: [Dontnod Entertainment, Quantic Dream, Arkane Studios, Eugen Systems]
+    answer: 0
+    difficulty: medium
+    explanation: "Dontnod a aussi créé Remember Me, sorti en 2013."
+  - question: "Quel studio français a développé Heavy Rain (2010) et Detroit: Become Human (2018) ?"
+    choices: [Dontnod Entertainment, Quantic Dream, Arkane Studios, Eugen Systems]
+    answer: 1
+    difficulty: medium
+    explanation: "Le studio, fondé par David Cage, mise sur des récits interactifs où les choix du joueur comptent."
+  - question: "Quel studio français a créé la série Dishonored ?"
+    choices: [Dontnod Entertainment, Quantic Dream, Arkane Studios, Eugen Systems]
+    answer: 2
+    difficulty: medium
+    explanation: "Dishonored est sorti en 2012 sur PC, PlayStation 3 et Xbox 360."
+  - question: "Quel studio français a développé le roguelite d'action Dead Cells (2018) ?"
+    choices: [Dontnod Entertainment, Ankama, Sloclap, Motion Twin]
+    answer: 3
+    difficulty: medium
+    explanation: "Dead Cells mêle action en 2D et niveaux générés aléatoirement à chaque partie."
+  - question: "Quel studio français a développé Microsoft Flight Simulator (2020) ?"
+    choices: [Asobo Studio, Dontnod Entertainment, Quantic Dream, Arkane Studios]
+    answer: 0
+    difficulty: medium
+    explanation: "Le simulateur de vol de 2020 a été développé avec Microsoft, qui en est l'éditeur."
+  - question: "Quel développeur français a dirigé Alone in the Dark (1992), ancêtre du survival horror ?"
+    choices: [Eric Chahi, Frédérick Raynal, Michel Ancel, Jordan Mechner]
+    answer: 1
+    difficulty: hard
+    explanation: "Alone in the Dark a été publié par Infogrames en 1992."
+  - question: "Quel jeu d'aventure français de 1991, signé Eric Chahi, est connu pour ses cinématiques sans dialogues ?"
+    choices: [Myst, Prince of Persia, Another World, "Sam & Max"]
+    answer: 2
+    difficulty: hard
+    explanation: "En Amérique du Nord, le jeu est sorti sous le titre Out of This World."
+  - question: "Quel concepteur français a créé Rayman (1995) ?"
+    choices: [Frédérick Raynal, Eric Chahi, Jordan Mechner, Michel Ancel]
+    answer: 3
+    difficulty: medium
+    explanation: "Rayman est une série d'Ubisoft, dont le premier épisode est sorti en 1995."
+  - question: "Quel jeu de danse d'Ubisoft est sorti en 2009 sur Wii ?"
+    choices: [Just Dance, Dance Dance Revolution, SingStar, Guitar Hero]
+    answer: 0
+    difficulty: easy
+    explanation: "Just Dance a popularisé les jeux de danse sur console auprès d'un large public."
+
+  # --- Licences & studios ---
+
+  - question: "Quel studio américain a créé la série Halo ?"
+    choices: [Insomniac Games, Bungie, Naughty Dog, Epic Games]
+    answer: 1
+    difficulty: easy
+    explanation: "Bungie a développé Halo, dont la suite est ensuite passée au studio 343 Industries."
+  - question: "Quel studio a développé The Last of Us (2013) ?"
+    choices: [Insomniac Games, Rockstar Games, Naughty Dog, Respawn Entertainment]
+    answer: 2
+    difficulty: medium
+    explanation: "The Last of Us se déroule après une épidémie qui a ravagé l'humanité."
+  - question: "Quel éditeur américain est à l'origine de la série de football FIFA ?"
+    choices: [Konami, Ubisoft, Activision, Electronic Arts]
+    answer: 3
+    difficulty: easy
+    explanation: "FIFA est sorti pour la première fois en 1993, avant de devenir EA Sports FC en 2023."
+  - question: "En 2014, quelle entreprise a racheté Mojang, le studio de Minecraft ?"
+    choices: [Microsoft, Sony, Google, Tencent]
+    answer: 0
+    difficulty: easy
+    explanation: "Microsoft a racheté Mojang pour environ 2,5 milliards de dollars."
+  - question: "En 2014, quelle entreprise a racheté la plateforme de streaming Twitch ?"
+    choices: [Google, Amazon, Microsoft, Netflix]
+    answer: 1
+    difficulty: medium
+    explanation: "Twitch, consacré aux diffusions de jeux vidéo en direct, a été racheté pour près d'un milliard de dollars."
+  - question: "Quel studio, fondé en 2006 par Brandon Beck et Marc Merrill, a développé League of Legends ?"
+    choices: [Blizzard, Epic Games, Riot Games, Valve]
+    answer: 2
+    difficulty: medium
+    explanation: "League of Legends, sorti en 2009, est un MOBA très populaire en compétition."
+  - question: "Quel MMORPG de Blizzard, sorti en 2004, se déroule sur le continent d'Azeroth ?"
+    choices: [Ultima Online, EverQuest, Lineage, World of Warcraft]
+    answer: 3
+    difficulty: easy
+    explanation: "World of Warcraft est sorti en novembre 2004."
+  - question: "Quel jeu de stratégie de Blizzard, sorti en 1998, oppose les Terrans, les Zergs et les Protoss ?"
+    choices: [StarCraft, Warcraft, Diablo, Overwatch]
+    answer: 0
+    difficulty: easy
+    explanation: "StarCraft reste une référence du jeu de stratégie en temps réel et de l'esport."
+  - question: "Quel jeu de tir tactique est né en 1999 comme mod de Half-Life ?"
+    choices: [Team Fortress, Counter-Strike, Unreal Tournament, Quake]
+    answer: 1
+    difficulty: hard
+    explanation: "Counter-Strike est devenu l'un des premiers grands succès de l'esport sur PC."
+  - question: "Quel moteur de jeu, créé par Epic Games, est utilisé par de nombreux jeux, dont Fortnite ?"
+    choices: [Unity, Source, Unreal Engine, CryEngine]
+    answer: 2
+    difficulty: medium
+    explanation: "Unreal Engine est utilisé par de nombreux jeux, dont Fortnite, également édité par Epic Games."
+  - question: "Quel studio australien a développé Hollow Knight (2017) ?"
+    choices: [Supergiant Games, Ninja Theory, Ubisoft Montréal, Team Cherry]
+    answer: 3
+    difficulty: medium
+    explanation: "Hollow Knight est un metroidvania en 2D réalisé par une petite équipe indépendante."
+  - question: "Quel studio a développé Pokémon GO (2016) sur smartphone ?"
+    choices: [Niantic, Zynga, Electronic Arts, Riot Games]
+    answer: 0
+    difficulty: medium
+    explanation: "Pokémon GO a été développé par Niantic avec The Pokémon Company."
+  - question: "Quel jeu d'aventure de LucasArts, signé Ron Gilbert, met en scène l'aspirant pirate Guybrush Threepwood ?"
+    choices: [Grim Fandango, The Secret of Monkey Island, "Sam & Max", Indiana Jones and the Fate of Atlantis]
+    answer: 1
+    difficulty: medium
+    explanation: "The Secret of Monkey Island est sorti en 1990 et a lancé une longue série de jeux d'aventure."
+  - question: "Dans Les Sims, quelle est la monnaie du jeu ?"
+    choices: [Crédits, "Pièces d'or", Simoleons, Simbolons]
+    answer: 2
+    difficulty: easy
+    explanation: "Le simoleon est la monnaie fictive de la série Les Sims."
+  - question: "Quel studio finlandais a créé Angry Birds ?"
+    choices: [Zynga, King, Mojang, Rovio]
+    answer: 3
+    difficulty: easy
+    explanation: "Angry Birds, sorti en 2009, est l'un des jeux mobiles les plus téléchargés."
+  - question: "Quel studio américain a créé Guitar Hero ?"
+    choices: [Harmonix, Insomniac Games, Bungie, Rockstar Games]
+    answer: 0
+    difficulty: hard
+    explanation: "Harmonix a aussi créé Rock Band, autre série de jeux de musique."
+  - question: "Quel jeu de 1980 a donné son nom au genre roguelike ?"
+    choices: [Dungeon Master, Rogue, Wizardry, Ultima]
+    answer: 1
+    difficulty: hard
+    explanation: "Rogue est né sur des systèmes Unix et a inspiré de nombreux jeux de donjons générés aléatoirement."
+
+  # --- Esport & glossaire ---
+
+  - question: "Quel tournoi de jeux de combat, organisé notamment à Las Vegas, est connu sous le sigle EVO ?"
+    choices: [Gamescom, Game Developers Conference, Evolution Championship Series, Tokyo Game Show]
+    answer: 2
+    difficulty: hard
+    explanation: "EVO est l'un des plus grands tournois de jeux de combat au monde ; son sigle vient d'Evolution."
+  - question: "Dans quelle ville allemande se tient chaque année le salon Gamescom ?"
+    choices: [Berlin, Hambourg, Munich, Cologne]
+    answer: 3
+    difficulty: easy
+    explanation: "Gamescom est l'un des plus grands salons du jeu vidéo, organisé à Cologne."
+  - question: "Qui a remporté la finale solo de la première Coupe du monde Fortnite, en 2019 ?"
+    choices: [Bugha, Ninja, Tfue, Mongraal]
+    answer: 0
+    difficulty: medium
+    explanation: "La première Coupe du monde Fortnite a réparti une cagnotte de 30 millions de dollars."
+  - question: "Dans le jeu vidéo, que désigne le sigle DLC ?"
+    choices: [Mode de jeu en ligne, Contenu téléchargeable, Disque à lecture contrôlée, Logiciel de contrôle libre]
+    answer: 1
+    difficulty: easy
+    explanation: "Un DLC est un contenu additionnel, gratuit ou payant, ajouté après la sortie du jeu."
+  - question: "Dans le jeu vidéo, que signifie l'acronyme FPS ?"
+    choices: [Jeu de plateformes en défilement, Jeu de stratégie en temps réel, Jeu de tir à la première personne, Jeu de rôle sur table]
+    answer: 2
+    difficulty: easy
+    explanation: "FPS vient de l'anglais « first-person shooter »."
+  - question: "Que désigne un « speedrun » ?"
+    choices: ["Jouer contre l'intelligence artificielle", "Changer la vitesse d'affichage d'un jeu", Jouer en équipe sur le même écran, Finir un jeu le plus vite possible]
+    answer: 3
+    difficulty: easy
+    explanation: "Les speedrunners exploitent souvent des bugs connus pour gagner du temps."

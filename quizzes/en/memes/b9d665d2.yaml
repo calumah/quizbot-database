@@ -1,0 +1,131 @@
+theme: memes
+lang: en
+time_per_question: 20
+questions:
+  - question: "In which TV series did the CGI 'Dancing Baby' first appear in 1998?"
+    choices: ["Ally McBeal", "Friends", "Seinfeld", "Dawson's Creek"]
+    answer: 0
+    difficulty: medium
+    explanation: "It was one of the earliest viral internet animations."
+    source: https://en.wikipedia.org/wiki/Ally_McBeal
+
+  - question: "Who sang the 2007 viral hit 'Chocolate Rain'?"
+    choices: ["Gary Brolsma", "Tay Zonday", "Judson Laipply", "Chris Torres"]
+    answer: 1
+    difficulty: medium
+    explanation: "The deep-voiced singer posted the song on YouTube and it became a huge internet hit."
+    source: https://en.wikipedia.org/wiki/Chocolate_Rain
+
+  - question: "Which cryptocurrency was launched in 2013 as a joke inspired by the Doge meme?"
+    choices: ["Litecoin", "Ripple", "Dogecoin", "Ethereum"]
+    answer: 2
+    difficulty: medium
+    explanation: "Its logo shows the Shiba Inu from the meme, and its value spiked sharply in 2021."
+    source: https://en.wikipedia.org/wiki/Dogecoin
+
+  - question: "In 2020, which online game popularised the slang word 'sus' (suspicious)?"
+    choices: ["Fortnite", "Minecraft", "Fall Guys", "Among Us"]
+    answer: 3
+    difficulty: easy
+    explanation: "Players accuse each other of being 'sus' during the discussion phase of a round."
+
+  - question: "Which phrase, a dismissive reply to older people's comments, went viral on social media in 2019?"
+    choices: ["OK, boomer", "Talk to the hand", "Mic drop", "Hot take"]
+    answer: 0
+    difficulty: easy
+    explanation: "It spread on TikTok and sparked a wider debate between generations."
+
+  - question: "Which phrase did Oxford Dictionaries name its Word of the Year for 2024?"
+    choices: ["Doomscrolling", "Brain rot", "Delulu", "Aura"]
+    answer: 1
+    difficulty: hard
+    explanation: "It describes the supposed decline of someone's mind after too much low-quality online content."
+
+  - question: "The word 'stan', for an overly devoted fan, comes from a 2000 song by which rapper?"
+    choices: ["Jay-Z", "Kanye West", "Eminem", "Drake"]
+    answer: 2
+    difficulty: hard
+    explanation: "The song 'Stan' tells the story of an obsessed fan, and gave its name to the slang term."
+    source: https://en.wikipedia.org/wiki/Stan_(song)
+
+  - question: "In the English dub of Dragon Ball Z, which character yells 'It's over 9000!'?"
+    choices: ["Goku", "Piccolo", "Frieza", "Vegeta"]
+    answer: 3
+    difficulty: medium
+    explanation: "The line, about a power level, comes from the English dub and became an internet classic."
+
+  - question: "Which cartoon character says 'Shut up and take my money!'?"
+    choices: ["Fry", "Homer Simpson", "Bart Simpson", "Peter Griffin"]
+    answer: 0
+    difficulty: easy
+    explanation: "Philip J. Fry, from Futurama, says it when he is eager to buy something."
+
+  - question: "Which Soviet singer is behind the 'Trololo' meme?"
+    choices: ["Iosif Kobzon", "Eduard Khil", "Vladimir Vysotsky", "Leonid Utyosov"]
+    answer: 1
+    difficulty: hard
+    explanation: "His 1970s song 'Trololo' has a wordless refrain that became a meme decades later."
+
+  - question: "Which music video was the first on YouTube to reach one billion views, in 2012?"
+    choices: ["Baby", "Chocolate Rain", "Gangnam Style", "Harlem Shake"]
+    answer: 2
+    difficulty: medium
+    explanation: "PSY's clip reached one billion views in December 2012."
+    source: https://en.wikipedia.org/wiki/Gangnam_Style
+
+  - question: "In Rick and Morty, which character turns himself into a pickle?"
+    choices: ["Morty Smith", "Jerry Smith", "Summer Smith", "Rick Sanchez"]
+    answer: 3
+    difficulty: easy
+    explanation: "Pickle Rick is one of the show's most famous segments and one of its most shared images."
+    source: https://en.wikipedia.org/wiki/Pickle_Rick
+
+  - question: "The 'Wilhelm scream', a famous stock sound effect, was first used in which film?"
+    choices: ["Distant Drums", "Sands of Iwo Jima", "Shane", "Gunfight at the O.K. Corral"]
+    answer: 0
+    difficulty: hard
+    explanation: "Recorded for Distant Drums (1951), it is named after Private Wilhelm in The Charge at Feather River (1953), and has since appeared in hundreds of films."
+    source: https://en.wikipedia.org/wiki/Wilhelm_scream
+
+  - question: "In which 2006 film does a character shout 'This is Sparta!'?"
+    choices: ["Troy", "300", "Gladiator", "Braveheart"]
+    answer: 1
+    difficulty: easy
+    explanation: "Leonidas's kick into a pit of enemies is one of the most parodied scenes online."
+    source: https://en.wikipedia.org/wiki/300_(film)
+
+  - question: "The 'Fus Ro Dah' meme comes from which video game?"
+    choices: ["Dark Souls", "Fallout", "Skyrim", "Oblivion"]
+    answer: 2
+    difficulty: hard
+    explanation: "It is a 'shout' ability in Bethesda's Skyrim that pushes enemies back."
+
+  - question: "Which cat famously hates Mondays?"
+    choices: ["Felix", "Sylvester", "Tom", "Garfield"]
+    answer: 3
+    difficulty: medium
+    explanation: "The lasagne-loving cat was created by Jim Davis in 1978."
+
+  - question: "In slang, what does 'no cap' mean?"
+    choices: ["I'm telling the truth", "I'm wearing a hat", "I'm not hungry", "I'm leaving now"]
+    answer: 0
+    difficulty: medium
+    explanation: "'Cap' means a lie, so 'no cap' means 'for real'."
+
+  - question: "What does 'doomscrolling' mean?"
+    choices: ["Reading old posts from friends", "Scrolling endlessly through bad news", "Sending a message late at night", "Reposting the same video"]
+    answer: 1
+    difficulty: medium
+    explanation: "The term became popular during the COVID-19 pandemic."
+
+  - question: "What does 'slay' mean in internet slang?"
+    choices: ["To fall asleep", "To eat very quickly", "To do something exceptionally well", "To defeat a boss"]
+    answer: 2
+    difficulty: easy
+    explanation: "It is used to praise a performance, a look or an achievement."
+
+  - question: "What does 'ghosting' mean?"
+    choices: ["Posting anonymously", "Sharing a ghost story", "Hiding your profile picture", "Suddenly cutting off all contact with someone"]
+    answer: 3
+    difficulty: easy
+    explanation: "The term suggests someone who disappears without warning, like a ghost."

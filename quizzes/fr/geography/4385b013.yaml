@@ -1,0 +1,572 @@
+theme: geography
+lang: fr
+time_per_question: 20
+questions:
+
+  - question: À quel pays appartient ce drapeau ?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Flag_of_Japan.svg/330px-Flag_of_Japan.svg.png
+    image_alt: Un disque rouge sur fond blanc
+    choices: [Japon, Bangladesh, Palaos, Corée du Sud]
+    answer: 0
+    difficulty: easy
+    explanation: Le disque rouge évoque le soleil levant. Le Bangladesh a aussi un disque rouge, mais sur fond vert.
+
+  - question: Combien d'étoiles figurent sur le drapeau de l'Union européenne ?
+    choices: [10, 12, 15, 27]
+    answer: 1
+    difficulty: easy
+    explanation: Les douze étoiles symbolisent la perfection, l'unité et la plénitude, et non le nombre d'États membres.
+    source: https://fr.wikipedia.org/wiki/Drapeau_de_l'Union_européenne
+
+  - question: À quel pays appartient ce drapeau ?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Flag_of_Germany.svg/330px-Flag_of_Germany.svg.png
+    image_alt: Trois bandes horizontales, noire, rouge et dorée
+    choices: [Belgique, Autriche, Allemagne, Mali]
+    answer: 2
+    difficulty: easy
+    explanation: Le drapeau allemand reprend le noir, le rouge et l'or en bandes horizontales. La Belgique a des couleurs proches, en bandes verticales.
+
+  - question: Quelle est la couleur du fond du drapeau des Nations unies ?
+    choices: [Blanc, Vert, Rouge, Bleu]
+    answer: 3
+    difficulty: medium
+    explanation: Le fond est bleu clair, et la mappemonde blanche est entourée de deux rameaux d'olivier.
+
+  - question: À quel pays appartient ce drapeau ?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Flag_of_Brazil.svg/330px-Flag_of_Brazil.svg.png
+    image_alt: Un fond vert avec un losange jaune et un globe bleu étoilé
+    choices: [Brésil, Bolivie, Guyana, Afrique du Sud]
+    answer: 0
+    difficulty: medium
+    explanation: Le globe bleu montre le ciel austral tel qu'il était à Rio de Janeiro lors de la proclamation de la République, en 1889.
+
+  - question: Combien de couleurs différentes comptent le drapeau sud-africain ?
+    choices: [4, 6, 5, 7]
+    answer: 1
+    difficulty: hard
+    explanation: Le motif en Y symbolise la convergence des différentes composantes de la société.
+    source: https://fr.wikipedia.org/wiki/Drapeau_de_l'Afrique_du_Sud
+
+  - question: À quel pays appartient ce drapeau ?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Flag_of_Canada.svg/330px-Flag_of_Canada.svg.png
+    image_alt: Deux bandes verticales rouges encadrant un motif rouge sur fond blanc
+    choices: [Pérou, Autriche, Canada, Singapour]
+    answer: 2
+    difficulty: easy
+    explanation: Le Canada a adopté sa feuille d'érable en 1965.
+    source: https://fr.wikipedia.org/wiki/Drapeau_du_Canada
+
+  - question: Combien de bandes horizontales compte le drapeau grec ?
+    choices: [7, 11, 13, 9]
+    answer: 3
+    difficulty: medium
+    explanation: Les neuf bandes rappellent les neuf syllabes de la devise « Liberté ou la mort ».
+    source: https://fr.wikipedia.org/wiki/Drapeau_de_la_Grèce
+
+  - question: À quel pays appartient ce drapeau ?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/330px-Flag_of_Mexico.svg.png
+    image_alt: Trois bandes verticales avec un emblème au centre
+    choices: [Mexique, Bolivie, Italie, Nigeria]
+    answer: 0
+    difficulty: easy
+    explanation: Mexique. L'emblème montre un aigle dévorant un serpent, perché sur un nopal.
+
+  - question: Combien de bandes horizontales compte le drapeau thaïlandais ?
+    choices: [3, 5, 7, 9]
+    answer: 1
+    difficulty: medium
+    explanation: La large bande bleue au centre symbolise la monarchie.
+
+  - question: À quel pays appartient ce drapeau ?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Flag_of_Switzerland.svg/330px-Flag_of_Switzerland.svg.png
+    image_alt: Une croix blanche sur fond rouge
+    choices: [Géorgie, Autriche, Suisse, Pologne]
+    answer: 2
+    difficulty: easy
+    explanation: Suisse. Avec le Vatican, c'est l'un des deux drapeaux nationaux carrés.
+    source: https://fr.wikipedia.org/wiki/Drapeau_de_la_Suisse
+
+  - question: Combien de croix sont combinées dans l'Union Jack ?
+    choices: [2, 4, 5, 3]
+    answer: 3
+    difficulty: easy
+    explanation: Les croix de saint Georges, de saint André et de saint Patrick forment l'Union Jack.
+
+  - question: À quel pays appartient ce drapeau ?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Flag_of_Sweden.svg/330px-Flag_of_Sweden.svg.png
+    image_alt: Une croix jaune sur fond bleu
+    choices: [Suède, Ukraine, Finlande, Islande]
+    answer: 0
+    difficulty: easy
+    explanation: Suède. Sa croix nordique jaune sur fond bleu est un motif commun aux drapeaux scandinaves.
+
+  - question: Combien de pointes possède l'étoile du Commonwealth sur le drapeau australien ?
+    choices: [5, 7, 6, 8]
+    answer: 1
+    difficulty: hard
+    explanation: Les sept branches représentent les six États et les territoires du pays.
+
+  - question: À quel pays appartient ce drapeau ?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Flag_of_Finland.svg/330px-Flag_of_Finland.svg.png
+    image_alt: Une croix bleue sur fond blanc
+    choices: [Grèce, Estonie, Finlande, Guatemala]
+    answer: 2
+    difficulty: medium
+    explanation: Finlande. Sa croix bleue évoque les lacs du pays, et le blanc la neige.
+
+  - question: Combien de branches possède l'étoile du drapeau jordanien ?
+    choices: [5, 6, 8, 7]
+    answer: 3
+    difficulty: hard
+    explanation: Les sept branches symboliseraient les sept premiers versets de la sourate al-Fatiha.
+
+  - question: À quel pays appartient ce drapeau ?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Flag_of_Portugal.svg/330px-Flag_of_Portugal.svg.png
+    image_alt: Deux bandes verticales, verte et rouge, avec un écusson jaune au centre
+    choices: [Portugal, Bolivie, Guinée, Mali]
+    answer: 0
+    difficulty: medium
+    explanation: Portugal. Le vert et le rouge sont les couleurs adoptées avec la République, en 1910.
+
+  - question: De quelle couleur est l'étoile du drapeau vietnamien ?
+    choices: [Blanc, Jaune, Bleu, Vert]
+    answer: 1
+    difficulty: easy
+    explanation: Le rouge symbolise la révolution, et l'étoile jaune à cinq branches l'unité des classes sociales.
+
+  - question: À quel pays appartient ce drapeau ?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Flag_of_Ukraine.svg/330px-Flag_of_Ukraine.svg.png
+    image_alt: Deux bandes horizontales, bleue en haut et jaune en bas
+    choices: [Colombie, Équateur, Ukraine, Moldavie]
+    answer: 2
+    difficulty: medium
+    explanation: Ukraine. Le bleu symbolise le ciel et le jaune les champs de blé.
+
+  - question: Quelle croix figure sur le drapeau écossais ?
+    choices: [Une croix de saint Georges rouge, Une croix de Malte blanche, Une croix celtique, Une croix de saint André blanche sur fond bleu]
+    answer: 3
+    difficulty: easy
+    explanation: Appelée saltire, la croix de saint André est celle du patron de l'Écosse.
+    source: https://fr.wikipedia.org/wiki/Drapeau_de_l'Écosse
+
+  - question: À quel pays appartient ce drapeau ?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Flag_of_Egypt.svg/330px-Flag_of_Egypt.svg.png
+    image_alt: Trois bandes horizontales, avec un aigle doré au centre
+    choices: [Égypte, Irak, Syrie, Yémen]
+    answer: 0
+    difficulty: hard
+    explanation: Égypte. L'aigle doré est celui de Saladin, sultan qui a combattu les croisés.
+
+  - question: Quel animal figure sur le drapeau du pays de Galles ?
+    choices: [Un lion rouge, Un dragon rouge, Un aigle noir, Une licorne blanche]
+    answer: 1
+    difficulty: easy
+    explanation: Le dragon rouge, ou Y Ddraig Goch, est l'emblème national du pays de Galles.
+
+  - question: À quel pays appartient ce drapeau ?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Flag_of_Nigeria.svg/330px-Flag_of_Nigeria.svg.png
+    image_alt: Trois bandes verticales, verte, blanche et verte
+    choices: ["Côte d'Ivoire", Cameroun, Nigeria, Sierra Leone]
+    answer: 2
+    difficulty: easy
+    explanation: Nigeria. Le vert symbolise les richesses agricoles et le blanc la paix.
+
+  - question: Quel arbre figure sur le drapeau libanais ?
+    choices: [Un olivier, Un palmier, Un chêne, Un cèdre]
+    answer: 3
+    difficulty: medium
+    explanation: Le cèdre du Liban, arbre emblématique du pays, figure au centre du drapeau.
+
+  - question: À quel pays appartient ce drapeau ?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Flag_of_Kenya.svg/330px-Flag_of_Kenya.svg.png
+    image_alt: Un bouclier rouge, blanc, noir et vert, avec deux lances
+    choices: [Kenya, Ouganda, Soudan, Tanzanie]
+    answer: 0
+    difficulty: medium
+    explanation: Kenya. Le bouclier et les lances rappellent les armes traditionnelles des peuples du pays.
+
+  - question: Quelles sont, de haut en bas, les couleurs du drapeau arménien ?
+    choices: ["Noir, rouge et vert", "Rouge, bleu et orange", "Blanc, bleu et jaune", "Vert, jaune et rouge"]
+    answer: 1
+    difficulty: medium
+    explanation: Le rouge rappelle le sang versé, le bleu le ciel et l'orange le travail créatif du peuple.
+
+  - question: À quel pays appartient ce drapeau ?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Flag_of_Ethiopia.svg/330px-Flag_of_Ethiopia.svg.png
+    image_alt: Trois bandes horizontales, verte, jaune et rouge, avec un disque bleu au centre
+    choices: [Bolivie, Ghana, Éthiopie, Guinée]
+    answer: 2
+    difficulty: hard
+    explanation: Éthiopie. Le disque bleu porte une étoile jaune à cinq branches.
+
+  - question: Quelle croix figure sur le drapeau géorgien ?
+    choices: [Une croix blanche sur fond bleu, Une croix de Malte rouge, Une croix de saint André bleue, Une croix de saint Georges rouge sur fond blanc]
+    answer: 3
+    difficulty: hard
+    explanation: Le drapeau géorgien reprend la croix de saint Georges, avec quatre petites croix dans les angles.
+
+  - question: À quel pays appartient ce drapeau ?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Flag_of_Algeria.svg/330px-Flag_of_Algeria.svg.png
+    image_alt: Deux moitiés verticales, verte et blanche, avec un croissant et une étoile rouges
+    choices: [Algérie, Libye, Tunisie, Maroc]
+    answer: 0
+    difficulty: medium
+    explanation: Algérie. Le rouge rappelle le sang versé pendant la guerre d'indépendance.
+
+  - question: Quel oiseau figure sur le drapeau ougandais ?
+    choices: [Un aigle, Une grue couronnée, Un faucon, Un perroquet]
+    answer: 1
+    difficulty: hard
+    explanation: La grue couronnée grise est aussi l'oiseau national de l'Ouganda.
+
+  - question: À quel pays appartient ce drapeau ?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Flag_of_Morocco.svg/330px-Flag_of_Morocco.svg.png
+    image_alt: Un fond rouge frappé d'une étoile verte
+    choices: [Vietnam, Chine, Maroc, Turquie]
+    answer: 2
+    difficulty: easy
+    explanation: Maroc. Son étoile verte à cinq branches est appelée « sceau de Salomon ».
+
+  - question: Quelle couleur ne fait pas partie des couleurs panafricaines ?
+    choices: [Rouge, Vert, Jaune, Bleu]
+    answer: 3
+    difficulty: hard
+    explanation: Le rouge, le vert, le noir et le jaune (or) forment les couleurs panafricaines.
+
+  - question: À quel pays appartient ce drapeau ?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Flag_of_Qatar.svg/330px-Flag_of_Qatar.svg.png
+    image_alt: Un drapeau bordeaux avec une bande blanche dentelée côté hampe
+    choices: [Qatar, Bahreïn, Yémen, Oman]
+    answer: 0
+    difficulty: hard
+    explanation: Qatar. La bande blanche dentelée compte neuf pointes.
+
+  - question: Quelles sont les couleurs du drapeau monégasque ?
+    choices: [Bleu et blanc, Rouge et blanc, Rouge et jaune, Vert et blanc]
+    answer: 1
+    difficulty: easy
+    explanation: Monaco a un drapeau rouge en haut et blanc en bas, à l'inverse de celui de la Pologne.
+    source: https://fr.wikipedia.org/wiki/Drapeau_de_Monaco
+
+  - question: À quel pays appartient ce drapeau ?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Flag_of_Jamaica.svg/330px-Flag_of_Jamaica.svg.png
+    image_alt: Une croix diagonale dorée bordée de noir, sur fond vert et noir
+    choices: [Barbade, Trinité-et-Tobago, Jamaïque, Guyana]
+    answer: 2
+    difficulty: hard
+    explanation: Jamaïque. Le vert symbolise l'espérance et le noir les épreuves traversées par le peuple.
+
+  - question: De quelle couleur est la croix du drapeau danois ?
+    choices: [Bleue, Jaune, Verte, Blanche]
+    answer: 3
+    difficulty: easy
+    explanation: Comme tous les drapeaux nordiques, la croix du Danemark est décalée vers la hampe.
+
+  - question: À quel pays appartient ce drapeau ?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Flag_of_Cuba.svg/330px-Flag_of_Cuba.svg.png
+    image_alt: Des rayures bleues et blanches, avec un triangle rouge et une étoile blanche
+    choices: [Cuba, Chili, Honduras, Thaïlande]
+    answer: 0
+    difficulty: medium
+    explanation: Cuba. Le triangle rouge symbolise le sang versé pour l'indépendance.
+
+  - question: De quelle couleur est la bande côté hampe du drapeau ivoirien ?
+    choices: [Vert, Orange, Blanc, Bleu]
+    answer: 1
+    difficulty: medium
+    explanation: Le drapeau ivoirien est orange à la hampe, blanc au centre et vert côté battant.
+
+  - question: À quel pays appartient ce drapeau ?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Flag_of_Turkey.svg/330px-Flag_of_Turkey.svg.png
+    image_alt: Un fond rouge avec un croissant et une étoile blancs
+    choices: [Tunisie, Azerbaïdjan, Turquie, Ouzbékistan]
+    answer: 2
+    difficulty: medium
+    explanation: Turquie. Le croissant et l'étoile sont des symboles liés à l'Empire ottoman.
+
+  - question: Quel symbole orne le centre du drapeau sud-coréen ?
+    choices: [Un dragon, Un tigre, Un soleil, Un yin-yang]
+    answer: 3
+    difficulty: medium
+    explanation: Ce symbole, le taegeuk, représente l'équilibre entre des forces opposées.
+
+  - question: À quel pays appartient ce drapeau ?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Flag_of_Argentina.svg/330px-Flag_of_Argentina.svg.png
+    image_alt: Trois bandes horizontales, bleu ciel, blanche et bleu ciel, avec un soleil au centre
+    choices: [Argentine, Guatemala, Honduras, Nicaragua]
+    answer: 0
+    difficulty: medium
+    explanation: Argentine. Le soleil central est appelé le « Soleil de Mai ».
+
+  - question: Quelles sont les trois couleurs du drapeau bolivien ?
+    choices: ["Bleu, blanc et rouge", "Rouge, jaune et vert", "Vert, blanc et or", "Noir, rouge et jaune"]
+    answer: 1
+    difficulty: medium
+    explanation: Le drapeau bolivien porte aussi des armoiries au centre.
+
+  - question: À quel pays appartient ce drapeau ?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Flag_of_Belgium.svg/330px-Flag_of_Belgium.svg.png
+    image_alt: Trois bandes verticales, noire, jaune et rouge
+    choices: [Guinée, Allemagne, Belgique, Mali]
+    answer: 2
+    difficulty: easy
+    explanation: Belgique. Ses couleurs sont proches de celles de l'Allemagne, mais en bandes verticales.
+
+  - question: Quelles sont les couleurs du drapeau italien, de gauche à droite ?
+    choices: ["Bleu, blanc et rouge", "Noir, jaune et rouge", "Jaune, bleu et rouge", "Vert, blanc et rouge"]
+    answer: 3
+    difficulty: easy
+    explanation: La Hongrie a les mêmes couleurs, mais en bandes horizontales.
+
+  - question: À quel pays appartient ce drapeau ?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Flag_of_Hungary.svg/330px-Flag_of_Hungary.svg.png
+    image_alt: Trois bandes horizontales de même épaisseur, rouge en haut
+    choices: [Hongrie, Bulgarie, Russie, Italie]
+    answer: 0
+    difficulty: medium
+    explanation: Hongrie. La Bulgarie a les mêmes couleurs, mais le blanc est en haut.
+
+  - question: De quelle couleur est le triangle du drapeau philippin ?
+    choices: [Rouge, Blanc, Jaune, Bleu]
+    answer: 1
+    difficulty: hard
+    explanation: Le triangle blanc porte un soleil jaune et trois étoiles.
+
+  - question: À quel pays appartient ce drapeau ?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Flag_of_Luxembourg.svg/330px-Flag_of_Luxembourg.svg.png
+    image_alt: Trois bandes horizontales, rouge, blanche et bleu clair
+    choices: [Pays-Bas, Russie, Luxembourg, Serbie]
+    answer: 2
+    difficulty: hard
+    explanation: Luxembourg. Son bleu est plus clair que celui des Pays-Bas.
+
+  - question: Quelle est la couleur de la bande centrale du drapeau espagnol, la plus large ?
+    choices: [Rouge, Blanc, Bleu, Jaune]
+    answer: 3
+    difficulty: easy
+    explanation: La bande jaune occupe la moitié de la hauteur, les deux bandes rouges le quart chacune.
+
+  - question: À quel pays appartient ce drapeau ?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Flag_of_the_United_States.svg/330px-Flag_of_the_United_States.svg.png
+    image_alt: Des rayures rouges et blanches, avec un carré bleu parsemé d'étoiles blanches
+    choices: [États-Unis, Libéria, Malaisie, Chili]
+    answer: 0
+    difficulty: medium
+    explanation: États-Unis. Le carré bleu compte autant d'étoiles que d'États dans l'Union.
+
+  - question: Quelles sont les couleurs du drapeau libyen ?
+    choices: ["Vert, blanc et noir", "Rouge, noir et vert", "Rouge, blanc et vert", "Noir, jaune et rouge"]
+    answer: 1
+    difficulty: hard
+    explanation: Le drapeau libyen actuel, rétabli en 2011, reprend les couleurs de 1951.
+
+  - question: À quel pays appartient ce drapeau ?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Flag_of_the_United_Kingdom_%283-5%29.svg/330px-Flag_of_the_United_Kingdom_%283-5%29.svg.png
+    image_alt: Un fond bleu avec des croix blanches et rouges superposées
+    choices: [Australie, Tuvalu, Royaume-Uni, Chili]
+    answer: 2
+    difficulty: easy
+    explanation: Royaume-Uni. Le drapeau britannique est aussi appelé Union Jack.
+
+  - question: Quel motif figure sur le drapeau croate ?
+    choices: [Des rayures bleues et blanches, Une étoile dorée, Un aigle noir, Un damier rouge et blanc]
+    answer: 3
+    difficulty: medium
+    explanation: Ce damier, ou šahovnica, figure dans les armoiries de la Croatie.
+
+  - question: À quel pays appartient ce drapeau ?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Flag_of_Malta.svg/330px-Flag_of_Malta.svg.png
+    image_alt: Deux bandes verticales, blanche et rouge, avec une croix bordée de rouge
+    choices: [Malte, Pologne, Autriche, Pérou]
+    answer: 0
+    difficulty: medium
+    explanation: Malte. La croix de Saint-Georges, décoration britannique pour acte de bravoure, est attribuée à l'île en 1942.
+
+  - question: Quelles sont, du haut vers le bas, les couleurs du drapeau bulgare ?
+    choices: ["Rouge, blanc et vert", "Blanc, vert et rouge", "Bleu, blanc et rouge", "Blanc, bleu et rouge"]
+    answer: 1
+    difficulty: hard
+    explanation: La Bulgarie a le vert au milieu, là où la Russie a le bleu.
+
+  - question: À quel pays appartient ce drapeau ?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Flag_of_Iceland.svg/330px-Flag_of_Iceland.svg.png
+    image_alt: Un fond bleu avec une croix rouge bordée de blanc
+    choices: [Norvège, Danemark, Islande, Finlande]
+    answer: 2
+    difficulty: medium
+    explanation: "Islande. C'est presque l'inverse du drapeau norvégien : fond bleu et croix rouge."
+
+  - question: Quel symbole figure au centre du drapeau tunisien ?
+    choices: [Une étoile seule, Un palmier, Un cèdre, Un croissant et une étoile rouges]
+    answer: 3
+    difficulty: medium
+    explanation: Ce motif rouge est posé sur un disque blanc, lui-même sur fond rouge.
+
+  - question: À quel pays appartient ce drapeau ?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Flag_of_Israel.svg/330px-Flag_of_Israel.svg.png
+    image_alt: Fond blanc avec deux bandes bleues horizontales et une étoile bleue au centre
+    choices: [Israël, Somalie, Grèce, Estonie]
+    answer: 0
+    difficulty: medium
+    explanation: Israël. L'étoile bleue est l'étoile de David, ou magen David.
+
+  - question: Quelle devise est inscrite sur le drapeau brésilien ?
+    choices: ["Liberté, égalité, fraternité", Ordem e Progresso, Dieu et mon droit, Ni Dieu ni maître]
+    answer: 1
+    difficulty: hard
+    explanation: « Ordem e Progresso » signifie « Ordre et Progrès », une devise inspirée de la pensée d'Auguste Comte.
+
+  - question: À quel pays appartient ce drapeau ?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Flag_of_Pakistan.svg/330px-Flag_of_Pakistan.svg.png
+    image_alt: Une bande blanche verticale sur fond vert, avec un croissant et une étoile blancs
+    choices: [Azerbaïdjan, Ouzbékistan, Pakistan, Mauritanie]
+    answer: 2
+    difficulty: medium
+    explanation: Pakistan. La bande blanche représente les minorités religieuses du pays.
+
+  - question: Combien de bandes compte le drapeau américain ?
+    choices: [7, 9, 15, 13]
+    answer: 3
+    difficulty: easy
+    explanation: Les treize bandes rappellent les treize colonies d'origine.
+    source: https://fr.wikipedia.org/wiki/Drapeau_des_États-Unis
+
+  - question: À quel pays appartient ce drapeau ?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Flag_of_Sri_Lanka.svg/330px-Flag_of_Sri_Lanka.svg.png
+    image_alt: Un lion doré sur fond bordeaux, avec des bandes verte et orange
+    choices: [Sri Lanka, Birmanie, Brunei, Cameroun]
+    answer: 0
+    difficulty: hard
+    explanation: Sri Lanka. Les bandes verte et orange représentent les minorités musulmane et tamoule.
+
+  - question: De quelle couleur est la bande du haut du drapeau néerlandais ?
+    choices: [Bleue, Rouge, Blanche, Orange]
+    answer: 1
+    difficulty: easy
+    explanation: Les Pays-Bas ont un drapeau rouge, blanc et bleu, en bandes horizontales.
+
+  - question: À quel pays appartient ce drapeau ?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Flag_of_Lithuania.svg/330px-Flag_of_Lithuania.svg.png
+    image_alt: Trois bandes horizontales, jaune, verte et rouge
+    choices: [Allemagne, Bolivie, Lituanie, Guinée]
+    answer: 2
+    difficulty: medium
+    explanation: Lituanie. Ses trois bandes horizontales sont de même épaisseur.
+
+  - question: Quel oiseau figure sur les armoiries du drapeau équatorien ?
+    choices: [Un aigle, Un colibri, Un perroquet, Un condor]
+    answer: 3
+    difficulty: hard
+    explanation: Le condor des Andes figure dans les armoiries au centre du drapeau équatorien.
+
+  - question: À quel pays appartient ce drapeau ?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Flag_of_Cyprus.svg/330px-Flag_of_Cyprus.svg.png
+    image_alt: Fond blanc avec une carte cuivrée de l'île et deux branches d'olivier
+    choices: [Chypre, Somalie, Estonie, Grèce]
+    answer: 0
+    difficulty: medium
+    explanation: Chypre. Les branches d'olivier symbolisent la paix.
+
+  - question: De quelle couleur est l'étoile au centre du drapeau ghanéen ?
+    choices: [Blanche, Noire, Dorée, Rouge]
+    answer: 1
+    difficulty: medium
+    explanation: L'étoile noire, posée sur une bande dorée, symbolise l'émancipation de l'Afrique.
+
+  - question: À quel pays appartient ce drapeau ?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Flag_of_Saudi_Arabia.svg/330px-Flag_of_Saudi_Arabia.svg.png
+    image_alt: Fond vert avec une inscription blanche et un sabre
+    choices: [Libye, Irak, Arabie saoudite, Koweït]
+    answer: 2
+    difficulty: medium
+    explanation: Arabie saoudite. Le vert est la couleur de l'islam, et l'inscription est une profession de foi.
+
+  - question: Quelles sont les couleurs du drapeau du Vatican ?
+    choices: [Rouge et blanc, Bleu et or, Vert et blanc, Jaune et blanc]
+    answer: 3
+    difficulty: medium
+    explanation: Ce drapeau carré porte les clés de saint Pierre et une tiare.
+
+  - question: À quel pays appartient ce drapeau ?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Flag_of_Mongolia.svg/330px-Flag_of_Mongolia.svg.png
+    image_alt: Bandes verticales rouge, bleue et rouge, avec un symbole doré sur la gauche
+    choices: [Mongolie, Corée du Nord, Thaïlande, Bhoutan]
+    answer: 0
+    difficulty: hard
+    explanation: Mongolie. Le symbole soyombo, doré, figure sur la bande côté hampe.
+
+  - question: Combien de pointes possède la feuille d'érable du drapeau canadien ?
+    choices: [5, 11, 7, 9]
+    answer: 1
+    difficulty: hard
+    explanation: La feuille d'érable du drapeau canadien a été adoptée en 1965.
+
+  - question: À quel pays appartient ce drapeau ?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Flag_of_Chile.svg/330px-Flag_of_Chile.svg.png
+    image_alt: Deux bandes horizontales, blanche et rouge, avec un carré bleu et une étoile blanche
+    choices: [Panama, Thaïlande, Chili, Costa Rica]
+    answer: 2
+    difficulty: medium
+    explanation: Chili. Le carré bleu ne porte qu'une seule étoile blanche.
+
+  - question: Quelles sont les couleurs du drapeau yéménite ?
+    choices: ["Vert, blanc et noir", "Bleu, blanc et rouge", "Rouge, jaune et vert", "Rouge, blanc et noir"]
+    answer: 3
+    difficulty: medium
+    explanation: Le drapeau yéménite est proche de celui de l'Égypte, mais sans emblème.
+
+  - question: À quel pays appartient ce drapeau ?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Flag_of_Colombia.svg/330px-Flag_of_Colombia.svg.png
+    image_alt: Une bande jaune sur la moitié haute, puis une bande bleue et une bande rouge
+    choices: [Colombie, Équateur, Bolivie, Moldavie]
+    answer: 0
+    difficulty: easy
+    explanation: Colombie. Le jaune occupe la moitié du drapeau, le bleu et le rouge se partagent l'autre moitié.
+
+  - question: Combien de bandes horizontales compte le drapeau mauricien ?
+    choices: [2, 4, 3, 5]
+    answer: 1
+    difficulty: medium
+    explanation: Les quatre bandes sont rouge, bleue, jaune et verte.
+
+  - question: À quel pays appartient ce drapeau ?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Flag_of_Russia.svg/330px-Flag_of_Russia.svg.png
+    image_alt: Trois bandes horizontales, blanche, bleue et rouge
+    choices: [Pays-Bas, Slovaquie, Russie, Thaïlande]
+    answer: 2
+    difficulty: easy
+    explanation: Russie. La Slovaquie a les mêmes couleurs, mais avec des armoiries.
+
+  - question: Quel objet figure sur le drapeau barbadien ?
+    choices: [Une lance, Une fourche, Un sceptre, Un trident]
+    answer: 3
+    difficulty: medium
+    explanation: Le trident, symbole de la mer, rappelle la relation de l'île avec l'océan.
+
+  - question: À quel pays appartient ce drapeau ?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_the_People%27s_Republic_of_China.svg/330px-Flag_of_the_People%27s_Republic_of_China.svg.png
+    image_alt: Un fond rouge avec une grande étoile jaune et quatre petites en arc
+    choices: [Chine, Vietnam, Turquie, Corée du Nord]
+    answer: 0
+    difficulty: easy
+    explanation: Chine. Les quatre petites étoiles symbolisent les classes sociales du pays.
+
+  - question: Quel oiseau figure sur le drapeau de la Papouasie-Nouvelle-Guinée ?
+    choices: [Un kiwi, Un oiseau de paradis, Un casoar, Un toucan]
+    answer: 1
+    difficulty: hard
+    explanation: Un oiseau de paradis figure sur le drapeau papou, et les étoiles sont celles de la Croix du Sud.
+
+  - question: À quel pays appartient ce drapeau ?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Flag_of_India.svg/330px-Flag_of_India.svg.png
+    image_alt: Trois bandes horizontales, safran, blanche et verte, avec une roue bleue au centre
+    choices: [Italie, Irlande, Inde, Niger]
+    answer: 2
+    difficulty: medium
+    explanation: Inde. La roue bleue est l'ashoka chakra, qui compte 24 rayons.
+
+  - question: Quel sommet figure sur le drapeau slovène ?
+    choices: [Le mont Blanc, "L'Olympe", Le Kilimandjaro, Le mont Triglav]
+    answer: 3
+    difficulty: medium
+    explanation: Le Triglav, plus haut sommet du pays, figure sur le drapeau slovène.

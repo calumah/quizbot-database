@@ -1,6 +1,5 @@
-theme: flags
+theme: geography
 lang: en
-title: World flags (the tricky ones)
 time_per_question: 15
 questions:
   - question: Which country does this flag belong to?

@@ -1,0 +1,148 @@
+theme: geography
+lang: en
+time_per_question: 20
+questions:
+
+  - question: Which country does this flag belong to?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Flag_of_Estonia.svg/330px-Flag_of_Estonia.svg.png
+    image_alt: Three horizontal bands, blue, black and white
+    choices: [Estonia, Russia, Netherlands, Slovenia]
+    answer: 0
+    difficulty: medium
+    explanation: Estonia's blue, black and white tricolour is sometimes confused with Russia's, which is white, blue and red.
+
+  - question: How many red and white stripes does the flag of the United States have?
+    choices: [7, 13, 9, 15]
+    answer: 1
+    difficulty: medium
+    explanation: The thirteen stripes represent the original thirteen colonies.
+    source: https://en.wikipedia.org/wiki/Flag_of_the_United_States
+
+  - question: Which country does this flag belong to?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Flag_of_South_Africa.svg/330px-Flag_of_South_Africa.svg.png
+    image_alt: Red, white, blue, green, black and yellow bands, with a Y-shaped band
+    choices: [Mozambique, Seychelles, South Africa, Ethiopia]
+    answer: 2
+    difficulty: hard
+    explanation: The Y-shaped band symbolises the convergence of diverse elements of South African society.
+
+  - question: What is the name of the diagonal cross on the flag of Scotland?
+    choices: ["Saint George's Cross", "Saint Patrick's Cross", Celtic cross, "Saint Andrew's Cross"]
+    answer: 3
+    difficulty: easy
+    explanation: It is also called the saltire, and Saint Andrew is the patron saint of Scotland.
+
+  - question: Which country does this flag belong to?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Flag_of_Bangladesh.svg/330px-Flag_of_Bangladesh.svg.png
+    image_alt: A red disc on a dark green field
+    choices: [Bangladesh, Japan, Palau, Kyrgyzstan]
+    answer: 0
+    difficulty: easy
+    explanation: The red disc is said to represent the rising sun over the country.
+
+  - question: Which bird is on the flag of Uganda?
+    choices: [Golden eagle, Grey crowned crane, Peregrine falcon, Scarlet macaw]
+    answer: 1
+    difficulty: hard
+    explanation: The grey crowned crane is also the national bird of Uganda.
+
+  - question: Which country does this flag belong to?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Flag_of_Malaysia.svg/330px-Flag_of_Malaysia.svg.png
+    image_alt: Red and white stripes with a blue canton bearing a yellow crescent and star
+    choices: [Liberia, Singapore, Malaysia, Chile]
+    answer: 2
+    difficulty: medium
+    explanation: The yellow star has 14 points, for the 13 states and the federal government.
+
+  - question: Which tree appears on the flag of Lebanon?
+    choices: [Olive tree, Palm tree, Oak, Cedar]
+    answer: 3
+    difficulty: medium
+    explanation: The cedar of Lebanon sits in the centre of the white band between two red stripes.
+    source: https://en.wikipedia.org/wiki/Flag_of_Lebanon
+
+  - question: Which country does this flag belong to?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Flag_of_Mauritius.svg/330px-Flag_of_Mauritius.svg.png
+    image_alt: "Four horizontal bands: red, blue, yellow and green"
+    choices: [Mauritius, Madagascar, Seychelles, Ghana]
+    answer: 0
+    difficulty: medium
+    explanation: "Each of its four horizontal bands has a different colour: red, blue, yellow and green."
+
+  - question: How many horizontal stripes does the flag of Greece have?
+    choices: [7, 9, 11, 13]
+    answer: 1
+    difficulty: medium
+    explanation: The nine stripes are said to stand for the nine syllables of the motto 'Freedom or Death'.
+    source: https://en.wikipedia.org/wiki/Flag_of_Greece
+
+  - question: Which country does this flag belong to?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Flag_of_Trinidad_and_Tobago.svg/330px-Flag_of_Trinidad_and_Tobago.svg.png
+    image_alt: Red field with a white diagonal band edged in black
+    choices: [Bahrain, Sudan, Trinidad and Tobago, Vietnam]
+    answer: 2
+    difficulty: hard
+    explanation: The flag has a diagonal band, edged in black, across a red field.
+
+  - question: What is the main colour of the flag of Saudi Arabia?
+    choices: [Red, Black, White, Green]
+    answer: 3
+    difficulty: easy
+    explanation: Green is associated with Islam, and the flag carries a sword below an Arabic inscription.
+
+  - question: Which country does this flag belong to?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Flag_of_Vatican_City_%282001%E2%80%932023%29.svg/330px-Flag_of_Vatican_City_%282001%E2%80%932023%29.svg.png
+    image_alt: Yellow and white vertical halves with crossed keys and a tiara
+    choices: [Vatican City, Monaco, Peru, Austria]
+    answer: 0
+    difficulty: medium
+    explanation: The Vatican flag is square, with the keys of Saint Peter and the papal tiara.
+
+  - question: What mythical creature appears on the flag of Bhutan?
+    choices: [A phoenix, A dragon, A unicorn, A griffin]
+    answer: 1
+    difficulty: easy
+    explanation: The dragon is the Druk, the Thunder Dragon, a symbol of the country.
+    source: https://en.wikipedia.org/wiki/Flag_of_Bhutan
+
+  - question: Which country does this flag belong to?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Flag_of_Myanmar.svg/330px-Flag_of_Myanmar.svg.png
+    image_alt: Yellow, green and red horizontal bands with a white star
+    choices: [Bolivia, Guinea, Myanmar, Lithuania]
+    answer: 2
+    difficulty: medium
+    explanation: The large white star sits in the centre of the green band.
+
+  - question: What colour is the star on the flag of Ghana?
+    choices: [White, Gold, Red, Black]
+    answer: 3
+    difficulty: easy
+    explanation: The black star is set on a gold band and symbolises the emancipation of Africa.
+
+  - question: Which country does this flag belong to?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Flag_of_Spain.svg/330px-Flag_of_Spain.svg.png
+    image_alt: Red, yellow, red horizontal bands, with the yellow band twice as thick
+    choices: [Spain, Colombia, Ecuador, Bolivia]
+    answer: 0
+    difficulty: easy
+    explanation: The yellow band is twice as wide as each red band.
+
+  - question: Which two countries have square national flags?
+    choices: [Nepal and Japan, Switzerland and Vatican City, Denmark and Norway, Monaco and Andorra]
+    answer: 1
+    difficulty: hard
+    explanation: They are the only two sovereign states with square flags.
+
+  - question: Which country does this flag belong to?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Flag_of_Lesotho.svg/330px-Flag_of_Lesotho.svg.png
+    image_alt: Blue, white and green horizontal bands with a black hat
+    choices: [Eswatini, Mali, Lesotho, Dominica]
+    answer: 2
+    difficulty: medium
+    explanation: The black hat on the flag is a traditional Basotho hat.
+
+  - question: Which motto is written on the flag of Brazil?
+    choices: ["Liberty, Equality, Fraternity", God and My Right, In God We Trust, Order and Progress]
+    answer: 3
+    difficulty: hard
+    explanation: Ordem e Progresso was inspired by the positivist philosophy of Auguste Comte.
