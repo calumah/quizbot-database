@@ -66,7 +66,7 @@ questions:
 |---|---|---|
 | `question` | yes | The question text. |
 | `choices` | yes | 2 to 10 answers. Four is the usual; harder questions can offer more. |
-| `answer` | yes | Index of the right choice (from 0), or a list of indices when several are right. |
+| `answer` | yes | Index of the right choice (from 0), or a list of indices when several are right: players must then select all of them, and only them. Phrase such questions in the plural ("Which of these…are…?"). |
 | `difficulty` | yes* | `easy`, `medium` or `hard`, on each question or as the file default. Shown to players. *Optional for QuizBot (the question shows as "undetermined"), but required by this repository's CI. |
 | `time` | no | Seconds to answer (>= 5). Overrides `time_per_question`. |
 | `explanation` | no | One or two sentences shown with the answer: the "did you know" part. |
