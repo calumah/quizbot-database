@@ -1,0 +1,158 @@
+theme: video-games
+lang: fr
+title: Jeux vidéo
+time_per_question: 20
+questions:
+
+  # --- Jeux vidéo — Rétro & classiques ---
+
+  - question: Quel jeu d'arcade de 1980, mettant en scène un personnage jaune gobant des pac-gommes, est devenu une icône de la culture vidéoludique ?
+    choices: [Pac-Man, Space Invaders, Donkey Kong, Frogger]
+    answer: 0
+    explanation: Pac-Man est sorti en 1980, développé par Namco.
+  - question: En quelle année la console NES (Nintendo Entertainment System) est-elle sortie en Amérique du Nord ?
+    choices: ["1983", "1985", "1987", "1990"]
+    answer: 1
+    explanation: La NES arrive en Amérique du Nord en 1985, après le lancement de la Famicom au Japon en 1983.
+  - question: Quel personnage est le héros de la série The Legend of Zelda ?
+    choices: [Zelda, Link, Ganon, Navi]
+    answer: 1
+    explanation: Le héros s'appelle Link ; Zelda est la princesse du royaume d'Hyrule.
+  - question: Quelle entreprise a créé la console Mega Drive (Genesis) ?
+    choices: [Nintendo, Sega, Atari, NEC]
+    answer: 1
+    explanation: La Mega Drive est une console 16 bits de Sega, sortie à la fin des années 1980.
+  - question: Dans le jeu Space Invaders, que se passe-t-il au fur et à mesure que l'on détruit les envahisseurs ?
+    choices: [Ils ralentissent, Ils accélèrent, Ils deviennent invisibles, Ils changent de couleur]
+    answer: 1
+    explanation: Avec moins d'ennemis à afficher, le matériel les déplaçait plus vite, créant une accélération involontaire devenue mythique.
+  - question: Quel plombier moustachu Nintendo a fait ses débuts dans le jeu d'arcade Donkey Kong en 1981 ?
+    choices: [Luigi, Mario, Wario, Toad]
+    answer: 1
+    explanation: Mario, alors appelé "Jumpman", apparaît pour la première fois dans Donkey Kong.
+  - question: Quelle était la particularité de la manette de la console Atari 2600 ?
+    choices: ["Un joystick à un seul bouton", Deux sticks analogiques, Un pavé tactile, Une molette de défilement]
+    answer: 0
+    explanation: La manette emblématique de l'Atari 2600 était un joystick avec un unique bouton d'action.
+  - question: Quel jeu de puzzle d'origine soviétique, créé par Alexeï Pajitnov en 1984, consiste à empiler des pièces appelées tétriminos ?
+    choices: [Columns, Tetris, Dr. Mario, Puyo Puyo]
+    answer: 1
+    explanation: Tetris a été conçu par Alexeï Pajitnov en 1984.
+  - question: Dans la série Street Fighter II, quel personnage lance le coup spécial "Hadoken" ?
+    choices: [Blanka, Ryu, Zangief, Dhalsim]
+    answer: 1
+    explanation: Ryu (comme Ken) lance le Hadoken, une boule d'énergie emblématique.
+  - question: Quelle console portable de Nintendo, sortie en 1989, était livrée avec le jeu Tetris en Occident ?
+    choices: [Game Gear, Game Boy, Lynx, PC Engine]
+    answer: 1
+    explanation: La Game Boy est sortie en 1989 et Tetris était fourni avec en Europe et aux États-Unis.
+  - question: Quel hérisson bleu est devenu la mascotte de Sega en 1991 ?
+    choices: [Knuckles, Sonic, Tails, Shadow]
+    answer: 1
+    explanation: Sonic the Hedgehog est apparu en 1991 et est devenu la mascotte de Sega.
+  - question: Le célèbre code "Konami" demande d'appuyer sur haut, haut, bas, bas, puis quelle séquence de directions ?
+    choices: ["gauche, droite, gauche, droite", "droite, gauche, droite, gauche", "gauche, gauche, droite, droite", "bas, haut, bas, haut"]
+    answer: 0
+    explanation: "Le code complet est : haut, haut, bas, bas, gauche, droite, gauche, droite, B, A."
+
+  # --- Jeux vidéo — Nintendo & mascottes ---
+
+  - question: Quel est le prénom du frère de Mario, reconnaissable à sa tenue verte ?
+    choices: [Wario, Luigi, Waluigi, Yoshi]
+    answer: 1
+    explanation: Luigi est le frère de Mario, habillé en vert.
+  - question: Dans la série Super Mario, de quelle espèce est Yoshi ?
+    choices: [Une tortue, Un dinosaure, Un dragon, Un crapaud]
+    answer: 1
+    explanation: Yoshi est un dinosaure qui apparaît pour la première fois dans Super Mario World (1990).
+  - question: Comment s'appelle la princesse que Mario tente régulièrement de sauver dans le Royaume Champignon ?
+    choices: [Daisy, Peach, Rosalina, Pauline]
+    answer: 1
+    explanation: La princesse Peach est le personnage que Mario secourt le plus souvent.
+  - question: Quel personnage rose et rond, capable d'aspirer ses ennemis pour copier leurs pouvoirs, est une mascotte de Nintendo créée par HAL Laboratory ?
+    choices: [Kirby, Jigglypuff, Waddle Dee, Ness]
+    answer: 0
+    explanation: Kirby aspire ses ennemis pour absorber leurs capacités ; il est apparu en 1992.
+  - question: Dans Pokémon Rouge et Bleu, combien de Pokémon figurent dans le Pokédex original ?
+    choices: ["100", "151", "251", "386"]
+    answer: 1
+    explanation: La première génération compte 151 Pokémon.
+  - question: Quel est le tout premier Pokémon du Pokédex national, portant le numéro 001 ?
+    choices: [Pikachu, Bulbizarre, Salamèche, Carapuce]
+    answer: 1
+    explanation: Bulbizarre (Bulbasaur) porte le numéro 001 dans le Pokédex national.
+  - question: Quel jeu de la Nintendo 64, sorti en 1996, est considéré comme un pionnier du plateforme en 3D ?
+    choices: [Banjo-Kazooie, Super Mario 64, Spyro the Dragon, Crash Bandicoot]
+    answer: 1
+    explanation: Super Mario 64 (1996) a révolutionné le jeu de plateforme en trois dimensions.
+  - question: Comment s'appelle le chasseur de primes porteur d'une armure, héros de la série Metroid, dont l'identité féminine fut une surprise en 1986 ?
+    choices: [Samus Aran, Pit, Fox McCloud, Captain Falcon]
+    answer: 0
+    explanation: Samus Aran est l'héroïne de Metroid ; la révélation de son identité féminine à la fin du premier jeu fut marquante.
+  - question: Dans quelle série Nintendo pilote-t-on un vaisseau appelé l'Arwing pour affronter Andross ?
+    choices: [F-Zero, Star Fox, Pikmin, Kid Icarus]
+    answer: 1
+    explanation: Star Fox met en scène l'escadron de Fox McCloud à bord des Arwing.
+  - question: Quel jeu de course de karting de Nintendo oppose les personnages de l'univers Mario sur des circuits à objets ?
+    choices: [Diddy Kong Racing, Mario Kart, Crash Team Racing, Sonic Riders]
+    answer: 1
+    explanation: Mario Kart, lancé en 1992 avec Super Mario Kart, est la référence du karting chez Nintendo.
+  - question: Quelle console hybride de Nintendo, sortie en 2017, peut être utilisée à la fois sur un téléviseur et en mode portable ?
+    choices: [Wii U, Switch, 3DS, Wii]
+    answer: 1
+    explanation: La Nintendo Switch, sortie en 2017, est une console hybride salon/portable.
+  - question: "Dans The Legend of Zelda: Ocarina of Time, quel instrument de musique le héros utilise-t-il pour lancer des mélodies magiques ?"
+    choices: [Une flûte, Un ocarina, Une harpe, Un luth]
+    answer: 1
+    explanation: Comme son nom l'indique, le jeu met en avant l'ocarina, dont les mélodies ont des effets magiques.
+
+  # --- Jeux vidéo — Licences modernes & AAA ---
+
+  - question: "Quel studio polonais a développé le jeu The Witcher 3: Wild Hunt ?"
+    choices: [CD Projekt Red, Techland, Bloober Team, 11 bit studios]
+    answer: 0
+    explanation: The Witcher 3 (2015) a été développé par le studio polonais CD Projekt Red.
+  - question: Dans la série God of War, quel est le nom du fils de Kratos introduit dans l'opus de 2018 ?
+    choices: [Baldur, Atreus, Mimir, Freya]
+    answer: 1
+    explanation: Atreus est le fils de Kratos, central dans le God of War de 2018 situé dans la mythologie nordique.
+  - question: Quel jeu de 2011, cinquième opus principal de la série The Elder Scrolls, se déroule dans la province de Bordeciel (Skyrim) ?
+    choices: [Oblivion, Morrowind, Skyrim, Daggerfall]
+    answer: 2
+    explanation: "The Elder Scrolls V: Skyrim est sorti le 11 novembre 2011."
+  - question: Quel battle royale gratuit de l'éditeur Epic Games est célèbre pour ses constructions et ses danses ?
+    choices: [Apex Legends, Fortnite, PUBG, Warzone]
+    answer: 1
+    explanation: Fortnite, d'Epic Games, se distingue par son système de construction en battle royale.
+  - question: Dans quel jeu de FromSoftware, lauréat de nombreux prix du jeu de l'année 2022, explore-t-on l'Entre-terre (The Lands Between) ?
+    choices: [Dark Souls III, Sekiro, Elden Ring, Bloodborne]
+    answer: 2
+    explanation: Elden Ring (2022) a remporté plusieurs titres de Jeu de l'année.
+  - question: Quelle série de Rockstar Games, dont le cinquième opus est l'un des jeux les plus vendus de l'histoire, se déroule à Los Santos ?
+    choices: [Red Dead Redemption, Grand Theft Auto, Mafia, Saints Row]
+    answer: 1
+    explanation: Grand Theft Auto V, situé à Los Santos, est l'un des produits de divertissement les plus rentables de tous les temps.
+  - question: Dans Among Us, comment appelle-t-on le joueur dont le but est de saboter et d'éliminer l'équipage ?
+    choices: [Le traître, L'imposteur, Le saboteur, L'infiltré]
+    answer: 1
+    explanation: L'imposteur (impostor) doit éliminer discrètement les membres d'équipage.
+  - question: Quel jeu en monde ouvert de 2020, développé par CD Projekt Red, met en scène la ville futuriste de Night City ?
+    choices: [Cyberpunk 2077, Deus Ex, Watch Dogs, Ghostrunner]
+    answer: 0
+    explanation: Cyberpunk 2077 se déroule à Night City ; l'acteur Keanu Reeves y incarne Johnny Silverhand.
+  - question: Quel jeu de survie et de construction, à l'univers composé de blocs cubiques, est le plus vendu de l'histoire ?
+    choices: [Terraria, Roblox, Minecraft, Valheim]
+    answer: 2
+    explanation: Minecraft est le jeu vidéo le plus vendu de tous les temps, avec plus de 300 millions d'exemplaires.
+  - question: Dans quel jeu de Riot Games, sorti en 2020, deux équipes de cinq agents s'affrontent dans un FPS tactique avec pose de "Spike" ?
+    choices: [Overwatch, Valorant, Counter-Strike, Rainbow Six Siege]
+    answer: 1
+    explanation: Valorant, de Riot Games, est un FPS tactique 5 contre 5 où l'on pose ou désamorce la Spike.
+  - question: Quel jeu d'action-RPG gratuit de HoYoverse, sorti en 2020, se déroule dans le monde de Teyvat ?
+    choices: [Honkai Impact, Genshin Impact, Tower of Fantasy, "Punishing: Gray Raven"]
+    answer: 1
+    explanation: Genshin Impact (2020) se déroule dans le monde ouvert de Teyvat.
+  - question: Quelle licence de jeu de tir compétitif d'Activision propose chaque année un nouvel opus, dont des modes Zombies et Warzone ?
+    choices: [Battlefield, Call of Duty, Halo, Destiny]
+    answer: 1
+    explanation: Call of Duty sort généralement un nouvel opus chaque année et inclut des modes Zombies et le battle royale Warzone.

@@ -1,0 +1,157 @@
+theme: memes
+lang: fr
+title: Memes
+time_per_question: 20
+questions:
+
+  # --- Memes — Classiques & origines ---
+
+  - question: Quel mème montre un chat gris réclamant un cheeseburger avec une faute d'orthographe volontaire ?
+    choices: [Nyan Cat, I Can Has Cheezburger, Grumpy Cat, Keyboard Cat]
+    answer: 1
+    explanation: Le lolcat "I Can Has Cheezburger?" a donné naissance à tout le phénomène des lolcats en 2007.
+  - question: En quelle année le site "I Can Has Cheezburger?" a-t-il été lancé ?
+    choices: ["2005", "2007", "2010", "2012"]
+    answer: 1
+    explanation: Le site est lancé en 2007 par Eric Nakagawa et Kari Unebasami.
+  - question: Le phénomène du "Rickrolling" repose sur quelle chanson ?
+    choices: ["Take On Me", "Never Gonna Give You Up", "Africa", "Sweet Dreams"]
+    answer: 1
+    explanation: Un lien piégé renvoie vers le clip de "Never Gonna Give You Up" de Rick Astley (1987).
+  - question: Quelle race de chien est au centre du mème "Doge" ?
+    choices: [Un corgi, Un Shiba Inu, Un husky, Un akita]
+    answer: 1
+    explanation: Le chien, nommé Kabosu, était une femelle Shiba Inu devenue virale en 2013.
+  - question: Le chat du mème "Grumpy Cat" avait un vrai nom. Lequel ?
+    choices: [Tardar Sauce, Garfield, Felix, Oscar]
+    answer: 0
+    explanation: Tardar Sauce (2012-2019) devait son air renfrogné à un nanisme félin.
+  - question: La phrase culte "All your base are belong to us" provient de quel jeu vidéo ?
+    choices: [Zero Wing, Final Fantasy, Street Fighter, Contra]
+    answer: 0
+    explanation: Cette traduction japonaise ratée vient de l'intro du jeu Zero Wing (1991).
+  - question: Sur quelle plateforme le "Trollface" a-t-il été dessiné à l'origine en 2008 ?
+    choices: ["4chan", "deviantART", "Reddit", "MySpace"]
+    answer: 1
+    explanation: Le dessin de Carlos Ramirez (Whynne) a d'abord été publié sur deviantART.
+  - question: Quel mème est une photo de bébé serrant le poing d'un air de triomphe ?
+    choices: [Success Kid, Bad Luck Brian, Scumbag Steve, Overly Attached Girlfriend]
+    answer: 0
+    explanation: Le bébé Sammy Griner, surnommé Success Kid, illustre les petites victoires du quotidien.
+  - question: Le mème "Nyan Cat" fusionne un chat avec quelle pâtisserie ?
+    choices: [Un donut, Une Pop-Tart, Un croissant, Un cookie]
+    answer: 1
+    explanation: Le corps du chat est une Pop-Tart rose, sur fond d'arc-en-ciel et de musique 8-bit.
+    time: 15
+  - question: Le mème "Advice Dog" a lancé toute une famille de formats appelée comment ?
+    choices: [Advice Animals, Rage Comics, Demotivational, Dank Memes]
+    answer: 0
+    explanation: Advice Dog a inauguré les "Advice Animals", images macro à fond coloré en rayons.
+  - question: Bad Luck Brian est célèbre pour une photo de quel type ?
+    choices: [Photo de mariage, Photo d'annuaire scolaire, Selfie, Photo de vacances]
+    answer: 1
+    explanation: Sa photo d'annuaire (pull à carreaux, appareil dentaire) incarne la malchance.
+
+  # --- Memes — Phénomènes viraux des années 2010 ---
+
+  - question: Le mème "Distracted Boyfriend" (petit ami distrait) est à l'origine quoi ?
+    choices: [Un extrait de film, Une photo de stock, Une publicité TV, Une bande dessinée]
+    answer: 1
+    explanation: C'est une photo de banque d'images du photographe Antonio Guillem, détournée dès 2017.
+  - question: En quelle année le "Harlem Shake" est-il devenu viral ?
+    choices: ["2011", "2013", "2015", "2017"]
+    answer: 1
+    explanation: La vague de vidéos sur le morceau de Baauer a déferlé début 2013.
+  - question: Le "Ice Bucket Challenge" de 2014 visait à sensibiliser à quelle maladie ?
+    choices: [Le cancer, La SLA (maladie de Charcot), Le diabète, La maladie d'Alzheimer]
+    answer: 1
+    explanation: Le défi du seau d'eau glacée a récolté des fonds contre la sclérose latérale amyotrophique.
+  - question: Le clip "Gangnam Style" de PSY fut la première vidéo YouTube à franchir quel seuil de vues ?
+    choices: ["100 millions", "500 millions", "1 milliard", "10 milliards"]
+    answer: 2
+    explanation: En décembre 2012, le clip devient la première vidéo à dépasser le milliard de vues.
+  - question: Le mème "Woman Yelling at a Cat" associe une scène de télé-réalité à quel chat ?
+    choices: [Smudge, Grumpy Cat, Nala, Garfield]
+    answer: 0
+    explanation: Le chat blanc attablé s'appelle Smudge, combiné à une dispute des "Real Housewives".
+  - question: Qui est l'auteur du dessin "This is fine" (chien dans une pièce en feu) ?
+    choices: [KC Green, Matt Furie, Randall Munroe, Ryan North]
+    answer: 0
+    explanation: La case vient de la bande dessinée "Gunshow" de KC Green (2013).
+  - question: Le personnage "Pepe the Frog" a été créé par quel dessinateur ?
+    choices: [Matt Furie, KC Green, Jim Davis, Scott Adams]
+    answer: 0
+    explanation: Pepe est né dans la BD "Boy's Club" de Matt Furie en 2005.
+  - question: Le format "Drakeposting" (refuse/approuve) est tiré du clip de quelle chanson ?
+    choices: ["Hotline Bling", "God's Plan", "In My Feelings", "One Dance"]
+    answer: 0
+    explanation: Les gestes de Drake dans le clip de "Hotline Bling" (2015) servent de modèle.
+  - question: Quel défi de 2016 consistait à rester figé pendant qu'une caméra se déplaçait ?
+    choices: [Mannequin Challenge, Running Man Challenge, Floss Dance, Kiki Challenge]
+    answer: 0
+    explanation: Le Mannequin Challenge était souvent accompagné de "Black Beatles" de Rae Sremmurd.
+    time: 15
+  - question: Le chef "Salt Bae", qui saupoudre le sel avec panache, se nomme en réalité comment ?
+    choices: [Nusret Gökçe, Gordon Ramsay, Mehmet Öz, Ferran Adrià]
+    answer: 0
+    explanation: Le restaurateur turc Nusret Gökçe est devenu viral fin 2017 pour son geste du sel.
+  - question: En 2015, quel débat viral portait sur la couleur réelle d'une robe ?
+    choices: ["#TheDress", "#Yanny", "#Covfefe", "#Laurel"]
+    answer: 0
+    explanation: La robe paraissait bleu/noir ou blanc/or selon la perception des internautes.
+  - question: Le mème "Expanding Brain" (cerveau qui grandit) sert le plus souvent à illustrer quoi ?
+    choices: [Une progression ironique d'idées, Un tutoriel sérieux, Une recette de cuisine, Un classement sportif]
+    answer: 0
+    explanation: Chaque étage du cerveau "plus éclairé" tourne en dérision des idées de plus en plus absurdes.
+
+  # --- Memes — Culture francophone & formats viraux ---
+
+  - question: La réplique culte "C'est pas faux" vient de quel personnage de la série Kaamelott ?
+    choices: [Perceval, Arthur, Lancelot, Karadoc]
+    answer: 0
+    explanation: Perceval la lance quand il ne comprend rien mais ne veut pas l'avouer.
+  - question: Le "Risitas", mème du rire incontrôlable, provient d'une émission de télévision de quel pays ?
+    choices: [France, Espagne, Italie, Portugal]
+    answer: 1
+    explanation: Juan Joya Borja, dit "El Risitas", est intervenu dans une émission espagnole.
+  - question: Quel vidéaste français s'est imposé avec la série "Norman fait des vidéos" ?
+    choices: [Cyprien, Norman, Squeezie, Rémi Gaillard]
+    answer: 1
+    explanation: Norman Thavaud a lancé sa chaîne en 2011, pionnière du format humoristique YouTube FR.
+  - question: Dans le jargon internet francophone, qu'exprime "avoir le seum" ?
+    choices: [Être très heureux, Être dégoûté ou frustré, Avoir très faim, Être fatigué]
+    answer: 1
+    explanation: Le "seum" désigne la rage, la déception ou l'amertume.
+  - question: Les colères "C'est de la merde !" de Jean-Pierre Coffe concernaient surtout quel domaine ?
+    choices: [Le sport, La gastronomie, La politique, La musique]
+    answer: 1
+    explanation: Chroniqueur culinaire, Coffe dénonçait avec fureur la malbouffe et les produits industriels.
+  - question: Rémi Gaillard est devenu viral grâce à quel type de vidéos ?
+    choices: [Des tutoriels cuisine, Des canulars, Des critiques de films, Des vlogs de voyage]
+    answer: 1
+    explanation: Ses canulars déguisés (en animal, en footballeur...) ont fait le tour du web.
+  - question: L'expression "golri" est le verlan de quel mot ?
+    choices: [Rigoler, Pleurer, Dormir, Manger]
+    answer: 0
+    explanation: Le mot vient de "rigoler" inversé et signifie mourir de rire.
+    time: 15
+  - question: Sur les réseaux, que veut dire l'abréviation "tkt" ?
+    choices: ["T'inquiète", "Tu quittes", "Tourne", "Tu kiffes"]
+    answer: 0
+    explanation: Cette abréviation est la contraction écrite de "t'inquiète" (ne t'en fais pas).
+  - question: Le format "Two Buttons" (deux boutons) montre un personnage qui transpire devant quoi ?
+    choices: [Un seul bouton, Deux boutons (un choix difficile), Trois leviers, Une télécommande]
+    answer: 1
+    explanation: Le personnage hésite, en sueur, entre deux options souvent contradictoires.
+  - question: La vidéo virale "Charlie Bit My Finger" a été vendue aux enchères en 2021 sous quelle forme ?
+    choices: [Un NFT, Un DVD collector, Un livre, Un timbre]
+    answer: 0
+    explanation: La vidéo a été vendue comme NFT pour plus de 500 000 dollars.
+  - question: Sur les réseaux sociaux, que signifie "ratio" une réponse ?
+    choices: [Faire un calcul mathématique, Obtenir plus de likes que le post d'origine, Appliquer un filtre, Lancer un abonnement]
+    answer: 1
+    explanation: Un "ratio" désigne une réponse plus populaire que le message auquel elle répond, signe de désaveu.
+  - question: Le mème "Surprised Pikachu" exprime le plus souvent quelle émotion ironique ?
+    choices: [La colère, Une surprise feinte face à une conséquence prévisible, La tristesse, L'ennui]
+    answer: 1
+    explanation: On l'utilise quand quelqu'un s'étonne d'un résultat pourtant totalement attendu.

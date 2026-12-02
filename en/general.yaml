@@ -1,0 +1,76 @@
+theme: general
+lang: en
+title: General knowledge
+time_per_question: 20
+questions:
+  - question: What is the capital of Canada?
+    choices: [Toronto, Vancouver, Ottawa, Montreal]
+    answer: 2
+    explanation: Ottawa was chosen by Queen Victoria in 1857, partly as a compromise between English and French Canada.
+
+  - question: Which is the largest ocean on Earth?
+    choices: [Atlantic, Indian, Arctic, Pacific]
+    answer: 3
+    explanation: The Pacific covers about a third of the planet's surface.
+
+  - question: What is the hardest natural substance?
+    choices: [Quartz, Diamond, Titanium, Granite]
+    answer: 1
+
+  - question: Who painted the ceiling of the Sistine Chapel?
+    choices: [Leonardo da Vinci, Raphael, Michelangelo, Botticelli]
+    answer: 2
+    explanation: Michelangelo, between 1508 and 1512.
+
+  - question: How many sides does a hexagon have?
+    choices: ["5", "6", "7", "8"]
+    answer: 1
+    time: 10
+
+  - question: What is the chemical symbol for sodium?
+    choices: [So, Sd, Na, Sn]
+    answer: 2
+    explanation: Na, from its Latin name "natrium". Sn is tin.
+
+  - question: In which year did the Titanic sink?
+    choices: ["1905", "1912", "1918", "1923"]
+    answer: 1
+    explanation: On 15 April 1912, during its maiden voyage.
+
+  - question: Which planet is known as the Red Planet?
+    choices: [Venus, Jupiter, Mars, Mercury]
+    answer: 2
+    time: 10
+
+  - question: What is the smallest country in the world by area?
+    choices: [Monaco, Vatican City, San Marino, Liechtenstein]
+    answer: 1
+    explanation: Vatican City, about 0.44 km².
+
+  - question: Which of these are prime numbers?
+    choices: ["2", "9", "13", "21"]
+    answer: [0, 2]
+    explanation: 2 and 13. 9 = 3×3 and 21 = 3×7.
+
+  - question: Who wrote the play "Romeo and Juliet"?
+    choices: [Christopher Marlowe, William Shakespeare, Charles Dickens, Oscar Wilde]
+    answer: 1
+    time: 10
+
+  - question: What is the longest river in South America?
+    choices: [Paraná, Orinoco, Amazon, Magdalena]
+    answer: 2
+
+  - question: How many players does a football (soccer) team have on the pitch?
+    choices: ["9", "10", "11", "12"]
+    answer: 2
+    time: 10
+
+  - question: Which gas do plants absorb from the air for photosynthesis?
+    choices: [Oxygen, Nitrogen, Carbon dioxide, Hydrogen]
+    answer: 2
+
+  - question: What currency is used in Japan?
+    choices: [Yuan, Won, Yen, Ringgit]
+    answer: 2
+    time: 10

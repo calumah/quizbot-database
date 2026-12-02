@@ -1,0 +1,74 @@
+theme: flags
+lang: en
+title: World flags (the tricky ones)
+time_per_question: 15
+questions:
+  - question: Which country does this flag belong to?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Flag_of_Chad.svg/330px-Flag_of_Chad.svg.png
+    image_alt: A vertical tricolour flag
+    choices: [Romania, Andorra, Chad, Moldova]
+    answer: 2
+    explanation: Chad! It's almost identical to Romania's, whose blue is just slightly lighter.
+
+  - question: Which country does this flag belong to?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Flag_of_Indonesia.svg/330px-Flag_of_Indonesia.svg.png
+    image_alt: A horizontal two-colour flag
+    choices: [Indonesia, Monaco, Poland, Singapore]
+    answer: 0
+    explanation: Indonesia. Monaco's is identical apart from the proportions. Poland's has white on top.
+
+  - question: Which country does this flag belong to?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Flag_of_New_Zealand.svg/330px-Flag_of_New_Zealand.svg.png
+    image_alt: A dark blue flag with the Union Jack and stars
+    choices: [Australia, Tuvalu, Fiji, New Zealand]
+    answer: 3
+    explanation: New Zealand, with 4 red stars. Australia has 6 white stars.
+
+  - question: Which country does this flag belong to?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Flag_of_Ireland.svg/330px-Flag_of_Ireland.svg.png
+    image_alt: A vertical tricolour flag
+    choices: [Ivory Coast, Ireland, Italy, India]
+    answer: 1
+    explanation: Ireland, green at the hoist. Ivory Coast has the same colours in reverse order.
+
+  - question: Which country does this flag belong to?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Flag_of_Nepal.svg/330px-Flag_of_Nepal.svg.png
+    image_alt: A non-rectangular flag
+    choices: [Bhutan, Sri Lanka, Nepal, Tibet]
+    answer: 2
+    explanation: Nepal, the only national flag that isn't rectangular.
+    time: 10
+
+  - question: Which country does this flag belong to?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Flag_of_Senegal.svg/330px-Flag_of_Senegal.svg.png
+    image_alt: A vertical tricolour flag with a star
+    choices: [Mali, Senegal, Guinea, Cameroon]
+    answer: 1
+    explanation: Senegal, with its green star. Cameroon has a yellow star; Mali and Guinea have none.
+
+  - question: Which country does this flag belong to?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Flag_of_Norway.svg/330px-Flag_of_Norway.svg.png
+    image_alt: A flag with a Nordic cross
+    choices: [Iceland, Denmark, Finland, Norway]
+    answer: 3
+    explanation: Norway, a white-bordered blue cross on red. Iceland's is the other way round.
+
+  - question: Which country does this flag belong to?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Flag_of_Kazakhstan.svg/330px-Flag_of_Kazakhstan.svg.png
+    image_alt: A sky-blue flag with a sun and an eagle
+    choices: [Kazakhstan, Kyrgyzstan, Uzbekistan, Mongolia]
+    answer: 0
+
+  - question: Which country does this flag belong to?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Flag_of_Latvia.svg/330px-Flag_of_Latvia.svg.png
+    image_alt: A dark red flag with a white stripe
+    choices: [Austria, Lebanon, Latvia, Peru]
+    answer: 2
+    explanation: Latvia, a dark carmine red with a thinner white stripe than Austria's.
+
+  - question: Which country does this flag belong to?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Flag_of_Bhutan.svg/330px-Flag_of_Bhutan.svg.png
+    image_alt: A yellow and orange flag with a dragon
+    choices: [Nepal, Laos, Myanmar, Bhutan]
+    answer: 3
+    explanation: Bhutan, the "Land of the Thunder Dragon".

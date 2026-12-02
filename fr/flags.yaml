@@ -1,0 +1,77 @@
+theme: flags
+lang: fr
+title: Drapeaux du monde (les pièges)
+time_per_question: 15
+questions:
+
+  # --- Drapeaux du monde (les pièges) ---
+
+  - question: À quel pays appartient ce drapeau ?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Flag_of_Chad.svg/330px-Flag_of_Chad.svg.png
+    image_alt: Un drapeau tricolore vertical
+    choices: [Roumanie, Andorre, Tchad, Moldavie]
+    answer: 2
+    explanation: Tchad ! Il est quasi identique à celui de la Roumanie, dont le bleu est juste un peu plus clair.
+
+  - question: À quel pays appartient ce drapeau ?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Flag_of_Indonesia.svg/330px-Flag_of_Indonesia.svg.png
+    image_alt: Un drapeau bicolore horizontal
+    choices: [Indonésie, Monaco, Pologne, Singapour]
+    answer: 0
+    explanation: Indonésie. Celui de Monaco est identique, seules les proportions changent. La Pologne, c'est blanc au-dessus.
+
+  - question: À quel pays appartient ce drapeau ?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Flag_of_New_Zealand.svg/330px-Flag_of_New_Zealand.svg.png
+    image_alt: Un drapeau bleu foncé avec l'Union Jack et des étoiles
+    choices: [Australie, Tuvalu, Fidji, Nouvelle-Zélande]
+    answer: 3
+    explanation: Nouvelle-Zélande, avec 4 étoiles rouges. L'Australie a 6 étoiles blanches.
+
+  - question: À quel pays appartient ce drapeau ?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Flag_of_Ireland.svg/330px-Flag_of_Ireland.svg.png
+    image_alt: Un drapeau tricolore vertical
+    choices: [Côte d'Ivoire, Irlande, Italie, Inde]
+    answer: 1
+    explanation: Irlande, vert à la hampe. La Côte d'Ivoire a les mêmes couleurs dans l'ordre inverse.
+
+  - question: À quel pays appartient ce drapeau ?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Flag_of_Nepal.svg/330px-Flag_of_Nepal.svg.png
+    image_alt: Un drapeau non rectangulaire
+    choices: [Bhoutan, Sri Lanka, Népal, Tibet]
+    answer: 2
+    explanation: Népal, le seul drapeau national qui n'est pas rectangulaire.
+    time: 10
+
+  - question: À quel pays appartient ce drapeau ?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Flag_of_Senegal.svg/330px-Flag_of_Senegal.svg.png
+    image_alt: Un drapeau tricolore vertical avec une étoile
+    choices: [Mali, Sénégal, Guinée, Cameroun]
+    answer: 1
+    explanation: Sénégal, avec son étoile verte. Le Cameroun a une étoile jaune, le Mali et la Guinée n'en ont pas.
+
+  - question: À quel pays appartient ce drapeau ?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Flag_of_Norway.svg/330px-Flag_of_Norway.svg.png
+    image_alt: Un drapeau avec une croix scandinave
+    choices: [Islande, Danemark, Finlande, Norvège]
+    answer: 3
+    explanation: Norvège, croix bleue bordée de blanc sur fond rouge. L'Islande, c'est l'inverse.
+
+  - question: À quel pays appartient ce drapeau ?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Flag_of_Kazakhstan.svg/330px-Flag_of_Kazakhstan.svg.png
+    image_alt: Un drapeau bleu ciel avec un soleil et un aigle
+    choices: [Kazakhstan, Kirghizistan, Ouzbékistan, Mongolie]
+    answer: 0
+
+  - question: À quel pays appartient ce drapeau ?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Flag_of_Latvia.svg/330px-Flag_of_Latvia.svg.png
+    image_alt: Un drapeau rouge foncé avec une bande blanche
+    choices: [Autriche, Liban, Lettonie, Pérou]
+    answer: 2
+    explanation: Lettonie, d'un rouge carmin foncé et avec une bande blanche plus fine que celle de l'Autriche.
+
+  - question: À quel pays appartient ce drapeau ?
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Flag_of_Bhutan.svg/330px-Flag_of_Bhutan.svg.png
+    image_alt: Un drapeau jaune et orange avec un dragon
+    choices: [Népal, Laos, Birmanie, Bhoutan]
+    answer: 3
+    explanation: Bhoutan, le « pays du dragon tonnerre ».

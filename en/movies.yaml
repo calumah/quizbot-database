@@ -1,0 +1,77 @@
+theme: movies
+lang: en
+title: Movies
+time_per_question: 20
+questions:
+  - question: Which film won the first Academy Award for Best Picture (then "Outstanding Picture")?
+    choices: [Wings, Sunrise, The Jazz Singer, Metropolis]
+    answer: 0
+    explanation: Wings (1927), a World War I aviation film.
+
+  - question: Who directed "Jaws" (1975)?
+    choices: [George Lucas, Steven Spielberg, Martin Scorsese, Francis Ford Coppola]
+    answer: 1
+
+  - question: In "The Wizard of Oz", what colour are Dorothy's slippers?
+    choices: [Silver, Gold, Ruby red, Emerald green]
+    answer: 2
+    explanation: Ruby red in the film; they were silver in L. Frank Baum's book.
+
+  - question: Which actor played Jack Sparrow in "Pirates of the Caribbean"?
+    choices: [Orlando Bloom, Johnny Depp, Geoffrey Rush, Jude Law]
+    answer: 1
+    time: 10
+
+  - question: What is the name of the hobbit played by Elijah Wood in "The Lord of the Rings"?
+    choices: [Samwise Gamgee, Bilbo Baggins, Frodo Baggins, Peregrin Took]
+    answer: 2
+    time: 15
+
+  - question: Which film features the line "Here's looking at you, kid"?
+    choices: [Casablanca, Gone with the Wind, The Maltese Falcon, Citizen Kane]
+    answer: 0
+
+  - question: Which was the first fully computer-animated feature film?
+    choices: [Shrek, A Bug's Life, Toy Story, Antz]
+    answer: 2
+    explanation: Toy Story (1995), by Pixar.
+
+  - question: Who composed the score for "Star Wars"?
+    choices: [Hans Zimmer, Howard Shore, John Williams, Danny Elfman]
+    answer: 2
+
+  - question: In "The Matrix", which pill does Neo take?
+    choices: [Blue, Red, Green, Neither]
+    answer: 1
+    time: 10
+    explanation: The red pill, to see "how deep the rabbit hole goes".
+
+  - question: Which film was the first to gross over 2 billion dollars worldwide?
+    choices: [Titanic, Avatar, Avengers - Endgame, Star Wars - The Force Awakens]
+    answer: 1
+    explanation: Avatar (2009) crossed 2 billion in 2010. Titanic only passed that mark after its 2012 re-release.
+
+  - question: Who played the Joker in "The Dark Knight" (2008)?
+    choices: [Jack Nicholson, Joaquin Phoenix, Heath Ledger, Jared Leto]
+    answer: 2
+    explanation: Heath Ledger won a posthumous Oscar for the role.
+
+  - question: Which of these films were directed by Christopher Nolan?
+    choices: [Inception, Interstellar, Gravity, Arrival]
+    answer: [0, 1]
+    explanation: Gravity is by Alfonso Cuarón and Arrival by Denis Villeneuve.
+
+  - question: What is the name of the fictional African country in "Black Panther"?
+    choices: [Zamunda, Wakanda, Genovia, Sokovia]
+    answer: 1
+    time: 15
+
+  - question: Which South Korean film won the Oscar for Best Picture in 2020?
+    choices: [Oldboy, Parasite, Train to Busan, Burning]
+    answer: 1
+    explanation: Parasite, by Bong Joon-ho, the first non-English-language film to win Best Picture.
+
+  - question: In "Back to the Future", what speed must the DeLorean reach to travel in time?
+    choices: [66 mph, 77 mph, 88 mph, 99 mph]
+    answer: 2
+    time: 15

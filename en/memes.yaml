@@ -1,0 +1,79 @@
+theme: memes
+lang: en
+title: Memes
+time_per_question: 20
+questions:
+  - question: Which song is used in "Rickrolling"?
+    choices: [Together Forever, Never Gonna Give You Up, Take On Me, Africa]
+    answer: 1
+    time: 15
+    explanation: Rick Astley's 1987 hit.
+
+  - question: What breed of dog is "Doge"?
+    choices: [Akita, Shiba Inu, Corgi, Pomeranian]
+    answer: 1
+    explanation: Kabosu, a Shiba Inu from Japan.
+
+  - question: The "Distracted Boyfriend" meme comes from what kind of image?
+    choices: [A film still, A stock photo, A TV ad, A news photo]
+    answer: 1
+    explanation: A stock photo by Spanish photographer Antonio Guillem (2015).
+
+  - question: What colour was "The Dress" that divided the internet in 2015?
+    choices: [White and gold, Blue and black, Green and grey, Pink and silver]
+    answer: 1
+    explanation: Blue and black in reality, though many saw white and gold.
+
+  - question: What is the name of the cat who always looked annoyed?
+    choices: [Keyboard Cat, Nyan Cat, Grumpy Cat, Longcat]
+    answer: 2
+    time: 10
+
+  - question: Which frog became one of the most widespread memes after appearing in the comic "Boy's Club"?
+    choices: [Kermit, Pepe, Freddie, Dat Boi]
+    answer: 1
+
+  - question: Complete the 2000s meme - "All your base are belong to..."
+    choices: [me, us, them, nobody]
+    answer: 1
+    time: 15
+    explanation: A badly translated line from the game Zero Wing.
+
+  - question: In the "This is fine" meme, what is the dog surrounded by?
+    choices: [Water, Fire, Snow, Cats]
+    answer: 1
+    time: 10
+
+  - question: What is "Harambe"?
+    choices: [A cat, A gorilla, A bear, A parrot]
+    answer: 1
+    explanation: A gorilla at the Cincinnati Zoo whose death in 2016 sparked countless memes.
+
+  - question: Which meme shows a man in a pink shirt confidently gesturing at a butterfly?
+    choices: ["Is this a pigeon?", Hide the Pain Harold, Galaxy Brain, Surprised Pikachu]
+    answer: 0
+    explanation: From the 1990s anime "The Brave Fighter of Sun Fighbird".
+
+  - question: What is the name of the meme of an older man smiling through visible discomfort?
+    choices: [Bad Luck Brian, Hide the Pain Harold, Success Kid, Scumbag Steve]
+    answer: 1
+
+  - question: Which meme features a Pokémon with its mouth wide open in shock?
+    choices: [Surprised Pikachu, Shocked Psyduck, Confused Snorlax, Stunned Eevee]
+    answer: 0
+    time: 10
+
+  - question: What did people "Press F" to do, in a meme from Call of Duty - Advanced Warfare?
+    choices: [Pay respects, Fire, Flee, Follow]
+    answer: 0
+    time: 15
+
+  - question: Which of these memes come from video games?
+    choices: [Leeroy Jenkins, Arrow to the knee, Trollface, Bad Luck Brian]
+    answer: [0, 1]
+    explanation: Leeroy Jenkins comes from World of Warcraft, "an arrow in the knee" from Skyrim.
+
+  - question: What was "Nyan Cat" made of?
+    choices: [A pizza slice, A Pop-Tart, A doughnut, A taco]
+    answer: 1
+    explanation: A cat with a Pop-Tart body, leaving a rainbow trail.

@@ -1,0 +1,158 @@
+theme: pop-culture
+lang: fr
+title: Pop culture
+time_per_question: 20
+questions:
+
+  # --- Pop culture — Séries TV cultes ---
+
+  - question: Dans quelle ville se déroule la série "Friends" ?
+    choices: [Los Angeles, New York, Chicago, Boston]
+    answer: 1
+    explanation: Les six amis vivent et se retrouvent au Central Perk à New York.
+  - question: Comment s'appelle le royaume du Nord dirigé par la maison Stark dans "Game of Thrones" ?
+    choices: [Winterfell, Highgarden, Castral Roc, Peyredragon]
+    answer: 0
+    explanation: Winterfell est la forteresse ancestrale des Stark.
+  - question: Quel est le vrai métier de Walter White avant de devenir "Heisenberg" dans "Breaking Bad" ?
+    choices: [Médecin, Professeur de chimie, Avocat, Policier]
+    answer: 1
+    explanation: Walter White est professeur de chimie dans un lycée du Nouveau-Mexique.
+  - question: Dans "Stranger Things", de quel monde parallèle provient le Demogorgon ?
+    choices: ["L'Envers", Le Mirage, La Faille, Le Néant]
+    answer: 0
+    explanation: "L'Envers (Upside Down) est la dimension sombre parallèle à Hawkins."
+  - question: Quelle série met en scène le cabinet d'avocats fictif du personnage Saul Goodman ?
+    choices: [Suits, Better Call Saul, The Good Wife, Damages]
+    answer: 1
+    explanation: "Better Call Saul est le préquel de Breaking Bad centré sur Jimmy McGill."
+  - question: Dans "The Office" (version américaine), quel personnage est le patron maladroit de Dunder Mifflin ?
+    choices: [Jim Halpert, Dwight Schrute, Michael Scott, Andy Bernard]
+    answer: 2
+    explanation: Michael Scott, joué par Steve Carell, dirige l'antenne de Scranton.
+  - question: Quelle série espagnole met en scène un braquage de la Fabrique nationale de la monnaie ?
+    choices: [Élite, La Casa de Papel, Narcos, Vis a Vis]
+    answer: 1
+    explanation: "La Casa de Papel (Money Heist) suit le casse orchestré par le Professeur."
+  - question: Combien de saisons compte la série "Breaking Bad" ?
+    choices: ["3", "5", "7", "9"]
+    answer: 1
+    explanation: Breaking Bad s'est déroulée sur cinq saisons de 2008 à 2013.
+  - question: Dans "Sex and the City", quel est le métier de l'héroïne Carrie Bradshaw ?
+    choices: [Avocate, Chroniqueuse / journaliste, Galeriste, Relations publiques]
+    answer: 1
+    explanation: Carrie tient une chronique sur la vie sentimentale à New York.
+  - question: Quelle série créée par Vince Gilligan a précédé "Better Call Saul" ?
+    choices: [Breaking Bad, The Wire, Dexter, Fargo]
+    answer: 0
+    explanation: Vince Gilligan a d'abord créé Breaking Bad.
+  - question: Dans "Lost", sur quel type de lieu les survivants du vol Ocean 815 se retrouvent-ils bloqués ?
+    choices: [Un désert, Une île, Une station spatiale, Un sous-marin]
+    answer: 1
+    explanation: Les rescapés échouent sur une île mystérieuse du Pacifique.
+  - question: Quelle série britannique revisite les enquêtes de Sherlock Holmes à l'époque moderne avec Benedict Cumberbatch ?
+    choices: [Luther, Sherlock, Broadchurch, Hannibal]
+    answer: 1
+    explanation: "Sherlock, diffusée par la BBC à partir de 2010, transpose Holmes au XXIe siècle."
+
+  # --- Pop culture — Célébrités & people ---
+
+  - question: Quelle chanteuse est surnommée "Queen B" et a sorti l'album "Lemonade" en 2016 ?
+    choices: [Rihanna, Beyoncé, Adele, Lady Gaga]
+    answer: 1
+    explanation: Beyoncé, surnommée Queen B, a publié l'album visuel Lemonade en 2016.
+  - question: Quel acteur incarne Iron Man dans l'univers cinématographique Marvel ?
+    choices: [Chris Evans, Robert Downey Jr., Mark Ruffalo, Chris Hemsworth]
+    answer: 1
+    explanation: Robert Downey Jr. joue Tony Stark / Iron Man depuis 2008.
+  - question: Quelle famille américaine est au centre de la télé-réalité "L'Incroyable Famille Kardashian" ?
+    choices: [Les Hilton, Les Jenner-Kardashian, Les Osbourne, Les Hadid]
+    answer: 1
+    explanation: Le clan Kardashian-Jenner, mené par Kris Jenner, est au coeur de l'émission.
+  - question: En 2022, quel acteur a giflé Chris Rock en direct lors de la cérémonie des Oscars ?
+    choices: [Denzel Washington, Will Smith, Jamie Foxx, Idris Elba]
+    answer: 1
+    explanation: Will Smith a giflé Chris Rock après une blague sur sa femme Jada Pinkett Smith.
+  - question: Quel footballeur portugais est surnommé "CR7" ?
+    choices: [Luís Figo, Cristiano Ronaldo, Bernardo Silva, Rúben Dias]
+    answer: 1
+    explanation: Cristiano Ronaldo porte le numéro 7, d'où le surnom CR7.
+  - question: Quelle chanteuse a lancé sa marque de cosmétiques "Fenty Beauty" en 2017 ?
+    choices: [Rihanna, Ariana Grande, Katy Perry, Selena Gomez]
+    answer: 0
+    explanation: Rihanna a fondé Fenty Beauty, saluée pour sa large gamme de teintes.
+  - question: Quel couple surnommé "Brangelina" a défrayé la chronique people dans les années 2000 ?
+    choices: ["Brad Pitt et Angelina Jolie", "Ben Affleck et Jennifer Lopez", "Johnny Depp et Vanessa Paradis", "Tom Cruise et Katie Holmes"]
+    answer: 0
+    explanation: La contraction Brangelina désignait Brad Pitt et Angelina Jolie.
+  - question: Quel créateur d'Apple est mort en 2011, déclenchant un hommage mondial ?
+    choices: [Steve Wozniak, Steve Jobs, Tim Cook, Bill Gates]
+    answer: 1
+    explanation: Steve Jobs, cofondateur d'Apple, est décédé le 5 octobre 2011.
+  - question: Quelle chanteuse britannique a connu un immense succès avec l'album "21" et la chanson "Someone Like You" ?
+    choices: [Dua Lipa, Adele, Amy Winehouse, Ellie Goulding]
+    answer: 1
+    explanation: "L'album 21 d'Adele, sorti en 2011, contient Someone Like You et Rolling in the Deep."
+  - question: Quel rappeur et entrepreneur a été marié à Kim Kardashian de 2014 à 2022 ?
+    choices: [Jay-Z, Kanye West, Drake, Travis Scott]
+    answer: 1
+    explanation: Kanye West (Ye) a été l'époux de Kim Kardashian durant cette période.
+  - question: Quelle actrice américaine est devenue duchesse de Sussex en épousant le prince Harry en 2018 ?
+    choices: [Meghan Markle, Priyanka Chopra, Emma Stone, Kate Middleton]
+    answer: 0
+    explanation: Meghan Markle, ex-actrice de la série Suits, a épousé le prince Harry.
+  - question: Quel chanteur colombien, connu pour "Despacito", a popularisé le reggaeton à l'échelle mondiale en 2017 ?
+    choices: [Maluma, Luis Fonsi, J Balvin, Nicky Jam]
+    answer: 1
+    explanation: "Despacito de Luis Fonsi, avec Daddy Yankee, a battu des records de vues sur YouTube."
+
+  # --- Pop culture — Phénomènes & tendances (2000-2020) ---
+
+  - question: Quel défi viral de 2014 consistait à se verser un seau d'eau glacée sur la tête pour la bonne cause ?
+    choices: [Mannequin Challenge, Ice Bucket Challenge, Harlem Shake, Planking]
+    answer: 1
+    explanation: "L'Ice Bucket Challenge a levé des fonds contre la maladie de Charcot (SLA)."
+  - question: Quel jeu mobile en réalité augmentée a provoqué un engouement planétaire durant l'été 2016 ?
+    choices: [Candy Crush, Pokémon GO, Angry Birds, Clash of Clans]
+    answer: 1
+    explanation: Pokémon GO poussait les joueurs à capturer des Pokémon dans la rue.
+  - question: Comment s'appelle la danse virale de 2012 issue d'un tube du chanteur sud-coréen Psy ?
+    choices: [Gangnam Style, Macarena, Harlem Shake, Floss]
+    answer: 0
+    explanation: "Gangnam Style a été la première vidéo à dépasser le milliard de vues sur YouTube."
+  - question: "En 2015, une photo d'une robe a divisé Internet : quelles couleurs étaient débattues ?"
+    choices: ["Rouge et vert", "Bleu/noir ou blanc/or", "Rose et gris", "Violet et jaune"]
+    answer: 1
+    explanation: "The Dress était perçue comme bleu et noir, ou blanc et or, selon les gens."
+  - question: Quel réseau social fondé en 2010 et racheté par Facebook est centré sur le partage de photos ?
+    choices: [Snapchat, Instagram, TikTok, Pinterest]
+    answer: 1
+    explanation: Instagram a été lancé en 2010 et racheté par Facebook en 2012.
+  - question: Quelle application de vidéos courtes, lancée à l'international en 2018, a explosé chez les jeunes ?
+    choices: [Vine, TikTok, Triller, Dubsmash]
+    answer: 1
+    explanation: TikTok, propriété de ByteDance, a popularisé les vidéos verticales courtes.
+  - question: Quelle saga littéraire et cinématographique de vampires a marqué la fin des années 2000 ?
+    choices: [Harry Potter, Twilight, Hunger Games, Divergente]
+    answer: 1
+    explanation: La saga Twilight, tirée des romans de Stephenie Meyer, a connu un énorme succès.
+  - question: Quel phénomène de mode consistait à rester immobile, allongé face contre terre dans des lieux insolites, vers 2011 ?
+    choices: [Planking, Owling, Vogue, Twerk]
+    answer: 0
+    explanation: Le planking consistait à se photographier allongé raide dans des endroits improbables.
+  - question: Quel acronyme popularisé par un morceau de Drake en 2011 signifie "on ne vit qu'une fois" ?
+    choices: [YOLO, SWAG, FOMO, LMAO]
+    answer: 0
+    explanation: "YOLO signifie You Only Live Once, popularisé par la chanson The Motto."
+  - question: Quelle série de jeux de danse et de rythme a connu un boom dans les salons grâce à la console Wii ?
+    choices: [Guitar Hero, Just Dance, Dance Dance Revolution, SingStar]
+    answer: 1
+    explanation: Just Dance, sorti en 2009, est devenu un incontournable des soirées sur Wii.
+  - question: Quel mot désigne la peur de manquer un événement, très utilisée à l'ère des réseaux sociaux ?
+    choices: [FOMO, YOLO, ASMR, MEME]
+    answer: 0
+    explanation: "FOMO signifie Fear Of Missing Out, la peur de rater quelque chose."
+  - question: Quelle tendance sonore, faite de chuchotements et de bruits doux pour procurer des frissons, a émergé sur YouTube dans les années 2010 ?
+    choices: [Lo-fi, ASMR, Vaporwave, Mukbang]
+    answer: 1
+    explanation: "L'ASMR provoque une sensation agréable de picotements via des sons délicats."

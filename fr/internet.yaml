@@ -1,0 +1,158 @@
+theme: internet
+lang: fr
+title: Culture internet
+time_per_question: 20
+questions:
+
+  # --- Culture internet — Histoire du web & technologies ---
+
+  - question: En quelle année Tim Berners-Lee a-t-il inventé le World Wide Web au CERN ?
+    choices: ["1983", "1989", "1993", "1998"]
+    answer: 1
+    explanation: Tim Berners-Lee rédige sa proposition pour le World Wide Web au CERN en 1989.
+  - question: Que signifie l'acronyme « HTTP » ?
+    choices: ["HyperText Transfer Protocol", "High Transfer Text Protocol", "HyperText Transmission Process", "Home Text Transfer Protocol"]
+    answer: 0
+    explanation: HTTP est le protocole de transfert hypertexte utilisé par le web.
+  - question: Quel fut le premier navigateur web grand public à popularité massive, lancé en 1994 ?
+    choices: [Internet Explorer, Netscape Navigator, Mozilla Firefox, Opera]
+    answer: 1
+    explanation: Netscape Navigator a dominé le marché des navigateurs au milieu des années 1990 avant la montée d'Internet Explorer.
+  - question: Comment s'appelait le moteur de recherche fondé par Larry Page et Sergey Brin, initialement baptisé « BackRub » ?
+    choices: [Yahoo, AltaVista, Google, Lycos]
+    answer: 2
+    explanation: Google, lancé en 1998, s'appelait d'abord BackRub en référence à son analyse des backlinks.
+  - question: Quel protocole, préfixe des adresses web sécurisées, ajoute une couche de chiffrement à HTTP ?
+    choices: [FTP, HTTPS, SMTP, SSH]
+    answer: 1
+    explanation: HTTPS ajoute le chiffrement TLS/SSL au protocole HTTP.
+  - question: Quelle entreprise a racheté YouTube en 2006 ?
+    choices: [Microsoft, Google, Yahoo, Facebook]
+    answer: 1
+    explanation: Google a acquis YouTube en octobre 2006 pour environ 1,65 milliard de dollars.
+  - question: Que désigne le terme « cookie » dans un navigateur web ?
+    choices: ["Un virus informatique", "Un petit fichier stocké pour mémoriser des données de navigation", "Un type de publicité", "Un langage de programmation"]
+    answer: 1
+    explanation: Un cookie est un petit fichier texte enregistré par le navigateur pour conserver des informations de session.
+  - question: Quel langage de balisage est la base de toute page web ?
+    choices: [Python, HTML, SQL, JSON]
+    answer: 1
+    explanation: Le HTML (HyperText Markup Language) structure le contenu des pages web.
+  - question: En quelle année est né le premier iPhone, marquant un tournant pour le web mobile ?
+    choices: ["2005", "2007", "2009", "2011"]
+    answer: 1
+    explanation: Le premier iPhone a été présenté par Steve Jobs en 2007.
+  - question: Quelle technologie, introduite vers 2004-2005, a permis des pages web dynamiques sans rechargement complet, comme dans Gmail ?
+    choices: [AJAX, Flash, CSS, Cobol]
+    answer: 0
+    explanation: AJAX (Asynchronous JavaScript and XML) a permis les applications web interactives comme Gmail ou Google Maps.
+  - question: Comment appelle-t-on l'ancêtre militaire d'internet, développé à la fin des années 1960 ?
+    choices: [ARPANET, Minitel, Usenet, Ethernet]
+    answer: 0
+    explanation: ARPANET, financé par la DARPA américaine, est le réseau précurseur d'internet.
+  - question: Que signifie le « www » que l'on trouvait au début des adresses web ?
+    choices: ["World Wide Web", "Web Wireless World", "Wide Web World", "World Web Wire"]
+    answer: 0
+    explanation: www signifie World Wide Web, la toile mondiale.
+
+  # --- Culture internet — Réseaux sociaux & plateformes ---
+
+  - question: En quelle année Facebook a-t-il été fondé par Mark Zuckerberg ?
+    choices: ["2002", "2004", "2006", "2008"]
+    answer: 1
+    explanation: Facebook a été lancé depuis l'université de Harvard en février 2004.
+  - question: Quelle limite de caractères Twitter imposait-il historiquement par tweet avant de passer à 280 ?
+    choices: ["100", "140", "160", "200"]
+    answer: 1
+    explanation: Twitter a longtemps limité les messages à 140 caractères avant de doubler cette limite en 2017.
+  - question: Comment s'appelait Instagram avant de se concentrer uniquement sur la photo, à son lancement en 2010 ?
+    choices: [Burbn, Photogram, Snapseed, Hipstamatic]
+    answer: 0
+    explanation: Instagram est né d'une application de check-in nommée Burbn, recentrée ensuite sur le partage de photos.
+  - question: Quelle entreprise chinoise édite l'application TikTok ?
+    choices: [Tencent, ByteDance, Alibaba, Baidu]
+    answer: 1
+    explanation: TikTok est développé par la société chinoise ByteDance, lancée à l'international en 2017.
+  - question: Sur quel réseau social le format éphémère des « Stories » a-t-il été popularisé en premier ?
+    choices: [Instagram, Facebook, Snapchat, WhatsApp]
+    answer: 2
+    explanation: Snapchat a popularisé les Stories en 2013, un format ensuite copié par Instagram et d'autres.
+  - question: Comment s'appelle le réseau social décentralisé, alternative à Twitter, utilisant le protocole ActivityPub ?
+    choices: [Mastodon, Bluesky, Threads, Tumblr]
+    answer: 0
+    explanation: Mastodon est un réseau décentralisé fédéré reposant sur le protocole ActivityPub.
+  - question: En 2023, quel nouveau nom Elon Musk a-t-il donné au réseau Twitter ?
+    choices: ["X", "Tweex", "Zeta", "Bird"]
+    answer: 0
+    explanation: Twitter a été renommé « X » en juillet 2023 après son rachat par Elon Musk.
+  - question: Quelle plateforme professionnelle, rachetée par Microsoft en 2016, est centrée sur le réseau de carrière ?
+    choices: [Viadeo, LinkedIn, Xing, Glassdoor]
+    answer: 1
+    explanation: LinkedIn, réseau professionnel, a été racheté par Microsoft en 2016 pour environ 26 milliards de dollars.
+  - question: Quel était le réseau social dominant du milieu des années 2000, connu pour ses pages personnalisables et son « Top 8 » d'amis ?
+    choices: [Friendster, MySpace, Hi5, Bebo]
+    answer: 1
+    explanation: MySpace fut le réseau social leader vers 2005-2008 avant d'être dépassé par Facebook.
+  - question: Comment appelle-t-on l'application de messagerie rachetée par Facebook en 2014 pour environ 19 milliards de dollars ?
+    choices: [Telegram, WhatsApp, Signal, WeChat]
+    answer: 1
+    explanation: Facebook a acquis WhatsApp en 2014 pour environ 19 milliards de dollars.
+  - question: Sur Reddit, comment nomme-t-on les communautés thématiques dédiées à un sujet ?
+    choices: [Boards, Subreddits, Threads, Channels]
+    answer: 1
+    explanation: Les subreddits sont les forums thématiques de Reddit, préfixés par « r/ ».
+  - question: Quel réseau social fondé en 2010 et racheté par Facebook en 2012 pour 1 milliard de dollars a lancé le filtre photo de masse ?
+    choices: [Flickr, Instagram, Vine, Pinterest]
+    answer: 1
+    explanation: Instagram a été racheté par Facebook en 2012 pour environ 1 milliard de dollars.
+
+  # --- Culture internet — Créateurs, memes & jargon ---
+
+  - question: Que signifie l'abréviation « LOL », omniprésente dans le jargon internet ?
+    choices: ["Lots Of Love", "Laughing Out Loud", "Live On Line", "Lack Of Logic"]
+    answer: 1
+    explanation: LOL signifie « Laughing Out Loud », littéralement rire aux éclats.
+  - question: Quelle était la toute première vidéo mise en ligne sur YouTube, en avril 2005 ?
+    choices: ["Me at the zoo", "Charlie bit my finger", "Gangnam Style", "Evolution of Dance"]
+    answer: 0
+    explanation: « Me at the zoo », filmée par le cofondateur Jawed Karim, est la première vidéo publiée sur YouTube.
+  - question: Comment appelle-t-on une image ou vidéo humoristique qui se propage virialement sur internet ?
+    choices: [Un meme, Un troll, Un spam, Un bot]
+    answer: 0
+    explanation: Un meme est un contenu humoristique viral qui se décline et se partage massivement.
+  - question: Sur Twitch, comment nomme-t-on les abonnements payants mensuels à une chaîne ?
+    choices: [Les follows, Les subs, Les bits, Les raids]
+    answer: 1
+    explanation: Les « subs » (subscriptions) sont les abonnements payants qui soutiennent un streamer sur Twitch.
+  - question: Quel jeu vidéo, dont les parties en streaming ont explosé en 2017-2018, a propulsé la popularité de Twitch avec son mode battle royale ?
+    choices: [Minecraft, Fortnite, League of Legends, Among Us]
+    answer: 1
+    explanation: Fortnite Battle Royale a connu un succès planétaire en streaming à partir de 2017.
+  - question: Que désigne le terme « troll » sur internet ?
+    choices: ["Un administrateur de forum", "Une personne qui provoque pour semer la discorde", "Un fichier corrompu", "Un type de serveur"]
+    answer: 1
+    explanation: Un troll cherche à provoquer et perturber les échanges en ligne, souvent de façon gratuite.
+  - question: Quel clip de musique sud-coréen est devenu en 2012 la première vidéo à dépasser le milliard de vues sur YouTube ?
+    choices: ["Gangnam Style", "Baby", "Despacito", "Harlem Shake"]
+    answer: 0
+    explanation: « Gangnam Style » de PSY a été la première vidéo à franchir le milliard de vues sur YouTube.
+  - question: Dans le jargon web, que signifie « être Rickrollé » ?
+    choices: ["Recevoir un virus", "Être redirigé par surprise vers le clip « Never Gonna Give You Up » de Rick Astley", "Perdre ses données", "Gagner un concours"]
+    answer: 1
+    explanation: Le Rickroll est un canular consistant à piéger quelqu'un avec un lien vers le clip de Rick Astley.
+  - question: Quel youtubeur suédois a longtemps été l'individu le plus abonné de la plateforme dans les années 2010 ?
+    choices: [MrBeast, PewDiePie, Markiplier, Ninja]
+    answer: 1
+    explanation: PewDiePie (Felix Kjellberg) a détenu pendant des années le record de la chaîne individuelle la plus suivie.
+  - question: Que signifie l'expression « ce contenu est devenu viral » ?
+    choices: ["Il a été supprimé", "Il s'est diffusé très rapidement et massivement", "Il contient un virus", "Il est payant"]
+    answer: 1
+    explanation: Un contenu viral se propage très vite de partage en partage, à grande échelle.
+  - question: Quel créateur américain est devenu célèbre pour ses vidéos à gros budget et défis à récompenses, battant le record d'abonnés YouTube ?
+    choices: [Logan Paul, MrBeast, KSI, Dream]
+    answer: 1
+    explanation: MrBeast (Jimmy Donaldson) est devenu la chaîne la plus abonnée de YouTube grâce à ses vidéos à gros budget.
+  - question: Dans le vocabulaire des forums, que signifie « TL;DR » ?
+    choices: ["Talk Later Don't Reply", "Too Long; Didn't Read", "Totally Loved; Definitely Right", "This Link; Direct Route"]
+    answer: 1
+    explanation: TL;DR signifie « Too Long; Didn't Read » et introduit souvent un résumé court.

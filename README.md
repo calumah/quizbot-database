@@ -1,0 +1,149 @@
+# QuizBot database
+
+An open, multilingual database of multiple-choice quiz questions, in plain YAML.
+It is the question set of [QuizBot](https://github.com/calumah/slack-quizbot), a live quiz bot for Slack,
+but the format is simple enough to be used by any quiz tool.
+
+Questions are licensed under [CC BY 4.0](#license): you can reuse, adapt and redistribute them, including
+commercially, as long as you credit the source.
+
+## Layout
+
+```
+<lang>/<theme>.yaml
+```
+
+One file per theme and language: `en/movies.yaml`, `fr/movies.yaml`, `es/movies.yaml`…
+
+- `lang` is a lowercase [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes) code.
+- `theme` is a stable id shared by every language (`movies`, `video-games`), lowercase letters, digits and dashes.
+- Each language is **written independently**: a theme doesn't need the same questions, or the same number of
+  questions, in every language. Write questions that make sense for their audience rather than translating
+  another language word for word.
+
+Run `uv run scripts/validate.py` to see the current themes and question counts.
+
+## File format
+
+```yaml
+theme: geography                 # required: theme id, same in every language
+lang: en                         # required: language of this file
+title: Geography                 # optional: theme name shown to players, in this language
+time_per_question: 20            # optional: seconds to answer (>= 5), 20 by default
+difficulty: medium               # optional: default difficulty of the file's questions
+questions:
+  - question: What is the capital of Australia?
+    choices: [Sydney, Canberra, Melbourne, Perth]
+    answer: 1                    # index of the right choice, counted from 0
+
+  - question: Which of these countries are landlocked?
+    choices: [Bolivia, Peru, Paraguay, Chile]
+    answer: [0, 2]               # several right answers: a list of indices
+    difficulty: hard
+    time: 30
+    explanation: Bolivia lost its coastline to Chile in the War of the Pacific (1879–1884).
+    source: https://en.wikipedia.org/wiki/Landlocked_country
+
+  - question: Which country does this flag belong to?
+    choices: [Romania, Chad, Andorra, Moldova]
+    answer: 1
+    image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Flag_of_Chad.svg/330px-Flag_of_Chad.svg.png
+    image_alt: Vertical tricolor flag, blue, yellow and red
+    explanation: Chad's flag is almost identical to Romania's; only the shade of blue differs.
+```
+
+### Question fields
+
+| Field | Required | Description |
+|---|---|---|
+| `question` | yes | The question text. |
+| `choices` | yes | 2 to 10 answers. Four is the usual; harder questions can offer more. |
+| `answer` | yes | Index of the right choice (from 0), or a list of indices when several are right. |
+| `difficulty` | no | `easy`, `medium` or `hard`. Overrides the file's `difficulty`. Unset means medium. |
+| `time` | no | Seconds to answer (>= 5). Overrides `time_per_question`. |
+| `explanation` | no | One or two sentences shown with the answer: the "did you know" part. |
+| `source` | no | An http(s) link to learn more, ideally a Wikipedia article in the file's language. |
+| `image` | no | Public http(s) URL of a png, jpg or gif image (see [Images](#images)). |
+| `image_alt` | no | Short description of the image, for screen readers and as a fallback. |
+
+## Writing good questions
+
+- **One unambiguous right answer** (or an explicit list of them). Avoid "Which is the best…", or facts that change
+  often ("the current…") unless the question states a date.
+- **Plausible wrong choices**: same kind of answer, similar length, no joke answer that gives the rest away.
+- **Shuffle the right answer's position.** Don't always put it first.
+- **Check the facts** and add a `source` when you can. An `explanation` makes the reveal much more fun.
+- **Set `difficulty`** honestly: `easy` for most people, `hard` for enthusiasts.
+- **Write your own questions.** Don't copy them from other quiz sites, books or TV shows: their content is
+  usually copyrighted, and share-alike sources (such as OpenQuizzDB, CC BY-SA) can't be relicensed under CC BY.
+
+### YAML pitfalls
+
+Quote a value when YAML could read it as something else. The validator catches these:
+
+- `[Yes, No]`, `[On, Off]` become booleans: write `["Yes", "No"]`.
+- `[1.10, 3.14]` become numbers and lose their formatting: write `["1.10", "3.14"]`. Integers like years are fine.
+- Text containing `: ` or starting with `[`, `{`, `*`, `&`, `!`, `%`, `@` or a quote needs quotes.
+- A choice ending with `?` inside `[...]` needs quotes.
+
+## Images
+
+- Only **public URLs**, no local files. The format must be png, jpg or gif (Slack can't display SVG or WebP).
+- Prefer **[Wikimedia Commons](https://commons.wikimedia.org)**: its files are freely licensed and Wikimedia
+  allows linking to them from other sites. Link to the file on `upload.wikimedia.org`, not the `File:` page.
+- For an SVG (flags, maps, logos), use a PNG thumbnail at a common width (330, 500 or 960 px):
+  `https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Name.svg/330px-Name.svg.png`.
+  The `a/ab` part comes from the file page: open the file on Commons and copy the image link.
+- **Check the image license.** Public-domain images (most flags) need nothing. CC BY or CC BY-SA images need
+  their author credited: add it to the `explanation`. Images are only linked, so they are not covered by this
+  repository's license.
+- The URL can give away the answer (`Flag_of_Chad.svg`): fine for casual play, worth knowing.
+
+## Validation
+
+```bash
+uv run scripts/validate.py                    # everything
+uv run scripts/validate.py fr/movies.yaml en/ # some files or folders
+```
+
+[uv](https://docs.astral.sh/uv/) installs the script's only dependency (PyYAML) on the fly; with PyYAML already
+installed, `python3 scripts/validate.py` works too. It exits with an error code if a file is invalid, and runs on
+every push and pull request (GitHub Actions).
+
+It checks everything QuizBot requires, plus: files stored as `<lang>/<theme>.yaml`, no unknown fields (catches
+typos like `answers:`), no duplicate questions or choices, no values YAML turns into booleans or numbers, image
+URLs pointing to a file rather than a page. Warnings (e.g. an image outside Wikimedia, a missing `image_alt`)
+don't fail the check.
+
+## Using it with QuizBot
+
+Clone this repository next to the bot, or inside it (`quizbot-database/` is gitignored there and is part of the
+default `QUIZ_DIR`):
+
+```bash
+cd slack-quizbot
+git clone https://github.com/calumah/quizbot-database.git
+```
+
+`QUIZ_DIR` takes several folders separated by `:`. The bot merges files with the same theme and language
+across folders, so you can add local questions on top of this database. Languages the bot doesn't support yet
+are skipped. A `git pull` in the clone is enough to get new questions: the bot re-reads the files on every command.
+
+## Contributing
+
+1. Add or edit questions in `<lang>/<theme>.yaml` (create the file for a new theme or language).
+2. Run `uv run scripts/validate.py`.
+3. Open a pull request.
+
+By contributing, you agree that your questions are published under CC BY 4.0 and confirm that you wrote them
+yourself (or that they come from a source compatible with CC BY 4.0, which you credit in the pull request).
+
+## License
+
+The questions in this repository are licensed under the
+[Creative Commons Attribution 4.0 International license](https://creativecommons.org/licenses/by/4.0/)
+(see [LICENSE](LICENSE)). When you reuse them, credit the source, for example:
+
+> Questions from [QuizBot database](https://github.com/calumah/quizbot-database), CC BY 4.0.
+
+Linked images keep their own licenses (see [Images](#images)).

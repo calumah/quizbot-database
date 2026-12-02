@@ -1,0 +1,137 @@
+theme: music
+lang: fr
+title: Musique
+time_per_question: 20
+questions:
+
+  # --- Musique — Rock & classiques internationaux ---
+
+  - question: Quel groupe a sorti l'album "The Dark Side of the Moon" en 1973 ?
+    choices: [Led Zeppelin, Pink Floyd, The Who, Deep Purple]
+    answer: 1
+    explanation: Cet album est resté des centaines de semaines dans les classements.
+  - question: Qui était le chanteur du groupe Queen ?
+    choices: [Freddie Mercury, Brian May, Roger Taylor, John Deacon]
+    answer: 0
+    explanation: Brian May était le guitariste, Roger Taylor le batteur et John Deacon le bassiste.
+  - question: En quelle année les Beatles se sont-ils officiellement séparés ?
+    choices: ["1967", "1970", "1973", "1975"]
+    answer: 1
+  - question: Quel guitariste, membre du "club des 27", est mort en 1970 ?
+    choices: [Eric Clapton, Jimi Hendrix, Keith Richards, Jimmy Page]
+    answer: 1
+    explanation: Jimi Hendrix est mort à 27 ans, comme Janis Joplin et Jim Morrison à la même époque.
+  - question: Quel groupe a interprété le titre "Stairway to Heaven" ?
+    choices: [Deep Purple, Led Zeppelin, Black Sabbath, The Doors]
+    answer: 1
+  - question: Qui a chanté "Like a Rolling Stone" en 1965 ?
+    choices: [Bob Dylan, Neil Young, Bruce Springsteen, Lou Reed]
+    answer: 0
+    explanation: Bob Dylan a reçu le prix Nobel de littérature en 2016.
+  - question: Quel groupe de Seattle, mené par Kurt Cobain, a popularisé le grunge ?
+    choices: [Pearl Jam, Soundgarden, Nirvana, Alice in Chains]
+    answer: 2
+  - question: En quelle année est sorti l'album "Nevermind" de Nirvana ?
+    choices: ["1989", "1991", "1994", "1996"]
+    answer: 1
+    time: 15
+  - question: Quel artiste britannique a créé le personnage de Ziggy Stardust ?
+    choices: [Elton John, David Bowie, Rod Stewart, Mick Jagger]
+    answer: 1
+  - question: Quel groupe irlandais est mené par le chanteur Bono ?
+    choices: [The Cranberries, U2, Thin Lizzy, Snow Patrol]
+    answer: 1
+  - question: De quel instrument Keith Moon jouait-il au sein des Who ?
+    choices: [Guitare, Basse, Batterie, Clavier]
+    answer: 2
+  - question: Quel groupe australien a sorti "Highway to Hell" puis "Back in Black" ?
+    choices: [AC/DC, INXS, Midnight Oil, Men at Work]
+    answer: 0
+    explanation: L'album "Back in Black" (1980) est l'un des plus vendus de l'histoire.
+
+  # --- Musique — Rap & hip-hop ---
+
+  - question: Dans quelle ville est né le hip-hop au début des années 1970 ?
+    choices: [Los Angeles, "New York, dans le Bronx", Atlanta, Chicago]
+    answer: 1
+    explanation: Le hip-hop est né des block parties du Bronx, avec des pionniers comme DJ Kool Herc.
+  - question: Quel rappeur, assassiné en 1996 à Las Vegas, a sorti "All Eyez on Me" ?
+    choices: [The Notorious B.I.G., Tupac Shakur, Nas, Snoop Dogg]
+    answer: 1
+  - question: Quel rappeur de Detroit a sorti "The Marshall Mathers LP" ?
+    choices: [Eminem, Jay-Z, 50 Cent, Dr. Dre]
+    answer: 0
+  - question: Quel groupe marseillais a sorti "L'École du micro d'argent" en 1997 ?
+    choices: [NTM, IAM, Fonky Family, Assassin]
+    answer: 1
+    explanation: Album culte du rap français, mené par Akhenaton et Shurik'n.
+  - question: Quel duo parisien était composé de Kool Shen et JoeyStarr ?
+    choices: [IAM, Suprême NTM, Lunatic, Sexion d'Assaut]
+    answer: 1
+  - question: Quel producteur a sorti l'album "The Chronic" en 1992 ?
+    choices: [Ice Cube, Dr. Dre, Snoop Dogg, Tupac Shakur]
+    answer: 1
+    explanation: Dr. Dre y révèle notamment Snoop Dogg au grand public.
+  - question: Quel groupe de New York comptait Q-Tip et Phife Dawg ?
+    choices: [Wu-Tang Clan, A Tribe Called Quest, Public Enemy, Run-DMC]
+    answer: 1
+  - question: Combien de membres comptait à l'origine le Wu-Tang Clan ?
+    choices: ["3", "5", "9", "15"]
+    answer: 2
+    time: 15
+  - question: Quel rappeur canadien, ancien acteur de "Degrassi", a sorti "Take Care" ?
+    choices: [Drake, The Weeknd, Tory Lanez, Kardinal Offishall]
+    answer: 0
+  - question: Quelle rappeuse a sorti le titre "Anaconda" en 2014 ?
+    choices: [Cardi B, Nicki Minaj, Megan Thee Stallion, Lizzo]
+    answer: 1
+  - question: En rap, que désigne le terme "flow" ?
+    choices: [Le refrain, La façon de poser les rimes sur le rythme, Le producteur, Le clip]
+    answer: 1
+  - question: Quel label de la côte Ouest, cofondé par Suge Knight, a dominé le rap des années 1990 ?
+    choices: [Death Row Records, Def Jam, Bad Boy, Cash Money]
+    answer: 0
+    explanation: Death Row a notamment publié les disques de Dr. Dre, Snoop Dogg et Tupac.
+
+  # --- Musique — Chanson française ---
+
+  - question: Qui a écrit et chanté "Ne me quitte pas" ?
+    choices: [Charles Aznavour, Jacques Brel, Georges Brassens, Léo Ferré]
+    answer: 1
+  - question: Quelle chanteuse était surnommée "la môme Piaf" ?
+    choices: [Édith Piaf, Dalida, Barbara, Juliette Gréco]
+    answer: 0
+    explanation: Elle est célèbre pour "La Vie en rose" et "Non, je ne regrette rien".
+  - question: Qui a composé et interprété "La Javanaise" ?
+    choices: [Serge Gainsbourg, Claude François, Michel Polnareff, Jacques Dutronc]
+    answer: 0
+  - question: La chanson "Comme d'habitude" de Claude François est devenue quel tube mondial ?
+    choices: ["Yesterday", "My Way", "Let It Be", "Something"]
+    answer: 1
+    explanation: Paul Anka en a écrit l'adaptation anglaise, immortalisée par Frank Sinatra.
+  - question: Qui interprète "Formidable" et "Papaoutai" ?
+    choices: [Christine and the Queens, Stromae, Orelsan, -M-]
+    answer: 1
+  - question: Quelle chanteuse a connu un immense succès avec "Désenchantée" en 1991 ?
+    choices: [Mylène Farmer, Patricia Kaas, Vanessa Paradis, Jeanne Mas]
+    answer: 0
+  - question: Qui a popularisé la chanson "Les Champs-Élysées" ?
+    choices: [Joe Dassin, Michel Sardou, Gilbert Bécaud, Hugues Aufray]
+    answer: 0
+  - question: Quel chanteur était surnommé "l'idole des jeunes" ?
+    choices: [Eddy Mitchell, Johnny Hallyday, Dick Rivers, Jacques Dutronc]
+    answer: 1
+    time: 15
+  - question: Qui a écrit et chanté "Les copains d'abord" ?
+    choices: [Georges Brassens, Charles Trenet, Yves Montand, Georges Moustaki]
+    answer: 0
+  - question: Quelle chanson, grand classique de Charles Trenet, évoque la mer ?
+    choices: ["La Mer", "L'Eau vive", "Santiano", "La Montagne"]
+    answer: 0
+  - question: Qui chante "Foule sentimentale", sorti en 1993 ?
+    choices: [Alain Souchon, Laurent Voulzy, Francis Cabrel, Daniel Balavoine]
+    answer: 0
+  - question: Quel auteur-compositeur est derrière le projet "Fredericks Goldman Jones" ?
+    choices: [Michel Berger, Jean-Jacques Goldman, Daniel Balavoine, Francis Cabrel]
+    answer: 1
+    explanation: Jean-Jacques Goldman a aussi écrit de nombreux tubes pour Céline Dion et Johnny Hallyday.

@@ -1,0 +1,77 @@
+theme: pop-culture
+lang: en
+title: Pop culture
+time_per_question: 20
+questions:
+  - question: In "Friends", what is the name of the coffee shop?
+    choices: [Central Perk, Java Joe's, The Grind, Monk's Café]
+    answer: 0
+    time: 15
+    explanation: Monk's Café is the diner in "Seinfeld".
+
+  - question: Which family lives at 742 Evergreen Terrace?
+    choices: [The Griffins, The Simpsons, The Belchers, The Smiths]
+    answer: 1
+
+  - question: In "Stranger Things", what is the name of the alternate dimension?
+    choices: [The Nether, The Upside Down, The Shadow Realm, The Other Side]
+    answer: 1
+    time: 15
+
+  - question: Which house is Harry Potter sorted into?
+    choices: [Ravenclaw, Hufflepuff, Gryffindor, Slytherin]
+    answer: 2
+    time: 10
+
+  - question: What is Walter White's alias in "Breaking Bad"?
+    choices: [Heisenberg, Gus, Saul, Pinkman]
+    answer: 0
+    time: 15
+
+  - question: In "Game of Thrones", what is the family motto of House Stark?
+    choices: [Fire and Blood, Winter Is Coming, Hear Me Roar, We Do Not Sow]
+    answer: 1
+
+  - question: Which reality TV family includes Kim, Khloé and Kourtney?
+    choices: [The Osbournes, The Kardashians, The Hiltons, The Jenners]
+    answer: 1
+    time: 10
+
+  - question: What is the name of the paper company in the US version of "The Office"?
+    choices: [Wernham Hogg, Dunder Mifflin, Sabre, Vance Refrigeration]
+    answer: 1
+    explanation: Wernham Hogg is the company in the original British version.
+
+  - question: In "The Big Bang Theory", what is Sheldon's catchphrase?
+    choices: [Bazinga!, Cowabunga!, Excelsior!, Booyah!]
+    answer: 0
+    time: 10
+
+  - question: Which streaming series follows a deadly game with children's games like "Red Light, Green Light"?
+    choices: [Alice in Borderland, Squid Game, Sweet Home, All of Us Are Dead]
+    answer: 1
+
+  - question: Which superhero is also known as Peter Parker?
+    choices: [Batman, Superman, Spider-Man, Iron Man]
+    answer: 2
+    time: 10
+
+  - question: What is the name of the yellow, pill-shaped creatures in "Despicable Me"?
+    choices: [Smurfs, Minions, Oompa-Loompas, Rabbids]
+    answer: 1
+    time: 10
+
+  - question: Which of these characters appear in "Star Wars"?
+    choices: [Chewbacca, Spock, Yoda, Gandalf]
+    answer: [0, 2]
+    explanation: Spock is from Star Trek and Gandalf from The Lord of the Rings.
+
+  - question: In "Sherlock" (BBC), who plays Sherlock Holmes?
+    choices: [Tom Hiddleston, Benedict Cumberbatch, Martin Freeman, David Tennant]
+    answer: 1
+    explanation: Martin Freeman plays Dr. Watson.
+
+  - question: Which singer had a 2023-2024 world tour called "The Eras Tour"?
+    choices: [Beyoncé, Taylor Swift, Adele, Dua Lipa]
+    answer: 1
+    time: 10

@@ -1,0 +1,75 @@
+theme: internet
+lang: en
+title: Internet culture
+time_per_question: 20
+questions:
+  - question: What does "HTTP" stand for?
+    choices: [HyperText Transfer Protocol, High Transfer Text Protocol, HyperText Transmission Program, Host Transfer Text Protocol]
+    answer: 0
+
+  - question: Who is credited with inventing the World Wide Web?
+    choices: [Vint Cerf, Tim Berners-Lee, Bill Gates, Marc Andreessen]
+    answer: 1
+    explanation: Tim Berners-Lee, at CERN, in 1989.
+
+  - question: What was the title of the first video ever uploaded to YouTube?
+    choices: [Charlie Bit My Finger, Me at the zoo, Evolution of Dance, Hello World]
+    answer: 1
+    explanation: Uploaded by co-founder Jawed Karim on 23 April 2005.
+
+  - question: What was Twitter's original character limit per tweet?
+    choices: ["100", "140", "160", "280"]
+    answer: 1
+    explanation: 140, doubled to 280 in 2017.
+
+  - question: Which company owns Instagram?
+    choices: [Google, Meta, Microsoft, ByteDance]
+    answer: 1
+    time: 10
+
+  - question: What does "AMA" mean on Reddit?
+    choices: [Ask Me Anything, All My Answers, Add Me Again, Always Making Art]
+    answer: 0
+    time: 15
+
+  - question: In which year was Wikipedia launched?
+    choices: ["1998", "2001", "2004", "2006"]
+    answer: 1
+    explanation: On 15 January 2001.
+
+  - question: What does "TL;DR" stand for?
+    choices: [Too Long; Didn't Read, To Learn; Don't Repeat, Talk Later; Don't Reply, Total Lines; Data Read]
+    answer: 0
+    time: 15
+
+  - question: Which platform is known for short videos and its "For You" page?
+    choices: [Vine, Snapchat, TikTok, Pinterest]
+    answer: 2
+    time: 10
+
+  - question: What was the name of Google's search engine before it was called Google?
+    choices: [BackRub, PageRank, Googol, Lookup]
+    answer: 0
+
+  - question: Which streaming platform is mainly used for live video game broadcasts and is owned by Amazon?
+    choices: [Kick, Twitch, Mixer, YouTube Gaming]
+    answer: 1
+
+  - question: Which of these were founded by Mark Zuckerberg?
+    choices: [Facebook, WhatsApp, Instagram, Threads]
+    answer: 0
+    explanation: Facebook was co-founded by Zuckerberg; WhatsApp and Instagram were acquired, and Threads was launched by Meta.
+
+  - question: What does a "404" error mean?
+    choices: [Server overloaded, Access forbidden, Page not found, Connection timed out]
+    answer: 2
+    time: 15
+
+  - question: Which online encyclopedia-style wiki is dedicated to documenting memes?
+    choices: [Know Your Meme, Meme Central, Urban Dictionary, MemeBase]
+    answer: 0
+
+  - question: What does "CAPTCHA" try to tell apart?
+    choices: [Humans and computers, Adults and children, Spam and email, Real and fake images]
+    answer: 0
+    explanation: Completely Automated Public Turing test to tell Computers and Humans Apart.
