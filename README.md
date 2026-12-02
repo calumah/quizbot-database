@@ -59,7 +59,7 @@ questions:
 | `question` | yes | The question text. |
 | `choices` | yes | 2 to 10 answers. Four is the usual; harder questions can offer more. |
 | `answer` | yes | Index of the right choice (from 0), or a list of indices when several are right. |
-| `difficulty` | no | `easy`, `medium` or `hard`. Overrides the file's `difficulty`. Unset means medium. |
+| `difficulty` | expected | `easy`, `medium` or `hard`. Overrides the file's `difficulty`. Shown to players; without it the question is "undetermined" (scored as medium) and the validator warns. |
 | `time` | no | Seconds to answer (>= 5). Overrides `time_per_question`. |
 | `explanation` | no | One or two sentences shown with the answer: the "did you know" part. |
 | `source` | no | An http(s) link to learn more, ideally a Wikipedia article in the file's language. |
@@ -73,7 +73,8 @@ questions:
 - **Plausible wrong choices**: same kind of answer, similar length, no joke answer that gives the rest away.
 - **Shuffle the right answer's position.** Don't always put it first.
 - **Check the facts** and add a `source` when you can. An `explanation` makes the reveal much more fun.
-- **Set `difficulty`** honestly: `easy` for most people, `hard` for enthusiasts.
+- **Always set `difficulty`**, honestly: `easy` for most people, `medium` for curious players, `hard` for
+  enthusiasts. Players see it on every question, and an unset one shows as "undetermined".
 - **Write your own questions.** Don't copy them from other quiz sites, books or TV shows: their content is
   usually copyrighted, and share-alike sources (such as OpenQuizzDB, CC BY-SA) can't be relicensed under CC BY.
 
@@ -104,6 +105,7 @@ Quote a value when YAML could read it as something else. The validator catches t
 ```bash
 uv run scripts/validate.py                    # everything
 uv run scripts/validate.py fr/movies.yaml en/ # some files or folders
+uv run scripts/validate.py --strict           # warnings fail too
 ```
 
 [uv](https://docs.astral.sh/uv/) installs the script's only dependency (PyYAML) on the fly; with PyYAML already
@@ -112,8 +114,8 @@ every push and pull request (GitHub Actions).
 
 It checks everything QuizBot requires, plus: files stored as `<lang>/<theme>.yaml`, no unknown fields (catches
 typos like `answers:`), no duplicate questions or choices, no values YAML turns into booleans or numbers, image
-URLs pointing to a file rather than a page. Warnings (e.g. an image outside Wikimedia, a missing `image_alt`)
-don't fail the check.
+URLs pointing to a file rather than a page. Warnings (questions without `difficulty`, an image outside Wikimedia, a missing
+`image_alt`) don't fail the check, unless `--strict` is given.
 
 ## Using it with QuizBot
 

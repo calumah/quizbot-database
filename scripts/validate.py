@@ -8,9 +8,12 @@
 Usage:
     uv run scripts/validate.py            # every file under the repository root
     uv run scripts/validate.py fr/movies.yaml en/
+    uv run scripts/validate.py --strict   # warnings fail too
     python3 scripts/validate.py           # same, with PyYAML installed
 
-Exits with status 1 if any file has an error. Warnings are printed but don't fail.
+Exits with status 1 if any file has an error. Warnings are printed but don't fail, unless `--strict`
+is given. `difficulty` is expected on every question (or as the file default): it is shown to players,
+and questions without it appear as "undetermined".
 
 The rules match what QuizBot (https://github.com/calumah/slack-quizbot) accepts, plus a few
 checks for a shared database: files live at `<lang>/<theme>.yaml`, no unknown fields (typos),
@@ -204,6 +207,13 @@ def check_file(path: Path, rel: str, r: Report) -> tuple[str, str, int] | None:
     if not isinstance(questions, list) or not questions:
         r.error(f"{rel}: 'questions' must be a non-empty list")
         return None
+    if data.get("difficulty") is None:
+        missing = sum(1 for q in questions if isinstance(q, dict) and q.get("difficulty") is None)
+        if missing:
+            r.warn(
+                f"{rel}: {missing}/{len(questions)} questions without 'difficulty' (shown as undetermined): "
+                f"set it per question (easy, medium, hard) or as the file default"
+            )
     seen: dict[str, int] = {}
     for i, raw in enumerate(questions):
         key = check_question(raw, f"{rel}, question {i + 1}", r)
@@ -234,6 +244,8 @@ def collect(args: list[str]) -> list[Path]:
 
 
 def main(argv: list[str]) -> int:
+    strict = "--strict" in argv
+    argv = [a for a in argv if a != "--strict"]
     report = Report()
     totals: dict[str, dict[str, int]] = {}  # lang -> theme -> questions
     files = collect(argv)
@@ -257,8 +269,9 @@ def main(argv: list[str]) -> int:
         detail = ", ".join(f"{t} {n}" for t, n in sorted(themes.items()))
         print(f"{lang}: {sum(themes.values())} questions in {len(themes)} themes ({detail})")
     status = f"{len(files)} files, {len(report.errors)} errors, {len(report.warnings)} warnings"
-    print(("FAILED: " if report.errors else "OK: ") + status)
-    return 1 if report.errors else 0
+    failed = bool(report.errors or (strict and report.warnings))
+    print(("FAILED: " if failed else "OK: ") + status)
+    return 1 if failed else 0
 
 
 if __name__ == "__main__":
