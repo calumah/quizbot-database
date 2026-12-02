@@ -10,7 +10,7 @@ questions:
     choices: [Los Angeles, New York, Chicago, Boston]
     answer: 1
     explanation: Les six amis vivent et se retrouvent au Central Perk à New York.
-  - question: Comment s'appelle le royaume du Nord dirigé par la maison Stark dans "Game of Thrones" ?
+  - question: Comment s'appelle la forteresse ancestrale de la maison Stark dans "Game of Thrones" ?
     choices: [Winterfell, Highgarden, Castral Roc, Peyredragon]
     answer: 0
     explanation: Winterfell est la forteresse ancestrale des Stark.
@@ -46,7 +46,7 @@ questions:
     choices: [Breaking Bad, The Wire, Dexter, Fargo]
     answer: 0
     explanation: Vince Gilligan a d'abord créé Breaking Bad.
-  - question: Dans "Lost", sur quel type de lieu les survivants du vol Ocean 815 se retrouvent-ils bloqués ?
+  - question: Dans "Lost", sur quel type de lieu les survivants du vol Oceanic 815 se retrouvent-ils bloqués ?
     choices: [Un désert, Une île, Une station spatiale, Un sous-marin]
     answer: 1
     explanation: Les rescapés échouent sur une île mystérieuse du Pacifique.
@@ -68,7 +68,7 @@ questions:
   - question: Quelle famille américaine est au centre de la télé-réalité "L'Incroyable Famille Kardashian" ?
     choices: [Les Hilton, Les Jenner-Kardashian, Les Osbourne, Les Hadid]
     answer: 1
-    explanation: Le clan Kardashian-Jenner, mené par Kris Jenner, est au coeur de l'émission.
+    explanation: Le clan Kardashian-Jenner, mené par Kris Jenner, est au cœur de l'émission.
   - question: En 2022, quel acteur a giflé Chris Rock en direct lors de la cérémonie des Oscars ?
     choices: [Denzel Washington, Will Smith, Jamie Foxx, Idris Elba]
     answer: 1
@@ -101,7 +101,7 @@ questions:
     choices: [Meghan Markle, Priyanka Chopra, Emma Stone, Kate Middleton]
     answer: 0
     explanation: Meghan Markle, ex-actrice de la série Suits, a épousé le prince Harry.
-  - question: Quel chanteur colombien, connu pour "Despacito", a popularisé le reggaeton à l'échelle mondiale en 2017 ?
+  - question: Quel chanteur portoricain, connu pour "Despacito", a popularisé le reggaeton à l'échelle mondiale en 2017 ?
     choices: [Maluma, Luis Fonsi, J Balvin, Nicky Jam]
     answer: 1
     explanation: "Despacito de Luis Fonsi, avec Daddy Yankee, a battu des records de vues sur YouTube."
@@ -128,7 +128,7 @@ questions:
     choices: [Snapchat, Instagram, TikTok, Pinterest]
     answer: 1
     explanation: Instagram a été lancé en 2010 et racheté par Facebook en 2012.
-  - question: Quelle application de vidéos courtes, lancée à l'international en 2018, a explosé chez les jeunes ?
+  - question: Quelle application de vidéos courtes, qui a explosé à l'international à partir de 2018, a séduit les jeunes ?
     choices: [Vine, TikTok, Triller, Dubsmash]
     answer: 1
     explanation: TikTok, propriété de ByteDance, a popularisé les vidéos verticales courtes.

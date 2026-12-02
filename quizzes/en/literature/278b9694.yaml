@@ -66,7 +66,7 @@ questions:
     answer: 1
     explanation: Kazuo Ishiguro, born in Japan, writes in English.
 
-  - question: What is the name of the boarding school in the "Harry Potter" books?
+  - question: Which school does Harry Potter attend?
     choices: [Durmstrang, Beauxbatons, Hogwarts, Ilvermorny]
     answer: 2
     time: 10

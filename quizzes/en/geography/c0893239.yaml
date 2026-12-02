@@ -72,7 +72,7 @@ questions:
     difficulty: easy
 
   - question: "Which river forms much of the border between Slovakia and Hungary?"
-    choices: ["Danube", "Tisza", "Drava", "Oder"]
+    choices: ["Danube", "Vistula", "Drava", "Oder"]
     answer: 0
     difficulty: hard
 
@@ -84,7 +84,7 @@ questions:
   - question: "What is the capital of Morocco?"
     choices: ["Casablanca", "Marrakesh", "Rabat", "Fez"]
     answer: 2
-    difficulty: hard
+    difficulty: medium
     explanation: "Casablanca is the largest city, but Rabat is the political capital and seat of government."
 
   - question: "Which river is the longest in Asia?"

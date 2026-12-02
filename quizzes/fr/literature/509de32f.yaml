@@ -15,7 +15,7 @@ questions:
   - question: Dans la « Divine Comédie », quel poète antique guide Dante à travers l'Enfer ?
     choices: [Béatrice, Saint Bernard, Virgile, Stace]
     answer: 2
-    difficulty: hard
+    difficulty: medium
     explanation: "Béatrice prend le relais au Paradis, et Saint Bernard accompagne Dante jusqu'au terme du voyage."
   - question: Dans quelle tragédie de Sophocle un roi de Thèbes découvre-t-il qu'il a tué son père et épousé sa mère ?
     choices: [Antigone, Électre, Médée, Œdipe roi]
@@ -40,7 +40,7 @@ questions:
   - question: Quelle tragédie de Racine met en scène la rivalité entre Néron et Britannicus ?
     choices: [Bérénice, Mithridate, Iphigénie, Britannicus]
     answer: 3
-    difficulty: hard
+    difficulty: medium
     explanation: "Racine y montre la naissance de la cruauté de Néron ; la pièce date de 1669."
   - question: Dans quelle pièce de Corneille Rodrigue tue-t-il le père de Chimène, qu'il aime ?
     choices: [Le Cid, Horace, Cinna, Polyeucte]
@@ -86,7 +86,7 @@ questions:
   - question: Quel conteur a publié « Les Contes de ma mère l'Oye » en 1697 ?
     choices: [Charles Perrault, "Madame d'Aulnoy", Madame Leprince de Beaumont, Jean de La Fontaine]
     answer: 0
-    difficulty: hard
+    difficulty: medium
     explanation: "Il y réunit notamment « Cendrillon », « Le Petit Chaperon rouge » et « La Belle au bois dormant »."
   - question: Quelle pièce Molière jouait-il quand il fut pris d'un malaise fatal, en 1673 ?
     choices: [Le Tartuffe, Le Malade imaginaire, Dom Juan, "L'Avare"]
@@ -200,7 +200,7 @@ questions:
     answer: 2
     difficulty: easy
     explanation: "Le héros au grand nez prête sa plume à Christian pour séduire Roxane."
-  - question: Quel auteur est le maître du vaudeville, avec « Un fil à la patte » ?
+  - question: Quel auteur a écrit le vaudeville « Un fil à la patte » ?
     choices: [Sacha Guitry, Marcel Achard, Eugène Labiche, Georges Feydeau]
     answer: 3
     difficulty: medium
@@ -239,7 +239,7 @@ questions:
     choices: [Raymond Queneau, Jacques Prévert, Boris Vian, Georges Perec]
     answer: 2
     difficulty: medium
-    explanation: "Ce roman est aussi appelé « Chloé », et Michel Gondry en tire un film en 2013."
+    explanation: "Michel Gondry en tire un film en 2013."
   - question: Quel auteur a écrit « Zazie dans le métro » (1959) ?
     choices: [Boris Vian, Marcel Aymé, Georges Perec, Raymond Queneau]
     answer: 3
@@ -310,7 +310,7 @@ questions:
     choices: [Le Silence de la mer, Le Grand Meaulnes, Les Thibault, La Route des Flandres]
     answer: 0
     difficulty: hard
-    explanation: "Vercors fonde les Éditions de Minuit en 1941 ; ce récit devient un symbole de la Résistance."
+    explanation: "Vercors cofonde les Éditions de Minuit en 1941 ; ce récit devient un symbole de la Résistance."
   - question: Quel roman de Gabrielle Roy, publié en 1945, se déroule dans le quartier populaire de Saint-Henri, à Montréal ?
     choices: [Le Survenant, "Bonheur d'occasion", Maria Chapdelaine, Alexandre Chenevert]
     answer: 1
@@ -334,7 +334,7 @@ questions:
   - question: Quel est le prénom du commissaire créé par Georges Simenon ?
     choices: [Paul, Jules, Louis, Henri]
     answer: 1
-    difficulty: easy
+    difficulty: medium
     explanation: "Le commissaire Maigret apparaît pour la première fois en 1931."
   - question: Quel écrivain français, prix Nobel de littérature en 2008, est né à Nice ?
     choices: [Michel Tournier, Jean Rouaud, J.M.G. Le Clézio, Claude Simon]
@@ -391,7 +391,7 @@ questions:
     choices: [Gotlib, Uderzo, Franquin, Mœbius]
     answer: 0
     difficulty: medium
-    explanation: "Gotlib y crée notamment Gai-Luron, un personnage devenu culte."
+    explanation: "Cette série de bandes dessinées humoristiques paraît à partir de 1970 dans « Pilote »."
   - question: Quel prix littéraire, fondé en 1904, est décerné par un jury entièrement féminin ?
     choices: [Prix Renaudot, Prix Femina, Prix Interallié, Prix Médicis]
     answer: 1

@@ -35,7 +35,7 @@ questions:
     choices: [New Order, Depeche Mode, The Cure, Joy Division]
     answer: 0
     difficulty: hard
-    explanation: "Ce maxi 12 pouces est l'un des disques les plus vendus de l'histoire."
+    explanation: "Ce maxi 12 pouces est l'un des maxis les plus vendus de l'histoire."
 
   - question: "Quel chanteur est surnommé « The Boss » ?"
     choices: [Bob Seger, John Mellencamp, Bruce Springsteen, Tom Petty]
@@ -63,7 +63,7 @@ questions:
     choices: [Kendrick Lamar, Jay-Z, Drake, J. Cole]
     answer: 0
     difficulty: hard
-    explanation: "C'est la première fois que ce prix récompense un album de rap."
+    explanation: "C'est la première fois que ce prix récompense une œuvre hors classique et jazz."
 
   - question: "Quel chanteur a sorti « Superstition » en 1972 ?"
     choices: [Prince, Stevie Wonder, Marvin Gaye, Curtis Mayfield]
@@ -233,7 +233,7 @@ questions:
     difficulty: medium
     explanation: "Le shakuhachi, lui, est une flûte en bambou."
 
-  - question: "Quel instrument électronique se joue sans toucher aucune corde, en approchant les mains d'antennes ?"
+  - question: "Quel instrument électronique se joue sans le toucher, en approchant les mains d'antennes ?"
     choices: [Thérémine, Ondes Martenot, Mellotron, Clavioline]
     answer: 0
     difficulty: medium
@@ -249,7 +249,7 @@ questions:
     choices: ["1965", "1967", "1969", "1971"]
     answer: 2
     difficulty: medium
-    explanation: "Il a réuni plus de 400 000 spectateurs dans l'État de New York."
+    explanation: "Il a réuni environ 400 000 spectateurs dans l'État de New York."
 
   - question: "Quelle fête musicale, qui a lieu chaque 21 juin, a été créée en France en 1982 ?"
     choices: [Nuit blanche, Journées du patrimoine, Nuit des musées, Fête de la musique]
@@ -298,11 +298,11 @@ questions:
     difficulty: medium
     explanation: "Il portait presque toujours des vêtements noirs."
 
-  - question: "Dans quelle ville américaine se trouve le berceau de la country music ?"
+  - question: "Dans quelle ville américaine se trouve le Grand Ole Opry ?"
     choices: [Nashville, Memphis, Austin, Bakersfield]
     answer: 0
     difficulty: medium
-    explanation: "Le Grand Ole Opry y est diffusé depuis 1925."
+    explanation: "Cette émission de radio y est diffusée depuis 1925."
 
   - question: "Quel chanteur jamaïcain est l'auteur de « No Woman, No Cry » ?"
     choices: [Peter Tosh, Jimmy Cliff, Bob Marley, Burning Spear]
@@ -371,7 +371,7 @@ questions:
     choices: [Léo Ferré, Georges Brassens, Jean Ferrat, Boris Vian]
     answer: 3
     difficulty: medium
-    explanation: "Boris Vian l'a interprétée lui-même, sur une musique de Harold Berg."
+    explanation: "La musique est de Harold Berg."
 
   - question: "Quel chanteur a sorti « Mistral gagnant » en 1985 ?"
     choices: [Daniel Balavoine, Renaud, Jean-Louis Aubert, Alain Bashung]
@@ -388,9 +388,9 @@ questions:
     choices: [Sylvie Vartan, France Gall, Françoise Hardy, Sheila]
     answer: 2
     difficulty: medium
-    explanation: "Ce titre a lancé sa carrière internationale."
+    explanation: "Ce titre a lancé sa carrière."
 
-  - question: "Quelle chanteuse a sorti « L'École est finie » en 1972 ?"
+  - question: "Quelle chanteuse a sorti « L'École est finie » en 1963 ?"
     choices: [Sheila, Sylvie Vartan, Dalida, Mireille Mathieu]
     answer: 0
     difficulty: easy

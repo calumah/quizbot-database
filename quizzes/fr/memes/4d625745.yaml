@@ -9,7 +9,7 @@ questions:
   - question: Quel mème montre un chat gris réclamant un cheeseburger avec une faute d'orthographe volontaire ?
     choices: [Nyan Cat, I Can Has Cheezburger, Grumpy Cat, Keyboard Cat]
     answer: 1
-    explanation: Le lolcat "I Can Has Cheezburger?" a donné naissance à tout le phénomène des lolcats en 2007.
+    explanation: Le lolcat "I Can Has Cheezburger?" a contribué à populariser les lolcats à partir de 2007.
   - question: En quelle année le site "I Can Has Cheezburger?" a-t-il été lancé ?
     choices: ["2005", "2007", "2010", "2012"]
     answer: 1
@@ -29,7 +29,7 @@ questions:
   - question: La phrase culte "All your base are belong to us" provient de quel jeu vidéo ?
     choices: [Zero Wing, Final Fantasy, Street Fighter, Contra]
     answer: 0
-    explanation: Cette traduction japonaise ratée vient de l'intro du jeu Zero Wing (1991).
+    explanation: Cette traduction japonaise ratée vient de l'intro de Zero Wing (version Mega Drive européenne, 1991).
   - question: Sur quelle plateforme le "Trollface" a-t-il été dessiné à l'origine en 2008 ?
     choices: ["4chan", "deviantART", "Reddit", "MySpace"]
     answer: 1
@@ -94,7 +94,7 @@ questions:
   - question: Le chef "Salt Bae", qui saupoudre le sel avec panache, se nomme en réalité comment ?
     choices: [Nusret Gökçe, Gordon Ramsay, Mehmet Öz, Ferran Adrià]
     answer: 0
-    explanation: Le restaurateur turc Nusret Gökçe est devenu viral fin 2017 pour son geste du sel.
+    explanation: Le restaurateur turc Nusret Gökçe est devenu viral début 2017 pour son geste du sel.
   - question: En 2015, quel débat viral portait sur la couleur réelle d'une robe ?
     choices: ["#TheDress", "#Yanny", "#Covfefe", "#Laurel"]
     answer: 0
@@ -117,7 +117,7 @@ questions:
   - question: Quel vidéaste français s'est imposé avec la série "Norman fait des vidéos" ?
     choices: [Cyprien, Norman, Squeezie, Rémi Gaillard]
     answer: 1
-    explanation: Norman Thavaud a lancé sa chaîne en 2011, pionnière du format humoristique YouTube FR.
+    explanation: Norman Thavaud a lancé sa chaîne au début des années 2010, pionnière de l'humour sur YouTube en France.
   - question: Dans le jargon internet francophone, qu'exprime "avoir le seum" ?
     choices: [Être très heureux, Être dégoûté ou frustré, Avoir très faim, Être fatigué]
     answer: 1
@@ -147,7 +147,7 @@ questions:
     choices: [Un NFT, Un DVD collector, Un livre, Un timbre]
     answer: 0
     explanation: La vidéo a été vendue comme NFT pour plus de 500 000 dollars.
-  - question: Sur les réseaux sociaux, que signifie "ratio" une réponse ?
+  - question: Sur les réseaux sociaux, que signifie « ratio » en réponse à un message ?
     choices: [Faire un calcul mathématique, Obtenir plus de likes que le post d'origine, Appliquer un filtre, Lancer un abonnement]
     answer: 1
     explanation: Un "ratio" désigne une réponse plus populaire que le message auquel elle répond, signe de désaveu.

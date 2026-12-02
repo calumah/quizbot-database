@@ -43,7 +43,7 @@ questions:
     answer: 3
     difficulty: hard
     explanation: "Blanka was raised in the Brazilian jungle after a plane crash."
-  - question: "Which Sony mascot is a purple dragon?"
+  - question: "Which purple dragon is the hero of a 1998 PlayStation platformer?"
     choices: [Spyro, Crash, Ratchet, Sly Cooper]
     answer: 0
     difficulty: medium

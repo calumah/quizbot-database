@@ -31,7 +31,7 @@ questions:
     choices: ["Fonzie", "Richie", "Potsie", "Ralph"]
     answer: 0
     difficulty: medium
-    explanation: "Interprété par Henry Winkler, Fonzie est le blouson de cuir emblématique de la série."
+    explanation: "Interprété par Henry Winkler, Fonzie est le héros au blouson de cuir de la série."
 
   - question: "Dans The Walking Dead, quel personnage se réveille seul dans un hôpital après un coma, dans un monde envahi par les zombies ?"
     choices: ["Daryl Dixon", "Rick Grimes", "Glenn Rhee", "Maggie Greene"]
@@ -63,17 +63,11 @@ questions:
     difficulty: hard
     explanation: "Interprété par Larry Hagman, J.R. est l'un des personnages les plus détestés de la télévision américaine."
 
-  - question: "Quel est le prénom du lieutenant Columbo, héros de la série américaine ?"
-    choices: ["Peter", "Lou", "Frank", "Tom"]
-    answer: 2
-    difficulty: hard
-    explanation: "Peter Falk l'a incarné pendant des décennies, avec son imperméable froissé et son cigare."
-
   - question: "Dans la série Le Bureau des légendes, quel service de renseignement français est au centre de l'intrigue ?"
     choices: ["DGSI", "DST", "SDECE", "DGSE"]
     answer: 3
     difficulty: hard
-    explanation: "La DGSE, service de renseignement extérieur, est diffusée sur Canal+."
+    explanation: "La série, diffusée sur Canal+, suit des agents de la DGSE, le service de renseignement extérieur."
 
   - question: "Dans quelle ville se déroule la série Plus belle la vie ?"
     choices: ["Marseille", "Lyon", "Nice", "Toulouse"]
@@ -97,7 +91,7 @@ questions:
   - question: "Koh-Lanta est l'adaptation française de quelle émission de télé-réalité américaine ?"
     choices: ["Big Brother", "Fear Factor", "The Amazing Race", "Survivor"]
     answer: 3
-    difficulty: hard
+    difficulty: medium
     explanation: "Des aventuriers isolés sur une île sont éliminés un par un."
 
   - question: "Qui incarne le roi Arthur dans la série Kaamelott ?"
@@ -125,10 +119,10 @@ questions:
     explanation: "Goldorak est l'adaptation française de UFO Robot Grendizer, créé par Go Nagai."
 
   - question: "Quel est le prénom du héros principal de la série Les Mystérieuses Cités d'or ?"
-    choices: ["Jason", "Esteban", "Tao", "Zia"]
-    answer: 0
+    choices: ["Mendoza", "Esteban", "Sancho", "Pedro"]
+    answer: 1
     difficulty: medium
-    explanation: "Jason part à la recherche des cités perdues avec Esteban, Tao et Zia."
+    explanation: "Esteban, jeune orphelin, part à la recherche des cités perdues avec Zia et Tao."
 
   - question: "Quel est le nom du héros principal de Dragon Ball ?"
     choices: ["Vegeta", "Son Goku", "Piccolo", "Freezer"]
@@ -148,8 +142,8 @@ questions:
     difficulty: easy
     explanation: "Elle transpose l'Odyssée d'Homère dans l'espace."
 
-  - question: "Dans quelle région française se trouve le fort de l'émission Fort Boyard ?"
-    choices: ["Charente-Maritime", "Bretagne", "Normandie", "Corse"]
+  - question: "Dans quel département français se trouve le fort de l'émission Fort Boyard ?"
+    choices: ["Charente-Maritime", "Finistère", "Calvados", "Haute-Corse"]
     answer: 0
     difficulty: medium
     explanation: "Le fort est situé entre l'île d'Aix et l'île d'Oléron, au large de La Rochelle."
@@ -167,7 +161,7 @@ questions:
     difficulty: easy
     explanation: "Will Smith, qui joue ce rôle, a lancé sa carrière avec cette sitcom."
 
-  - question: "Quel animateur a présenté Le Grand Échiquier sur Antenne 2 ?"
+  - question: "Quel animateur a créé et présenté Le Grand Échiquier de 1972 à 1989 ?"
     choices: ["Bernard Pivot", "Michel Drucker", "Pierre Desgraupes", "Jacques Chancel"]
     answer: 3
     difficulty: hard
@@ -306,7 +300,7 @@ questions:
     choices: ["Gungnir", "Mjolnir", "Excalibur", "Aegis"]
     answer: 1
     difficulty: medium
-    explanation: "Dans la mythologie nordique, seuls ceux jugés dignes peuvent le soulever."
+    explanation: "Dans les comics, seuls ceux jugés dignes peuvent le soulever."
 
   - question: "Quel est le nom du mentor des X-Men ?"
     choices: ["Nick Fury", "Magneto", "Charles Xavier", "Tony Stark"]
@@ -380,7 +374,7 @@ questions:
     difficulty: hard
     explanation: "Son fondateur, Hans Riegel, a donné à la marque un nom issu de son prénom et de sa ville."
 
-  - question: "Dans quel pays est fabriqué le chocolat Toblerone ?"
+  - question: "De quel pays est originaire le chocolat Toblerone ?"
     choices: ["Belgique", "Italie", "Suisse", "Autriche"]
     answer: 2
     difficulty: medium

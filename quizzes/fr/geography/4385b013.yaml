@@ -354,7 +354,7 @@ questions:
     difficulty: medium
     explanation: États-Unis. Le carré bleu compte autant d'étoiles que d'États dans l'Union.
 
-  - question: Quelles sont les couleurs du drapeau libyen ?
+  - question: Quelles sont les couleurs des trois bandes du drapeau libyen ?
     choices: ["Vert, blanc et noir", "Rouge, noir et vert", "Rouge, blanc et vert", "Noir, jaune et rouge"]
     answer: 1
     difficulty: hard
@@ -380,7 +380,7 @@ questions:
     choices: [Malte, Pologne, Autriche, Pérou]
     answer: 0
     difficulty: medium
-    explanation: Malte. La croix de Saint-Georges, décoration britannique pour acte de bravoure, est attribuée à l'île en 1942.
+    explanation: Malte. La George Cross, décoration britannique pour acte de bravoure, a été décernée à l'île en 1942.
 
   - question: Quelles sont, du haut vers le bas, les couleurs du drapeau bulgare ?
     choices: ["Rouge, blanc et vert", "Blanc, vert et rouge", "Bleu, blanc et rouge", "Blanc, bleu et rouge"]

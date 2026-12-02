@@ -35,7 +35,7 @@ questions:
     choices: [Metal Gear, Castlevania, Contra, Silent Hill]
     answer: 1
     difficulty: easy
-    explanation: "Castlevania est sorti en 1986 au Japon, sur Famicom (NES)."
+    explanation: "Castlevania est sorti en 1986 au Japon, sur Famicom Disk System."
   - question: "Le genre « metroidvania » tire son nom de la contraction de deux séries. Lesquelles ?"
     choices: [Metroid et Zelda, Mega Man et Castlevania, Metroid et Castlevania, Zelda et Castlevania]
     answer: 2
@@ -113,7 +113,7 @@ questions:
     answer: 0
     difficulty: hard
     explanation: "La PC Engine a été développée par NEC en collaboration avec Hudson Soft."
-  - question: "Quel accessoire de la NES, en forme de pistolet, servait à tirer sur des canards en carton dans Duck Hunt ?"
+  - question: "Quel accessoire de la NES, en forme de pistolet, servait à tirer sur des canards à l'écran dans Duck Hunt ?"
     choices: [Power Glove, Zapper, Game Genie, Four Score]
     answer: 1
     difficulty: easy
@@ -195,7 +195,7 @@ questions:
     choices: [Jordan Mechner, Tim Schafer, Will Wright, Warren Spector]
     answer: 0
     difficulty: hard
-    explanation: "Jordan Mechner a filmé ses propres mouvements pour animer le prince, par rotoscopie."
+    explanation: "Jordan Mechner a filmé son frère pour animer le prince, par rotoscopie."
   - question: "Quel auteur américain de romans d'espionnage a donné son nom à la licence Rainbow Six, éditée par Ubisoft ?"
     choices: [Robert Ludlum, Tom Clancy, John le Carré, Frederick Forsyth]
     answer: 1
@@ -230,7 +230,7 @@ questions:
     choices: [Keiji Inafune, Yoshinori Kitase, Tetsuya Nomura, Hidetaka Miyazaki]
     answer: 3
     difficulty: medium
-    explanation: "Hidetaka Miyazaki a dirigé Demon's Souls, avant Dark Souls et Elden Ring."
+    explanation: "Hidetaka Miyazaki a dirigé Dark Souls, Bloodborne et Elden Ring."
   - question: "Quel développeur est l'unique créateur de Stardew Valley (2016) ?"
     choices: [Eric Barone, Toby Fox, Phil Fish, Jonathan Blow]
     answer: 0

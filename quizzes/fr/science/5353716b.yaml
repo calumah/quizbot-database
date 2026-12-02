@@ -368,8 +368,8 @@ questions:
     difficulty: medium
     explanation: "Elle est exactement de 299 792,458 km/s."
 
-  - question: "Quelle est la plus petite particule de lumière ?"
-    choices: [Le quark, Le boson, Le lepton, Le photon]
+  - question: "Comment s'appelle la particule élémentaire qui constitue la lumière ?"
+    choices: [Le quark, Le neutrino, Le lepton, Le photon]
     answer: 3
     difficulty: medium
     explanation: "Un photon transporte une énergie proportionnelle à sa fréquence."
@@ -492,7 +492,7 @@ questions:
     difficulty: hard
     explanation: "Son symbole chimique est Au, du latin aurum."
 
-  - question: "Quelle particule, découverte au CERN en 2012, explique l'origine de la masse des autres ?"
+  - question: "Quelle particule, découverte au CERN en 2012, est associée au mécanisme qui donne leur masse aux autres ?"
     choices: [Le graviton, Le gluon, Le muon, Le boson de Higgs]
     answer: 3
     difficulty: hard

@@ -17,7 +17,7 @@ questions:
   - question: Which English poet wrote the epic Paradise Lost, published in 1667?
     choices: [John Donne, Edmund Spenser, John Milton, Andrew Marvell]
     answer: 2
-    difficulty: hard
+    difficulty: medium
     explanation: "Milton, blind by then, dictated the poem to amanuenses."
   - question: In Animal Farm, which pig is driven out by Napoleon and becomes his enemy?
     choices: [Squealer, Boxer, Old Major, Snowball]
@@ -58,7 +58,7 @@ questions:
     choices: [W. H. Auden, Dylan Thomas, Philip Larkin, Ted Hughes]
     answer: 1
     difficulty: medium
-    explanation: "Thomas wrote the poem in 1951 for his dying father."
+    explanation: "Thomas wrote the poem for his dying father; it was published in 1951."
   - question: Which playwright wrote Death of a Salesman in 1949?
     choices: [Tennessee Williams, "Eugene O'Neill", Arthur Miller, Edward Albee]
     answer: 2

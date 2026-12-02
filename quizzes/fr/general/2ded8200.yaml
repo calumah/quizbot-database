@@ -56,7 +56,7 @@ questions:
     difficulty: medium
     source: https://fr.wikipedia.org/wiki/Houmous
 
-  - question: "Quelle épice est la plus chère au poids ?"
+  - question: "Quelle épice, tirée des stigmates d'un crocus, est l'une des plus chères au monde ?"
     choices: [Vanille, Safran, Cardamome, Clou de girofle]
     answer: 1
     difficulty: easy
@@ -85,7 +85,7 @@ questions:
   - question: "Combien de jours compte une année bissextile ?"
     choices: ["364", "365", "367", "366"]
     answer: 3
-    difficulty: medium
+    difficulty: easy
 
   - question: "Combien de mois de l'année comptent 31 jours ?"
     choices: ["7", "5", "6", "8"]
@@ -164,7 +164,7 @@ questions:
     difficulty: easy
 
   - question: "Quel symbole représente la justice ?"
-    choices: [Une épée, Une balance, Une couronne, Une torche]
+    choices: [Un sablier, Une balance, Une couronne, Une torche]
     answer: 1
     difficulty: easy
 
@@ -202,7 +202,7 @@ questions:
     source: https://fr.wikipedia.org/wiki/Cédille
 
   - question: "Quel signe relie les mots de « arc-en-ciel » ou « peut-être » ?"
-    choices: [Le tiret, "L'apostrophe", "Le trait d'union", "La virgule"]
+    choices: [Les guillemets, "L'apostrophe", "Le trait d'union", "La virgule"]
     answer: 2
     difficulty: hard
 
@@ -237,7 +237,7 @@ questions:
   - question: "Combien de cartes compte un jeu de cartes standard, sans jokers ?"
     choices: ["32", "54", "78", "52"]
     answer: 3
-    difficulty: medium
+    difficulty: easy
 
   - question: "Comment appelle-t-on une période de cent ans ?"
     choices: [Siècle, Décennie, Lustre, Millénaire]
@@ -247,12 +247,12 @@ questions:
   - question: "Combien de degrés mesure un angle droit ?"
     choices: ["45", "180", "90", "360"]
     answer: 2
-    difficulty: medium
+    difficulty: easy
 
   - question: "Combien de grammes contient un kilogramme ?"
     choices: ["100", "1 000", "500", "10 000"]
     answer: 1
-    difficulty: medium
+    difficulty: easy
 
   - question: "Combien de secondes dure une heure ?"
     choices: ["60", "360", "1 200", "3 600"]
@@ -307,11 +307,11 @@ questions:
     answer: 0
     difficulty: easy
 
-  - question: "D'où vient le croissant ?"
+  - question: "Dans quel pays est né l'ancêtre du croissant, le kipferl ?"
     choices: [France, Italie, Autriche, Belgique]
     answer: 2
     difficulty: hard
-    explanation: "Son ancêtre, le kipferl, est une viennoiserie autrichienne ; la version feuilletée est française."
+    explanation: "Le kipferl est une viennoiserie autrichienne ; la version feuilletée est née en France."
     source: https://fr.wikipedia.org/wiki/Croissant_(viennoiserie)
 
   - question: "Quelle couleur est traditionnellement associée au deuil en Chine ?"
@@ -399,7 +399,7 @@ questions:
   - question: "Que vaut le chiffre romain X ?"
     choices: ["5", "10", "50", "100"]
     answer: 1
-    difficulty: medium
+    difficulty: easy
 
   - question: "Combien de chambres possède le cœur humain ?"
     choices: ["2", "3", "5", "4"]

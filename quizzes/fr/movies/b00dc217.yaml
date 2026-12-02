@@ -25,7 +25,7 @@ questions:
   - question: En quelle année est sorti Autant en emporte le vent, avec sa réplique « Après tout, demain est un autre jour » ?
     choices: ["1935", "1939", "1945", "1951"]
     answer: 1
-    explanation: Sorti en 1939, il détient le record absolu de recettes ajustées à l'inflation.
+    explanation: Sorti en 1939, il reste l'un des plus gros succès de l'histoire du cinéma en recettes ajustées à l'inflation.
   - question: Quel comédien britannique a réalisé et joué dans Les Temps modernes (1936) ?
     choices: [Buster Keaton, Charlie Chaplin, Harold Lloyd, Stan Laurel]
     answer: 1
@@ -82,7 +82,7 @@ questions:
     choices: [Joaquin Phoenix, Jack Nicholson, Heath Ledger, Jared Leto]
     answer: 2
     explanation: Heath Ledger, décédé en 2008, a été récompensé à titre posthume.
-  - question: Quel film conclut la saga Infinity du MCU en 2019 et a brièvement détrôné Avatar au box-office ?
+  - question: Quel film du MCU, sorti en 2019, a brièvement détrôné Avatar au box-office mondial ?
     choices: ["Avengers: Infinity War", "Avengers: Endgame", "Captain Marvel", "Spider-Man: No Way Home"]
     answer: 1
     explanation: "Avengers: Endgame a réuni des dizaines de super-héros."
@@ -107,9 +107,9 @@ questions:
   # --- Cinéma — Réalisateurs et cinéma d'auteur ---
 
   - question: Quel réalisateur a signé Pulp Fiction, Palme d'or à Cannes en 1994 ?
-    choices: [Martin Scorsese, Quentin Tarantino, Coen Brothers, Paul Thomas Anderson]
+    choices: [Martin Scorsese, Quentin Tarantino, Les frères Coen, Paul Thomas Anderson]
     answer: 1
-    explanation: Quentin Tarantino, pour son deuxième long-métrage.
+    explanation: Quentin Tarantino, avec John Travolta et Uma Thurman.
   - question: Quel film sud-coréen de Bong Joon-ho a remporté la Palme d'or 2019 puis l'Oscar du meilleur film ?
     choices: [Old Boy, Parasite, Burning, Memories of Murder]
     answer: 1

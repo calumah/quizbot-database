@@ -14,7 +14,7 @@ questions:
     choices: ["HyperText Transfer Protocol", "High Transfer Text Protocol", "HyperText Transmission Process", "Home Text Transfer Protocol"]
     answer: 0
     explanation: HTTP est le protocole de transfert hypertexte utilisé par le web.
-  - question: Quel fut le premier navigateur web grand public à popularité massive, lancé en 1994 ?
+  - question: Quel navigateur, lancé en 1994, a dominé le web au milieu des années 1990 ?
     choices: [Internet Explorer, Netscape Navigator, Mozilla Firefox, Opera]
     answer: 1
     explanation: Netscape Navigator a dominé le marché des navigateurs au milieu des années 1990 avant la montée d'Internet Explorer.
@@ -72,7 +72,7 @@ questions:
   - question: Quelle entreprise chinoise édite l'application TikTok ?
     choices: [Tencent, ByteDance, Alibaba, Baidu]
     answer: 1
-    explanation: TikTok est développé par la société chinoise ByteDance, lancée à l'international en 2017.
+    explanation: TikTok est développé par la société chinoise ByteDance et s'est déployé à l'international à partir de 2017.
   - question: Sur quel réseau social le format éphémère des « Stories » a-t-il été popularisé en premier ?
     choices: [Instagram, Facebook, Snapchat, WhatsApp]
     answer: 2
@@ -101,7 +101,7 @@ questions:
     choices: [Boards, Subreddits, Threads, Channels]
     answer: 1
     explanation: Les subreddits sont les forums thématiques de Reddit, préfixés par « r/ ».
-  - question: Quel réseau social fondé en 2010 et racheté par Facebook en 2012 pour 1 milliard de dollars a lancé le filtre photo de masse ?
+  - question: Quel réseau social fondé en 2010, racheté par Facebook en 2012 pour 1 milliard de dollars, a popularisé les filtres photo ?
     choices: [Flickr, Instagram, Vine, Pinterest]
     answer: 1
     explanation: Instagram a été racheté par Facebook en 2012 pour environ 1 milliard de dollars.
@@ -116,10 +116,10 @@ questions:
     choices: ["Me at the zoo", "Charlie bit my finger", "Gangnam Style", "Evolution of Dance"]
     answer: 0
     explanation: « Me at the zoo », filmée par le cofondateur Jawed Karim, est la première vidéo publiée sur YouTube.
-  - question: Comment appelle-t-on une image ou vidéo humoristique qui se propage virialement sur internet ?
-    choices: [Un meme, Un troll, Un spam, Un bot]
+  - question: Comment appelle-t-on une image ou vidéo humoristique qui se propage de façon virale sur internet ?
+    choices: [Un mème, Un troll, Un spam, Un bot]
     answer: 0
-    explanation: Un meme est un contenu humoristique viral qui se décline et se partage massivement.
+    explanation: Un mème est un contenu humoristique viral qui se décline et se partage massivement.
   - question: Sur Twitch, comment nomme-t-on les abonnements payants mensuels à une chaîne ?
     choices: [Les follows, Les subs, Les bits, Les raids]
     answer: 1
@@ -148,10 +148,10 @@ questions:
     choices: ["Il a été supprimé", "Il s'est diffusé très rapidement et massivement", "Il contient un virus", "Il est payant"]
     answer: 1
     explanation: Un contenu viral se propage très vite de partage en partage, à grande échelle.
-  - question: Quel créateur américain est devenu célèbre pour ses vidéos à gros budget et défis à récompenses, battant le record d'abonnés YouTube ?
+  - question: Quel créateur américain, célèbre pour ses vidéos à gros budget et ses défis à récompenses, est devenu en 2024 la chaîne la plus abonnée de YouTube ?
     choices: [Logan Paul, MrBeast, KSI, Dream]
     answer: 1
-    explanation: MrBeast (Jimmy Donaldson) est devenu la chaîne la plus abonnée de YouTube grâce à ses vidéos à gros budget.
+    explanation: MrBeast (Jimmy Donaldson) a dépassé la chaîne T-Series en juin 2024.
   - question: Dans le vocabulaire des forums, que signifie « TL;DR » ?
     choices: ["Talk Later Don't Reply", "Too Long; Didn't Read", "Totally Loved; Definitely Right", "This Link; Direct Route"]
     answer: 1

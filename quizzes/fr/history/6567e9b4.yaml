@@ -211,11 +211,11 @@ questions:
     explanation: "Il accorde la liberté de culte aux protestants ; Louis XIV le révoque en 1685."
     source: https://fr.wikipedia.org/wiki/%C3%89dit_de_Nantes
 
-  - question: "Quel roi fait construire le château de Versailles ?"
+  - question: "Quel roi installe la cour à Versailles en 1682 ?"
     choices: ["Louis XIII", "Louis XV", "Louis XIV", "Louis XVI"]
     answer: 2
     difficulty: medium
-    explanation: "Il y installe la cour et le gouvernement en 1682."
+    explanation: "Il agrandit le château et y installe la cour et le gouvernement."
     source: https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Versailles
 
   - question: "Quel cardinal est le principal ministre de Louis XIII de 1624 à 1642 ?"
@@ -273,7 +273,7 @@ questions:
     choices: ["1799", "1809", "1805", "1812"]
     answer: 2
     difficulty: hard
-    explanation: "Napoléon y bat les armées austro-russes, dite bataille des trois empereurs."
+    explanation: "Napoléon y bat les armées austro-russes lors de la « bataille des trois empereurs »."
     source: https://fr.wikipedia.org/wiki/Bataille_d%27Austerlitz
 
   - question: "Quelle bataille du 18 juin 1815 marque la défaite de Napoléon ?"
@@ -294,7 +294,7 @@ questions:
     choices: ["Le louis d'or", "Le franc germinal", "L'écu", "La livre tournois"]
     answer: 1
     difficulty: hard
-    explanation: "Il vaut 5 grammes d'argent fin."
+    explanation: "Il pèse 5 grammes d'argent au titre de 900 millièmes."
 
   - question: "Comment appelle-t-on les journées de juillet 1830 qui renversent Charles X ?"
     choices: ["Les Trois Mousquetaires", "Les Trois Glorieuses", "Les Trois Ordres", "Les Trois Piliers"]
@@ -393,11 +393,11 @@ questions:
     difficulty: easy
     explanation: "Il est signé le 11 novembre 1918 à Rethondes."
 
-  - question: "Quelle grande bataille de 1916, la plus longue de la Première Guerre mondiale, a lieu autour de Verdun ?"
+  - question: "Quelle bataille de 1916, la plus longue de la Première Guerre mondiale, oppose Français et Allemands pendant près de dix mois ?"
     choices: ["La Somme", "Verdun", "Le Chemin des Dames", "La Marne"]
     answer: 1
     difficulty: medium
-    explanation: "Elle dure de février à décembre 1916 sur la rive droite de la Meuse."
+    explanation: "Elle dure de février à décembre 1916 autour de Verdun, sur la Meuse."
     source: https://fr.wikipedia.org/wiki/Bataille_de_Verdun
 
   - question: "Quel général commande la défense de Verdun en 1916 avant de présider le régime de Vichy ?"
@@ -446,11 +446,11 @@ questions:
     explanation: "Elle porte le nom de la ministre de la Santé, Simone Veil."
     source: https://fr.wikipedia.org/wiki/Loi_Veil
 
-  - question: "En quelle année la Communauté européenne du charbon et de l'acier est-elle instituée ?"
+  - question: "En quelle année est signé le traité de Paris qui institue la Communauté européenne du charbon et de l'acier ?"
     choices: ["1951", "1945", "1957", "1965"]
     answer: 0
     difficulty: hard
-    explanation: "Initiée par Robert Schuman et Jean Monnet, elle précède le traité de Rome."
+    explanation: "Proposée par Robert Schuman en 1950, elle précède le traité de Rome de 1957."
 
   - question: "Quelle ville japonaise est détruite par la première bombe atomique utilisée en guerre, en août 1945 ?"
     choices: ["Nagasaki", "Kyoto", "Hiroshima", "Tokyo"]
@@ -458,7 +458,7 @@ questions:
     difficulty: easy
     explanation: "Nagasaki est frappée trois jours plus tard."
 
-  - question: "Quel mur tombe à Berlin en novembre 1989 ?"
+  - question: "Quel mur, symbole de la guerre froide, s'ouvre le 9 novembre 1989 ?"
     choices: ["Le mur de Berlin", "Le mur de Chine", "La ligne Maginot", "Le mur d'Hadrien"]
     answer: 0
     difficulty: easy
@@ -503,7 +503,7 @@ questions:
     choices: ["Youri Gagarine", "Neil Armstrong", "John Glenn", "Alan Shepard"]
     answer: 1
     difficulty: easy
-    explanation: "Il pose le pied sur la Lune le 21 juillet 1969."
+    explanation: "Il pose le pied sur la Lune dans la nuit du 20 au 21 juillet 1969."
     source: https://fr.wikipedia.org/wiki/Neil_Armstrong
 
   - question: "En quelle année éclate la crise des missiles de Cuba ?"

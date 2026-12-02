@@ -119,7 +119,7 @@ questions:
   - question: "Which 1919 treaty imposed peace terms on Germany after World War I?"
     choices: ["Treaty of Trianon", "Treaty of Versailles", "Treaty of Sèvres", "Treaty of Rapallo"]
     answer: 1
-    difficulty: hard
+    difficulty: medium
     explanation: "It was signed in the Hall of Mirrors at the Palace of Versailles on 28 June 1919."
     source: https://en.wikipedia.org/wiki/Treaty_of_Versailles
 

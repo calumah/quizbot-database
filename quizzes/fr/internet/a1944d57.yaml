@@ -203,7 +203,7 @@ questions:
     answer: 2
     difficulty: easy
 
-  - question: "Quelle chaîne de streaming vidéo a été rachetée par Amazon en 2014 ?"
+  - question: "Quelle plateforme de streaming vidéo a été rachetée par Amazon en 2014 ?"
     choices: [Twitch, Dailymotion, Vimeo, Mixer]
     answer: 0
     difficulty: easy
@@ -280,7 +280,7 @@ questions:
     answer: 0
     difficulty: medium
 
-  - question: "Quel est le nom du mème du chien shiba, popularisé vers 2013 avec des textes colorés en comic sans ?"
+  - question: "Quel est le nom du mème du chien shiba, popularisé vers 2013 avec des textes colorés en Comic Sans ?"
     choices: [Akita, Corgi, Doge, Husky]
     answer: 2
     difficulty: medium
@@ -290,7 +290,7 @@ questions:
     answer: 3
     difficulty: medium
 
-  - question: "Quel mème de 2013, mettant en scène des danseurs déguisés qui s'agitent à tour de rôle, a donné lieu à des milliers de versions ?"
+  - question: "Quel mème de 2013, montrant un danseur seul puis tout un groupe déguisé qui s'agite sur un extrait de musique, a donné lieu à des milliers de versions ?"
     choices: [Gangnam Style, "Harlem Shake", Macarena, Floss]
     answer: 1
     difficulty: medium
@@ -315,7 +315,7 @@ questions:
     answer: 3
     difficulty: medium
 
-  - question: "Quel lycéen québécois, diffusé en 2003 après avoir été filmé en train de mimer un sabre laser, est devenu le mème « Star Wars Kid » ?"
+  - question: "Quelle vidéo virale de 2003 montre un lycéen québécois mimant un combat au sabre laser ?"
     choices: ["Numa Numa", "Chocolate Rain", "Star Wars Kid", "Charlie bit my finger"]
     answer: 2
     difficulty: hard

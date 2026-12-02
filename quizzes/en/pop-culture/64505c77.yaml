@@ -29,7 +29,7 @@ questions:
     explanation: "Written by John Cleese and Connie Booth, the series aired on the BBC in 1975 and 1979."
     source: https://en.wikipedia.org/wiki/Fawlty_Towers
 
-  - question: "In Parks and Recreation, what is Leslie Knope's job?"
+  - question: "In the first season of Parks and Recreation, what is Leslie Knope's job?"
     choices: ["Journalist", "Deputy director of the Parks Department", "Nurse", "Teacher"]
     answer: 1
     difficulty: medium
@@ -62,7 +62,7 @@ questions:
     answer: 2
     difficulty: easy
 
-  - question: "Which alien species does Mr. Spock belong to in Star Trek?"
+  - question: "Mr. Spock is half-human and half which alien species in Star Trek?"
     choices: ["Klingon", "Romulan", "Ferengi", "Vulcan"]
     answer: 3
     difficulty: medium

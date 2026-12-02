@@ -93,7 +93,7 @@ questions:
     choices: ["The Big Lebowski", "Fargo", "O Brother, Where Art Thou?", "Barton Fink"]
     answer: 0
     difficulty: medium
-    explanation: "The Dude is loosely inspired by a real Los Angeles activist."
+    explanation: "The Dude is partly inspired by Jeff Dowd, a film producer and former activist."
     source: "https://en.wikipedia.org/wiki/The_Big_Lebowski"
 
   - question: "Which comic-book writer made cameo appearances in most Marvel Cinematic Universe films, starting with Iron Man (2008)?"
@@ -114,7 +114,7 @@ questions:
     choices: ["Leon Kowalski", "Roy Batty", "Pris Stratton", "Zhora"]
     answer: 1
     difficulty: hard
-    explanation: "Hauer improvised the famous 'tears in rain' speech."
+    explanation: "Hauer is credited with the famous closing lines of the 'tears in rain' speech."
 
   - question: "Who directed The Third Man (1949)?"
     choices: ["Carol Reed", "Alfred Hitchcock", "David Lean", "Michael Powell"]

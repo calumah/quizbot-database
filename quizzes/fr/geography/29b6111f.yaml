@@ -19,7 +19,7 @@ questions:
     choices: ["Canada", "Chine", "Russie", "États-Unis"]
     answer: 2
     difficulty: easy
-    explanation: "La Russie s'étend sur deux continents et plus de onze fuseaux horaires."
+    explanation: "La Russie s'étend sur deux continents et onze fuseaux horaires."
 
   - question: "Quelle est la capitale du Japon ?"
     choices: ["Kyoto", "Osaka", "Nagoya", "Tokyo"]
@@ -31,7 +31,7 @@ questions:
     choices: ["Seine", "Rhône", "Marne", "Loire"]
     answer: 0
     difficulty: easy
-    explanation: "La Seine traverse Paris d'est en ouest, et la Marne s'y jette à Charenton-le-Pont."
+    explanation: "La Seine traverse Paris ; la Marne la rejoint juste en amont, à Charenton-le-Pont."
 
   - question: "Quelle est la capitale de l'Espagne ?"
     choices: ["Barcelone", "Madrid", "Séville", "Valence"]
@@ -63,7 +63,7 @@ questions:
   - question: "Quel est le plus grand pays d'Amérique du Sud par sa superficie ?"
     choices: ["Argentine", "Pérou", "Brésil", "Colombie"]
     answer: 2
-    difficulty: hard
+    difficulty: easy
     explanation: "Le Brésil couvre près de la moitié du sous-continent et partage ses frontières avec presque tous ses voisins."
 
   - question: "Quelle est la capitale de l'Allemagne ?"
@@ -133,18 +133,18 @@ questions:
   - question: "Quelle est la capitale de l'Argentine ?"
     choices: ["Santiago", "Montevideo", "Asunción", "Buenos Aires"]
     answer: 3
-    difficulty: hard
+    difficulty: easy
 
   - question: "Quelle est la capitale de l'Inde ?"
     choices: ["New Delhi", "Mumbai", "Calcutta", "Bangalore"]
     answer: 0
-    difficulty: hard
+    difficulty: medium
 
   - question: "Quel est le plus haut sommet d'Afrique ?"
     choices: ["Mont Kenya", "Kilimandjaro", "Toubkal", "Ruwenzori"]
     answer: 1
     difficulty: medium
-    explanation: "Le Kilimandjaro, en Tanzanie, culmine à près de 5 900 mètres et est un volcan éteint."
+    explanation: "Le Kilimandjaro, en Tanzanie, culmine à près de 5 900 mètres et est un volcan endormi."
 
   - question: "Quel est le pays le plus petit du monde par sa superficie ?"
     choices: ["Monaco", "Saint-Marin", "Vatican", "Liechtenstein"]
@@ -154,7 +154,7 @@ questions:
   - question: "Quelle est la capitale du Kenya ?"
     choices: ["Mombasa", "Kampala", "Addis-Abeba", "Nairobi"]
     answer: 3
-    difficulty: hard
+    difficulty: medium
 
   - question: "Quelle est la capitale de l'Éthiopie ?"
     choices: ["Addis-Abeba", "Nairobi", "Khartoum", "Kampala"]
@@ -165,7 +165,7 @@ questions:
   - question: "Quelle est la capitale de la Nouvelle-Zélande ?"
     choices: ["Auckland", "Wellington", "Christchurch", "Dunedin"]
     answer: 1
-    difficulty: hard
+    difficulty: medium
     explanation: "Auckland est la plus grande ville du pays, mais Wellington en est la capitale politique."
 
   - question: "Dans quelle mer le Danube se jette-t-il ?"
@@ -192,7 +192,7 @@ questions:
   - question: "Quelle est la capitale de la Belgique ?"
     choices: ["Anvers", "Gand", "Bruxelles", "Liège"]
     answer: 2
-    difficulty: hard
+    difficulty: easy
     explanation: "Bruxelles accueille aussi le siège des principales institutions de l'Union européenne."
 
   - question: "Quelle est la capitale des Pays-Bas ?"
@@ -214,7 +214,7 @@ questions:
   - question: "Quelle est la capitale de l'Irlande ?"
     choices: ["Cork", "Galway", "Dublin", "Limerick"]
     answer: 2
-    difficulty: hard
+    difficulty: medium
 
   - question: "Quelle est la capitale de la Pologne ?"
     choices: ["Cracovie", "Gdańsk", "Poznań", "Varsovie"]
@@ -296,7 +296,7 @@ questions:
     choices: ["Léman", "Bourget", "Annecy", "Paladru"]
     answer: 1
     difficulty: hard
-    explanation: "Le lac du Bourget, en Savoie, est le plus grand lac naturel de France ; le Léman est partagé avec la Suisse."
+    explanation: "Le lac du Bourget, en Savoie, est le plus grand lac naturel entièrement français ; le Léman est partagé avec la Suisse."
 
   - question: "Quelle est la capitale du Nigeria ?"
     choices: ["Lagos", "Kano", "Abuja", "Ibadan"]
@@ -340,7 +340,7 @@ questions:
   - question: "Quelle est la capitale de la Thaïlande ?"
     choices: ["Hanoï", "Bangkok", "Manille", "Jakarta"]
     answer: 1
-    difficulty: hard
+    difficulty: medium
 
   - question: "Dans quel océan se trouve l'île de Madagascar ?"
     choices: ["Atlantique", "Pacifique", "Indien", "Arctique"]
@@ -352,7 +352,7 @@ questions:
     answer: 3
     difficulty: medium
 
-  - question: "Quelle est la plus grande île de la mer Égée ?"
+  - question: "Quelle est la plus grande île de Grèce ?"
     choices: ["Crète", "Rhodes", "Eubée", "Naxos"]
     answer: 0
     difficulty: medium
@@ -372,7 +372,7 @@ questions:
     choices: ["Chimborazo", "Huascarán", "Ojos del Salado", "Aconcagua"]
     answer: 3
     difficulty: hard
-    explanation: "L'Aconcagua, en Argentine, culmine à près de 6 962 mètres."
+    explanation: "L'Aconcagua, en Argentine, culmine à environ 6 960 mètres."
 
   - question: "Quel désert couvre une grande partie du nord du Chili ?"
     choices: ["Atacama", "Namib", "Kalahari", "Gobi"]
@@ -385,7 +385,7 @@ questions:
     difficulty: hard
 
   - question: "Quel fleuve forme une partie de la frontière entre la Slovaquie et la Hongrie ?"
-    choices: ["Tisza", "Drave", "Danube", "Oder"]
+    choices: ["Vistule", "Drave", "Danube", "Oder"]
     answer: 2
     difficulty: hard
 

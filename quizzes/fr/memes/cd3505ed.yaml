@@ -16,7 +16,7 @@ questions:
     explanation: "Créé par Christopher Poole, ce forum anonyme est à l'origine de nombreux mèmes."
     source: https://fr.wikipedia.org/wiki/4chan
 
-  - question: "Quel réseau social lancé en 2006 a pour logo un oiseau bleu ?"
+  - question: "Quel réseau social lancé en 2006 avait pour logo un oiseau bleu ?"
     choices: ["Tumblr", "Snapchat", "Twitter", "Instagram"]
     answer: 2
     difficulty: easy
@@ -269,7 +269,7 @@ questions:
     difficulty: medium
     explanation: "Ce personnage muet, né à la télévision, a inspiré de nombreuses séquences virales."
 
-  - question: "Le ringtone « Crazy Frog », tube des années 2000, reprend quelle mélodie de film ?"
+  - question: "La sonnerie « Crazy Frog », tube des années 2000, reprend quelle mélodie de film ?"
     choices: ["Sweet Child O' Mine", "Kashmir", "Eye of the Tiger", "Axel F"]
     answer: 3
     difficulty: hard
@@ -295,7 +295,7 @@ questions:
     difficulty: hard
     explanation: "Ce « Konami Code », apparu dans Gradius, est surtout connu pour Contra (1988), où il donnait 30 vies sur NES."
 
-  - question: "Le refrain de « All Star », devenu un mème, est chanté par quel groupe au générique de Shrek ?"
+  - question: "Le refrain de « All Star », devenu un mème, est chanté par quel groupe dans la scène d'ouverture de Shrek ?"
     choices: ["Blink-182", "The Offspring", "Green Day", "Smash Mouth"]
     answer: 3
     difficulty: hard
@@ -498,7 +498,7 @@ questions:
     source: https://fr.wikipedia.org/wiki/Die_Hard
 
   - question: "« Mon précieux » est la phrase obsédante prononcée par quel personnage de Tolkien ?"
-    choices: ["Sauron", "Saroumane", "Bilbo", "Gollum"]
+    choices: ["Sauron", "Saroumane", "Boromir", "Gollum"]
     answer: 3
     difficulty: medium
     explanation: "Gollum répète sans cesse ces mots en parlant de l'Anneau unique."

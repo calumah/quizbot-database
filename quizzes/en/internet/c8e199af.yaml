@@ -55,7 +55,7 @@ questions:
     choices: [Kick, Twitch, Mixer, YouTube Gaming]
     answer: 1
 
-  - question: Which of these were founded by Mark Zuckerberg?
+  - question: Which of these was co-founded by Mark Zuckerberg?
     choices: [Facebook, WhatsApp, Instagram, Threads]
     answer: 0
     explanation: Facebook was co-founded by Zuckerberg; WhatsApp and Instagram were acquired, and Threads was launched by Meta.

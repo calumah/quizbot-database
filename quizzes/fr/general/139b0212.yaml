@@ -14,7 +14,7 @@ questions:
   - question: Quelle planète possède le plus de lunes connues ?
     choices: [Jupiter, Saturne, Uranus, Neptune]
     answer: 1
-    explanation: Saturne, qui a largement dépassé Jupiter avec plus de 270 lunes confirmées.
+    explanation: Saturne, qui a dépassé Jupiter avec plus de 200 lunes confirmées.
 
   - question: Combien d'os compte le squelette d'un adulte ?
     choices: ["186", "206", "226", "256"]
@@ -86,7 +86,7 @@ questions:
   - question: Lesquels de ces animaux sont des mammifères ?
     choices: [Dauphin, Requin, Chauve-souris, Pingouin]
     answer: [0, 2]
-    explanation: Plusieurs réponses étaient acceptées — un seul vote suffit pour marquer les points.
+    explanation: Le dauphin et la chauve-souris sont des mammifères ; le requin est un poisson et le pingouin un oiseau.
 
   - question: En quelle année a eu lieu le premier pas sur la Lune ?
     choices: ["1965", "1969", "1972", "1975"]

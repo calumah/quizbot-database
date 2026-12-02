@@ -52,7 +52,7 @@ questions:
     choices: [Liberia, Singapore, Malaysia, Chile]
     answer: 2
     difficulty: medium
-    explanation: The yellow star has 14 points, for the 13 states and the federal government.
+    explanation: The yellow star has 14 points, for the 13 states and the federal territories.
 
   - question: Which tree appears on the flag of Lebanon?
     choices: [Olive tree, Palm tree, Oak, Cedar]
@@ -78,11 +78,11 @@ questions:
 
   - question: Which country does this flag belong to?
     image: https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Flag_of_Trinidad_and_Tobago.svg/330px-Flag_of_Trinidad_and_Tobago.svg.png
-    image_alt: Red field with a white diagonal band edged in black
+    image_alt: Red field with a black diagonal band edged in white
     choices: [Bahrain, Sudan, Trinidad and Tobago, Vietnam]
     answer: 2
     difficulty: hard
-    explanation: The flag has a diagonal band, edged in black, across a red field.
+    explanation: The flag has a black diagonal band, edged in white, across a red field.
 
   - question: What is the main colour of the flag of Saudi Arabia?
     choices: [Red, Black, White, Green]

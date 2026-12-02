@@ -8,8 +8,8 @@ questions:
     difficulty: easy
     explanation: "La séance a eu lieu au Grand Café, boulevard des Capucines."
 
-  - question: "Quel film de Georges Méliès (1902) montre une fusée qui se plante dans l'œil de la Lune ?"
-    choices: ["Cendrillon", "Le Dîner de démolition", "L'Homme à la tête en caoutchouc", "Le Voyage dans la Lune"]
+  - question: "Quel film de Georges Méliès (1902) montre un obus qui se plante dans l'œil de la Lune ?"
+    choices: ["Cendrillon", "Le Voyage à travers l'impossible", "L'Homme à la tête en caoutchouc", "Le Voyage dans la Lune"]
     answer: 3
     difficulty: medium
     explanation: "Ce film fait partie des tout premiers films de science-fiction de l'histoire."
@@ -62,7 +62,7 @@ questions:
     choices: ["Jean-Pierre Cassel", "Jean-Paul Belmondo", "Pierre Étaix", "Jean-Pierre Léaud"]
     answer: 3
     difficulty: medium
-    explanation: "Le personnage revient dans quatre longs-métrages de Truffaut, de 1959 à 1979."
+    explanation: "Jean-Pierre Léaud joue le personnage dès Les Quatre Cents Coups (1959)."
 
   - question: "Dans Vivre sa vie (1962) de Jean-Luc Godard, quel est le prénom du personnage joué par Anna Karina ?"
     choices: ["Juliette", "Cléo", "Patricia", "Nana"]
@@ -94,7 +94,7 @@ questions:
     choices: ["Subway", "Nikita", "Le Grand Bleu", "Angel-A"]
     answer: 2
     difficulty: medium
-    explanation: "Le film a été un immense succès en salles, en France comme à l'étranger."
+    explanation: "Le film a été un immense succès en salles en France."
 
   - question: "Qui joue le rôle principal du Fabuleux Destin d'Amélie Poulain (2001) ?"
     choices: ["Sophie Marceau", "Juliette Binoche", "Audrey Tautou", "Emmanuelle Béart"]
@@ -145,7 +145,7 @@ questions:
     difficulty: medium
     explanation: "Francis Veber a aussi signé La Chèvre et Les Compères, deux grands succès de la comédie française."
 
-  - question: "Quel film de Claude Berri (1986) adapte Marcel Pagnol avec Gérard Depardieu et Yves Montand ?"
+  - question: "Quel film de Claude Berri (1986), premier volet de L'Eau des collines d'après Marcel Pagnol, réunit Gérard Depardieu et Yves Montand ?"
     choices: ["Manon des sources", "Tchao Pantin", "Le Grand Blond", "Jean de Florette"]
     answer: 3
     difficulty: hard
@@ -157,7 +157,7 @@ questions:
     difficulty: medium
     explanation: "Le film suit des chauffeurs qui transportent de la nitroglycérine, avec Yves Montand et Charles Vanel."
 
-  - question: "Quelle trilogie de Marcel Pagnol, tournée à Marseille, réunit Marius, Fanny et César ?"
+  - question: "Quelle trilogie de Marcel Pagnol, située à Marseille, réunit Marius, Fanny et César ?"
     choices: ["La Trilogie marseillaise", "La Trilogie provençale", "La Trilogie du Panier", "La Trilogie du Vieux-Port"]
     answer: 0
     difficulty: medium
@@ -252,13 +252,13 @@ questions:
     choices: ["Jean Gabin et Lino Ventura", "Pierre Richard et Gérard Depardieu", "Bourvil et Louis de Funès", "Coluche et Thierry Lhermitte"]
     answer: 2
     difficulty: easy
-    explanation: "Bourvil y incarne Augustin Bouvier, un peintre en bâtiment."
+    explanation: "Bourvil y incarne Augustin Bouvet, un peintre en bâtiment."
 
-  - question: "Dans Les Visiteurs (1993), quel est le nom du personnage joué par Jean Reno ?"
+  - question: "Dans Les Visiteurs (1993), quel est le nom du chevalier médiéval joué par Jean Reno ?"
     choices: ["Godefroy de Montmirail", "Jacquouille la Fripouille", "Hubert de Montmirail", "Ginette"]
     answer: 0
     difficulty: easy
-    explanation: "Le film a eu une suite, Les Visiteurs en Amérique (2000)."
+    explanation: "Jean Reno joue aussi son descendant, Hubert, dans le Paris contemporain."
 
   - question: "Quel film de Jacques Audiard (2009), avec Tahar Rahim, a obtenu le Grand Prix du Festival de Cannes ?"
     choices: ["De rouille et d'os", "Un prophète", "Dheepan", "Les Frères Sisters"]
@@ -425,7 +425,7 @@ questions:
   - question: "Quel personnage de Star Wars est le père de Luke Skywalker ?"
     choices: ["Dark Vador", "Obi-Wan Kenobi", "Han Solo", "Yoda"]
     answer: 0
-    difficulty: medium
+    difficulty: easy
     explanation: "La révélation a lieu dans L'Empire contre-attaque (1980)."
 
   - question: "Quel acteur incarne Gandalf dans la trilogie du Seigneur des anneaux de Peter Jackson ?"
@@ -437,7 +437,7 @@ questions:
   - question: "Qui joue Travis Bickle dans Taxi Driver (1976) de Martin Scorsese ?"
     choices: ["Al Pacino", "Dustin Hoffman", "Harvey Keitel", "Robert De Niro"]
     answer: 3
-    difficulty: hard
+    difficulty: medium
     explanation: "Harvey Keitel tient un second rôle dans le même film."
 
   - question: "Quel film d'horreur de Tobe Hooper (1974) met en scène Leatherface ?"
@@ -461,7 +461,7 @@ questions:
   - question: "Qui joue Marty McFly dans Retour vers le futur ?"
     choices: ["Michael J. Fox", "Eric Stoltz", "Christopher Lloyd", "Crispin Glover"]
     answer: 0
-    difficulty: hard
+    difficulty: medium
     explanation: "Eric Stoltz avait été choisi au départ, avant d'être remplacé par Michael J. Fox."
 
   - question: "Qui joue Vivian Ward dans Pretty Woman (1990) ?"
