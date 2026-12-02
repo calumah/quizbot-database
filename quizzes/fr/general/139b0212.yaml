@@ -9,61 +9,73 @@ questions:
   - question: Quel est le plus long fleuve de France ?
     choices: [Seine, Rhône, Loire, Garonne]
     answer: 2
+    difficulty: easy
     explanation: La Loire, environ 1 000 km, entièrement en France.
 
   - question: Quelle planète possède le plus de lunes connues ?
     choices: [Jupiter, Saturne, Uranus, Neptune]
     answer: 1
+    difficulty: medium
     explanation: Saturne, qui a dépassé Jupiter avec plus de 200 lunes confirmées.
 
   - question: Combien d'os compte le squelette d'un adulte ?
     choices: ["186", "206", "226", "256"]
     answer: 1
+    difficulty: medium
     time: 15
 
   - question: Qui a peint « La Liberté guidant le peuple » ?
     choices: [Gustave Courbet, Théodore Géricault, Jacques-Louis David, Eugène Delacroix]
     answer: 3
+    difficulty: medium
     explanation: Delacroix, en 1830, en hommage aux Trois Glorieuses.
 
   - question: Quel est le symbole chimique de l'or ?
     choices: [Or, Ag, Au, Go]
     answer: 2
+    difficulty: medium
     time: 10
     explanation: Au, du latin aurum. Ag, c'est l'argent.
 
   - question: En quelle année le mur de Berlin est-il tombé ?
     choices: ["1987", "1989", "1991", "1993"]
     answer: 1
+    difficulty: easy
     time: 15
 
   - question: Quel est le plus grand pays d'Afrique par sa superficie ?
     choices: [RD Congo, Soudan, Algérie, Libye]
     answer: 2
+    difficulty: medium
     explanation: L'Algérie, depuis la partition du Soudan en 2011.
 
   - question: Quelle langue compte le plus de locuteurs natifs ?
     choices: [Anglais, Espagnol, Hindi, Chinois mandarin]
     answer: 3
+    difficulty: medium
 
   - question: Quel est l'animal terrestre le plus rapide ?
     choices: [Antilope d'Amérique, Guépard, Lion, Lévrier]
     answer: 1
+    difficulty: easy
     time: 10
 
   - question: Combien de cases compte un échiquier ?
     choices: ["49", "64", "81", "100"]
     answer: 1
+    difficulty: easy
     time: 10
 
   - question: Quel est le plus haut sommet des Alpes ?
     choices: [Mont Rose, Cervin, Mont Blanc, Grand Combin]
     answer: 2
+    difficulty: easy
     explanation: Le mont Blanc, environ 4 805 m.
 
   - question: Qui a écrit « Les Misérables » ?
     choices: [Émile Zola, Victor Hugo, Alexandre Dumas, Honoré de Balzac]
     answer: 1
+    difficulty: easy
     time: 10
 
   # --- Culture G — échauffement ---
@@ -71,24 +83,29 @@ questions:
   - question: Quelle est la capitale de l'Australie ?
     choices: [Sydney, Canberra, Melbourne, Perth]
     answer: 1
+    difficulty: medium
     explanation: Canberra a été construite spécialement pour départager Sydney et Melbourne.
 
   - question: Combien de cœurs possède une pieuvre ?
     choices: ["1", "2", "3", "8"]
     answer: 2
+    difficulty: hard
     time: 15
 
   - question: Quel langage a été créé par Guido van Rossum ?
     choices: [Ruby, Perl, Python, Go]
     answer: 2
+    difficulty: medium
     time: 10
 
   - question: Lesquels de ces animaux sont des mammifères ?
     choices: [Dauphin, Requin, Chauve-souris, Pingouin]
     answer: [0, 2]
+    difficulty: easy
     explanation: Le dauphin et la chauve-souris sont des mammifères ; le requin est un poisson et le pingouin un oiseau.
 
   - question: En quelle année a eu lieu le premier pas sur la Lune ?
     choices: ["1965", "1969", "1972", "1975"]
     answer: 1
+    difficulty: easy
     explanation: Neil Armstrong, le 21 juillet 1969 (heure de Paris).

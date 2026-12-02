@@ -6,70 +6,85 @@ questions:
   - question: What is the name of Mario's brother?
     choices: [Wario, Luigi, Toad, Waluigi]
     answer: 1
+    difficulty: easy
     time: 10
 
   - question: In which game do players build with blocks and fight Creepers?
     choices: [Terraria, Roblox, Minecraft, Fortnite]
     answer: 2
+    difficulty: easy
     time: 10
 
   - question: Which company created the PlayStation?
     choices: [Nintendo, Sega, Sony, Microsoft]
     answer: 2
+    difficulty: easy
     time: 10
 
   - question: What is the name of the princess in "The Legend of Zelda" series?
     choices: [Peach, Zelda, Daisy, Rosalina]
     answer: 1
+    difficulty: easy
     time: 10
     explanation: The hero is Link, a common mix-up.
 
   - question: In which year was the original Game Boy released in Japan?
     choices: ["1985", "1989", "1993", "1996"]
     answer: 1
+    difficulty: hard
 
   - question: Which game series features the character Master Chief?
     choices: [Gears of War, Destiny, Halo, Doom]
     answer: 2
+    difficulty: medium
 
   - question: In "Pac-Man", what are the ghosts called?
     choices: [Blinky Pinky Inky Clyde, Huey Dewey Louie Clyde, Red Blue Pink Orange, Larry Moe Curly Shemp]
     answer: 0
+    difficulty: hard
 
   - question: Which studio developed "The Witcher 3 - Wild Hunt"?
     choices: [BioWare, CD Projekt Red, Bethesda, Ubisoft]
     answer: 1
+    difficulty: medium
 
   - question: What colour is Sonic the Hedgehog?
     choices: [Red, Green, Blue, Yellow]
     answer: 2
+    difficulty: easy
     time: 10
 
   - question: Which game introduced the "battle royale" genre to a mass audience in 2017 alongside Fortnite?
     choices: [Apex Legends, PUBG - Battlegrounds, Warzone, H1Z1]
     answer: 1
+    difficulty: medium
     explanation: PlayerUnknown's Battlegrounds, released in early access in March 2017.
 
   - question: Which of these are Nintendo consoles?
     choices: [GameCube, Dreamcast, Wii U, Saturn]
     answer: [0, 2]
+    difficulty: medium
     explanation: Dreamcast and Saturn are Sega consoles.
 
   - question: In "Tetris", how many squares make up each piece?
     choices: ["3", "4", "5", "6"]
     answer: 1
+    difficulty: easy
     time: 10
     explanation: They're called tetrominoes.
 
   - question: Which game is set in the underwater city of Rapture?
     choices: [BioShock, Subnautica, Dead Space, Fallout 3]
     answer: 0
+    difficulty: medium
 
   - question: Who is the main villain of the "Super Mario" series?
     choices: [Ganon, Bowser, Dr. Wily, King K. Rool]
     answer: 1
+    difficulty: easy
     time: 10
 
   - question: Which game won The Game Awards' Game of the Year in 2022?
     choices: [God of War Ragnarök, Elden Ring, Horizon Forbidden West, Stray]
     answer: 1
+    difficulty: medium

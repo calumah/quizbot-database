@@ -6,69 +6,84 @@ questions:
   - question: Which band released the album "Abbey Road"?
     choices: [The Rolling Stones, The Beatles, The Who, Pink Floyd]
     answer: 1
+    difficulty: easy
     time: 10
 
   - question: Who is known as the "King of Pop"?
     choices: [Elvis Presley, Prince, Michael Jackson, Stevie Wonder]
     answer: 2
+    difficulty: easy
     time: 10
 
   - question: Which band recorded "Bohemian Rhapsody"?
     choices: [Queen, Led Zeppelin, Deep Purple, Genesis]
     answer: 0
+    difficulty: easy
     time: 10
 
   - question: What is Lady Gaga's debut studio album?
     choices: [Born This Way, ARTPOP, The Fame, Chromatica]
     answer: 2
+    difficulty: hard
     explanation: The Fame (2008), with "Just Dance" and "Poker Face".
 
   - question: Which singer's fans are known as "Swifties"?
     choices: [Selena Gomez, Taylor Swift, Katy Perry, Ariana Grande]
     answer: 1
+    difficulty: easy
     time: 10
 
   - question: Which Seattle band released "Smells Like Teen Spirit" in 1991?
     choices: [Pearl Jam, Soundgarden, Nirvana, Alice in Chains]
     answer: 2
+    difficulty: easy
 
   - question: How many strings does a standard guitar have?
     choices: ["4", "5", "6", "7"]
     answer: 2
+    difficulty: easy
     time: 10
 
   - question: Which artist released the album "Lemonade" in 2016?
     choices: [Rihanna, Beyoncé, Adele, Solange]
     answer: 1
+    difficulty: medium
 
   - question: Which composer went deaf but kept composing, including his Ninth Symphony?
     choices: [Mozart, Bach, Beethoven, Haydn]
     answer: 2
+    difficulty: easy
 
   - question: Which country won the Eurovision Song Contest in 1974 with ABBA's "Waterloo"?
     choices: [Norway, Denmark, Sweden, Finland]
     answer: 2
+    difficulty: medium
 
   - question: Which rapper released the album "The Marshall Mathers LP"?
     choices: [Dr. Dre, Eminem, 50 Cent, Jay-Z]
     answer: 1
+    difficulty: medium
     explanation: Marshall Mathers is Eminem's real name.
 
   - question: Which of these are members of the Rolling Stones?
     choices: [Mick Jagger, Keith Richards, Roger Daltrey, Jimmy Page]
     answer: [0, 1]
+    difficulty: medium
     explanation: Roger Daltrey sings with The Who, Jimmy Page played with Led Zeppelin.
 
   - question: Which Irish band is fronted by Bono?
     choices: [The Cranberries, U2, Thin Lizzy, The Pogues]
     answer: 1
+    difficulty: easy
     time: 10
 
   - question: Which song by Luis Fonsi and Daddy Yankee became one of the most-watched YouTube videos ever?
     choices: [Gasolina, Despacito, Bailando, Mi Gente]
     answer: 1
+    difficulty: easy
 
   - question: Which musical instrument has 88 keys in its standard form?
     choices: [Organ, Harpsichord, Piano, Accordion]
     answer: 2
+    difficulty: medium
     time: 10

@@ -6,67 +6,82 @@ questions:
   - question: Who wrote "1984"?
     choices: [Aldous Huxley, George Orwell, Ray Bradbury, H.G. Wells]
     answer: 1
+    difficulty: easy
     time: 15
 
   - question: In "The Great Gatsby", what is the colour of the light at the end of Daisy's dock?
     choices: [Red, White, Green, Blue]
     answer: 2
+    difficulty: medium
 
   - question: Who is the author of "Pride and Prejudice"?
     choices: [Charlotte Brontë, Jane Austen, Mary Shelley, George Eliot]
     answer: 1
+    difficulty: easy
     time: 15
 
   - question: Which novel begins with "Call me Ishmael"?
     choices: [Moby-Dick, Treasure Island, The Old Man and the Sea, Robinson Crusoe]
     answer: 0
+    difficulty: medium
 
   - question: Who wrote "One Hundred Years of Solitude"?
     choices: [Jorge Luis Borges, Gabriel García Márquez, Isabel Allende, Mario Vargas Llosa]
     answer: 1
+    difficulty: medium
 
   - question: In "To Kill a Mockingbird", what is the name of the lawyer father?
     choices: [Atticus Finch, Boo Radley, Tom Robinson, Jem Finch]
     answer: 0
+    difficulty: medium
 
   - question: Which author created the detective Hercule Poirot?
     choices: [Arthur Conan Doyle, Agatha Christie, Dorothy L. Sayers, Raymond Chandler]
     answer: 1
+    difficulty: easy
     time: 15
 
   - question: What is the name of the fictional world in "The Lord of the Rings"?
     choices: [Narnia, Westeros, Middle-earth, Earthsea]
     answer: 2
+    difficulty: easy
     time: 15
 
   - question: Who wrote "The Handmaid's Tale"?
     choices: [Margaret Atwood, Ursula K. Le Guin, Toni Morrison, Doris Lessing]
     answer: 0
+    difficulty: medium
 
   - question: Which novel by Cormac McCarthy follows a father and son in a post-apocalyptic world?
     choices: [Blood Meridian, No Country for Old Men, The Road, All the Pretty Horses]
     answer: 2
+    difficulty: hard
 
   - question: In "Brave New World", what drug keeps the population happy?
     choices: [Soma, Melange, Nepenthe, Substance D]
     answer: 0
+    difficulty: hard
     explanation: Melange is the spice from Dune, Substance D is from "A Scanner Darkly".
 
   - question: Which of these books were written by J.R.R. Tolkien?
     choices: [The Hobbit, The Silmarillion, The Chronicles of Narnia, The Once and Future King]
     answer: [0, 1]
+    difficulty: medium
     explanation: Narnia is by his friend C.S. Lewis, and "The Once and Future King" by T.H. White.
 
   - question: Who wrote "Beloved", which won the Pulitzer Prize in 1988?
     choices: [Maya Angelou, Alice Walker, Toni Morrison, Zora Neale Hurston]
     answer: 2
+    difficulty: hard
 
   - question: Which Japanese author wrote "Norwegian Wood" and "Kafka on the Shore"?
     choices: [Yukio Mishima, Haruki Murakami, Kazuo Ishiguro, Banana Yoshimoto]
     answer: 1
+    difficulty: medium
     explanation: Kazuo Ishiguro, born in Japan, writes in English.
 
   - question: Which school does Harry Potter attend?
     choices: [Durmstrang, Beauxbatons, Hogwarts, Ilvermorny]
     answer: 2
+    difficulty: easy
     time: 10

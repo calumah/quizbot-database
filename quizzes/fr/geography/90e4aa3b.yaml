@@ -10,6 +10,7 @@ questions:
     image_alt: Un drapeau tricolore vertical
     choices: [Roumanie, Andorre, Tchad, Moldavie]
     answer: 2
+    difficulty: hard
     explanation: Tchad ! Il est quasi identique à celui de la Roumanie, dont le bleu est juste un peu plus clair.
 
   - question: À quel pays appartient ce drapeau ?
@@ -17,6 +18,7 @@ questions:
     image_alt: Un drapeau bicolore horizontal
     choices: [Indonésie, Monaco, Pologne, Singapour]
     answer: 0
+    difficulty: medium
     explanation: Indonésie. Celui de Monaco est identique, seules les proportions changent. La Pologne, c'est blanc au-dessus.
 
   - question: À quel pays appartient ce drapeau ?
@@ -24,6 +26,7 @@ questions:
     image_alt: Un drapeau bleu foncé avec l'Union Jack et des étoiles
     choices: [Australie, Tuvalu, Fidji, Nouvelle-Zélande]
     answer: 3
+    difficulty: medium
     explanation: Nouvelle-Zélande, avec 4 étoiles rouges. L'Australie a 6 étoiles blanches.
 
   - question: À quel pays appartient ce drapeau ?
@@ -31,6 +34,7 @@ questions:
     image_alt: Un drapeau tricolore vertical
     choices: [Côte d'Ivoire, Irlande, Italie, Inde]
     answer: 1
+    difficulty: medium
     explanation: Irlande, vert à la hampe. La Côte d'Ivoire a les mêmes couleurs dans l'ordre inverse.
 
   - question: À quel pays appartient ce drapeau ?
@@ -38,6 +42,7 @@ questions:
     image_alt: Un drapeau non rectangulaire
     choices: [Bhoutan, Sri Lanka, Népal, Tibet]
     answer: 2
+    difficulty: easy
     explanation: Népal, le seul drapeau national qui n'est pas rectangulaire.
     time: 10
 
@@ -46,6 +51,7 @@ questions:
     image_alt: Un drapeau tricolore vertical avec une étoile
     choices: [Mali, Sénégal, Guinée, Cameroun]
     answer: 1
+    difficulty: medium
     explanation: Sénégal, avec son étoile verte. Le Cameroun a une étoile jaune, le Mali et la Guinée n'en ont pas.
 
   - question: À quel pays appartient ce drapeau ?
@@ -53,6 +59,7 @@ questions:
     image_alt: Un drapeau avec une croix scandinave
     choices: [Islande, Danemark, Finlande, Norvège]
     answer: 3
+    difficulty: medium
     explanation: Norvège, croix bleue bordée de blanc sur fond rouge. L'Islande, c'est l'inverse.
 
   - question: À quel pays appartient ce drapeau ?
@@ -60,12 +67,14 @@ questions:
     image_alt: Un drapeau bleu ciel avec un soleil et un aigle
     choices: [Kazakhstan, Kirghizistan, Ouzbékistan, Mongolie]
     answer: 0
+    difficulty: medium
 
   - question: À quel pays appartient ce drapeau ?
     image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Flag_of_Latvia.svg/330px-Flag_of_Latvia.svg.png
     image_alt: Un drapeau rouge foncé avec une bande blanche
     choices: [Autriche, Liban, Lettonie, Pérou]
     answer: 2
+    difficulty: hard
     explanation: Lettonie, d'un rouge carmin foncé et avec une bande blanche plus fine que celle de l'Autriche.
 
   - question: À quel pays appartient ce drapeau ?
@@ -73,4 +82,5 @@ questions:
     image_alt: Un drapeau jaune et orange avec un dragon
     choices: [Népal, Laos, Birmanie, Bhoutan]
     answer: 3
+    difficulty: medium
     explanation: Bhoutan, le « pays du dragon tonnerre ».

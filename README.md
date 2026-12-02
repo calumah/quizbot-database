@@ -65,7 +65,7 @@ questions:
 | `question` | yes | The question text. |
 | `choices` | yes | 2 to 10 answers. Four is the usual; harder questions can offer more. |
 | `answer` | yes | Index of the right choice (from 0), or a list of indices when several are right. |
-| `difficulty` | expected | `easy`, `medium` or `hard`. Overrides the file's `difficulty`. Shown to players; without it the question is "undetermined" (scored as medium) and the validator warns. |
+| `difficulty` | yes* | `easy`, `medium` or `hard`, on each question or as the file default. Shown to players. *Optional for QuizBot (the question shows as "undetermined"), but required by this repository's CI. |
 | `time` | no | Seconds to answer (>= 5). Overrides `time_per_question`. |
 | `explanation` | no | One or two sentences shown with the answer: the "did you know" part. |
 | `source` | no | An http(s) link to learn more, ideally a Wikipedia article in the file's language. |
@@ -115,8 +115,8 @@ uv run scripts/validate.py --strict           # warnings fail too
 ```
 
 [uv](https://docs.astral.sh/uv/) installs the script's only dependency (PyYAML) on the fly; with PyYAML already
-installed, `python3 scripts/validate.py` works too. It exits with an error code if a file is invalid, and runs on
-every push and pull request (GitHub Actions).
+installed, `python3 scripts/validate.py` works too. It exits with an error code if a file is invalid. On every push and pull request,
+GitHub Actions runs it with `--strict`: warnings fail too, so every question must have a `difficulty`.
 
 It checks everything QuizBot requires, plus: no unknown fields (catches
 typos like `answers:`), no duplicate questions (across all the files of a theme) or choices, no values YAML turns into booleans or numbers, image

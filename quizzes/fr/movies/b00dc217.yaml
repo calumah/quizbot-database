@@ -9,47 +9,58 @@ questions:
   - question: Quel film d'Orson Welles, sorti en 1941, est régulièrement cité comme l'un des plus grands de l'histoire ?
     choices: [Citizen Kane, Casablanca, Fenêtre sur cour, Le Troisième Homme]
     answer: 0
+    difficulty: medium
     explanation: "Citizen Kane (1941), réalisé et interprété par Orson Welles, est un modèle d'innovation technique."
   - question: Quel acteur incarne Rick Blaine dans Casablanca (1942) ?
     choices: [Cary Grant, Humphrey Bogart, James Stewart, Clark Gable]
     answer: 1
+    difficulty: medium
     explanation: Humphrey Bogart y donne la réplique à Ingrid Bergman.
   - question: Dans Citizen Kane, que désigne finalement le mystérieux mot « Rosebud » ?
     choices: [Une femme aimée, Une luge d'enfance, Un cheval de course, Un journal]
     answer: 1
+    difficulty: hard
     explanation: Rosebud est la luge de l'enfance de Kane, symbole de son innocence perdue.
   - question: Qui a réalisé Psychose (1960), avec sa célèbre scène de la douche ?
     choices: [Stanley Kubrick, Billy Wilder, Alfred Hitchcock, John Ford]
     answer: 2
+    difficulty: easy
     explanation: Alfred Hitchcock, le « maître du suspense ».
   - question: En quelle année est sorti Autant en emporte le vent, avec sa réplique « Après tout, demain est un autre jour » ?
     choices: ["1935", "1939", "1945", "1951"]
     answer: 1
+    difficulty: medium
     explanation: Sorti en 1939, il reste l'un des plus gros succès de l'histoire du cinéma en recettes ajustées à l'inflation.
   - question: Quel comédien britannique a réalisé et joué dans Les Temps modernes (1936) ?
     choices: [Buster Keaton, Charlie Chaplin, Harold Lloyd, Stan Laurel]
     answer: 1
+    difficulty: easy
     explanation: Charlie Chaplin y incarne Charlot face à la mécanisation du travail.
   - question: Dans Le Magicien d'Oz (1939), quel effet marque l'arrivée de Dorothy au pays d'Oz ?
     choices: [Le passage du noir et blanc à la couleur, L'apparition du son, Un écran partagé, Un ralenti]
     answer: 0
+    difficulty: medium
     explanation: Le Kansas est en sépia, Oz éclate en Technicolor.
   - question: "Qui a réalisé 2001 : l'Odyssée de l'espace (1968) ?"
     choices: [Stanley Kubrick, Ridley Scott, George Lucas, Steven Spielberg]
     answer: 0
+    difficulty: medium
     explanation: Stanley Kubrick, sur un scénario coécrit avec Arthur C. Clarke.
   - question: Quelle comédie musicale de 1952 met en scène Gene Kelly dansant sous une averse ?
     choices: [Un Américain à Paris, Chantons sous la pluie, Tous en scène, West Side Story]
     answer: 1
+    difficulty: easy
     time: 15
     explanation: "Singin' in the Rain reste une référence du genre."
   - question: Quel réalisateur italien a signé La Dolce Vita (1960), Palme d'or à Cannes ?
     choices: [Luchino Visconti, Vittorio De Sica, Federico Fellini, Michelangelo Antonioni]
     answer: 2
+    difficulty: medium
     explanation: Federico Fellini, avec Marcello Mastroianni dans le rôle principal.
   - question: Quel film muet en noir et blanc a remporté l'Oscar du meilleur film pour l'année 2011 ?
     choices: [Hugo Cabret, The Artist, Drive, Le Discours d'un roi]
     answer: 1
+    difficulty: medium
     explanation: The Artist de Michel Hazanavicius, avec Jean Dujardin, sacré à Hollywood.
 
   # --- Cinéma — Blockbusters et franchises ---
@@ -57,51 +68,63 @@ questions:
   - question: Quel film de James Cameron, sorti en 2009, se déroule sur la lune Pandora ?
     choices: [Interstellar, Avatar, Prometheus, Gravity]
     answer: 1
+    difficulty: easy
     explanation: Avatar a longtemps détenu le record mondial de recettes.
   - question: Quel film a lancé l'univers cinématographique Marvel (MCU) en 2008 ?
     choices: [Thor, Captain America, Iron Man, Hulk]
     answer: 2
+    difficulty: medium
     explanation: Iron Man, avec Robert Downey Jr., a ouvert la voie à toute la saga.
   - question: Combien d'Oscars Titanic (1997) a-t-il remportés, un record qu'il partage ?
     choices: ["8", "9", "11", "14"]
     answer: 2
+    difficulty: medium
     explanation: Titanic a gagné 11 Oscars sur 14 nominations, à égalité avec Ben-Hur et Le Retour du roi.
   - question: En quelle année est sorti le tout premier Star Wars (Un nouvel espoir) ?
     choices: ["1975", "1977", "1980", "1983"]
     answer: 1
+    difficulty: medium
     explanation: Sorti en 1977, réalisé par George Lucas.
   - question: Qui a réalisé Jurassic Park (1993) ?
     choices: [James Cameron, Steven Spielberg, Ridley Scott, Roland Emmerich]
     answer: 1
+    difficulty: easy
     explanation: Steven Spielberg, pionnier des effets numériques sur les dinosaures.
   - question: Combien de films composent la saga cinématographique Harry Potter ?
     choices: ["6", "7", "8", "9"]
     answer: 2
+    difficulty: easy
     explanation: Huit films, le dernier roman ayant été scindé en deux parties.
   - question: Quel acteur a reçu un Oscar posthume pour son rôle du Joker dans The Dark Knight (2008) ?
     choices: [Joaquin Phoenix, Jack Nicholson, Heath Ledger, Jared Leto]
     answer: 2
+    difficulty: medium
     explanation: Heath Ledger, décédé en 2008, a été récompensé à titre posthume.
   - question: Quel film du MCU, sorti en 2019, a brièvement détrôné Avatar au box-office mondial ?
     choices: ["Avengers: Infinity War", "Avengers: Endgame", "Captain Marvel", "Spider-Man: No Way Home"]
     answer: 1
+    difficulty: medium
     explanation: "Avengers: Endgame a réuni des dizaines de super-héros."
   - question: Quel acteur incarne James Bond dans Skyfall (2012) et Casino Royale (2006) ?
     choices: [Pierce Brosnan, Daniel Craig, Timothy Dalton, Sean Connery]
     answer: 1
+    difficulty: easy
     time: 15
     explanation: Daniel Craig a tenu le rôle de 2006 à 2021.
   - question: Dans La Reine des neiges (2013), quelle chanson devient un phénomène planétaire ?
     choices: ["Libérée, délivrée", "Un jour mon prince viendra", "Je veux y croire", "Ce rêve bleu"]
     answer: 0
+    difficulty: easy
     explanation: « Libérée, délivrée » (Let It Go) a remporté l'Oscar de la meilleure chanson.
   - question: "Combien d'Oscars Le Seigneur des Anneaux : Le Retour du roi (2003) a-t-il remportés ?"
     choices: ["7", "9", "11", "13"]
     answer: 2
+    difficulty: hard
     explanation: Record parfait de 11 Oscars pour 11 nominations.
   - question: Qui a réalisé la trilogie du Seigneur des Anneaux ?
     choices: [Guillermo del Toro, Peter Jackson, Zack Snyder, Christopher Nolan]
     answer: 1
+    difficulty: easy
     explanation: Peter Jackson a tourné les trois films en Nouvelle-Zélande.
 
   # --- Cinéma — Réalisateurs et cinéma d'auteur ---
@@ -109,45 +132,56 @@ questions:
   - question: Quel réalisateur a signé Pulp Fiction, Palme d'or à Cannes en 1994 ?
     choices: [Martin Scorsese, Quentin Tarantino, Les frères Coen, Paul Thomas Anderson]
     answer: 1
+    difficulty: easy
     explanation: Quentin Tarantino, avec John Travolta et Uma Thurman.
   - question: Quel film sud-coréen de Bong Joon-ho a remporté la Palme d'or 2019 puis l'Oscar du meilleur film ?
     choices: [Old Boy, Parasite, Burning, Memories of Murder]
     answer: 1
+    difficulty: medium
     explanation: Parasite est le premier film non anglophone sacré meilleur film aux Oscars.
   - question: Qui a réalisé le film français La Haine (1995) ?
     choices: [Jacques Audiard, Mathieu Kassovitz, Luc Besson, Cédric Klapisch]
     answer: 1
+    difficulty: medium
     explanation: Mathieu Kassovitz, qui y obtient le prix de la mise en scène à Cannes.
   - question: Quel cinéaste japonais a réalisé Les Sept Samouraïs (1954) ?
     choices: [Yasujiro Ozu, Akira Kurosawa, Kenji Mizoguchi, Hirokazu Kore-eda]
     answer: 1
+    difficulty: medium
     explanation: Akira Kurosawa, dont le film a inspiré de nombreux remakes occidentaux.
   - question: À bout de souffle (1960), manifeste de la Nouvelle Vague, est l'œuvre de quel réalisateur ?
     choices: [François Truffaut, Jean-Luc Godard, Claude Chabrol, Éric Rohmer]
     answer: 1
+    difficulty: medium
     explanation: Jean-Luc Godard, avec Jean-Paul Belmondo et Jean Seberg.
   - question: Quel réalisateur américain a tourné Mulholland Drive (2001) et la série Twin Peaks ?
     choices: [David Fincher, David Lynch, Terrence Malick, David Cronenberg]
     answer: 1
+    difficulty: medium
     explanation: David Lynch, maître d'un cinéma onirique et déroutant.
   - question: De quel pays est originaire le cinéaste Ingmar Bergman, auteur du Septième Sceau ?
     choices: [Danemark, Norvège, Suède, Finlande]
     answer: 2
+    difficulty: medium
     explanation: Ingmar Bergman est suédois, figure majeure du cinéma d'auteur européen.
   - question: Quelle réalisatrice, surnommée la « grand-mère » de la Nouvelle Vague, a signé Cléo de 5 à 7 et Les Glaneurs et la glaneuse ?
     choices: [Agnès Varda, Claire Denis, Catherine Breillat, Chantal Akerman]
     answer: 0
+    difficulty: hard
     time: 25
     explanation: Agnès Varda, figure pionnière, a reçu un Oscar d'honneur en 2017.
   - question: Quel film d'animation de Hayao Miyazaki a remporté l'Oscar du meilleur film d'animation en 2003 ?
     choices: [Princesse Mononoké, Le Voyage de Chihiro, Le Château ambulant, Mon voisin Totoro]
     answer: 1
+    difficulty: medium
     explanation: Le Voyage de Chihiro, produit par le Studio Ghibli.
   - question: Quel réalisateur mexicain a signé Roma (2018), tourné en noir et blanc ?
     choices: [Guillermo del Toro, Alejandro González Iñárritu, Alfonso Cuarón, Carlos Reygadas]
     answer: 2
+    difficulty: hard
     explanation: Alfonso Cuarón a remporté l'Oscar de la meilleure réalisation pour Roma.
   - question: Fenêtre sur cour, Sueurs froides et Les Oiseaux sont des œuvres de quel réalisateur ?
     choices: [Alfred Hitchcock, Fritz Lang, Orson Welles, Billy Wilder]
     answer: 0
+    difficulty: easy
     explanation: Alfred Hitchcock, dont l'influence sur le cinéma reste immense.
