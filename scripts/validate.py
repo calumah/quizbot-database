@@ -6,8 +6,8 @@
 """Validate the quiz files of this database.
 
 Usage:
-    uv run scripts/validate.py            # every file under the repository root
-    uv run scripts/validate.py fr/movies.yaml en/
+    uv run scripts/validate.py            # every file under quizzes/
+    uv run scripts/validate.py quizzes/fr/movies/ quizzes/en/
     uv run scripts/validate.py --strict   # warnings fail too
     python3 scripts/validate.py           # same, with PyYAML installed
 
@@ -16,8 +16,11 @@ is given. `difficulty` is expected on every question (or as the file default): i
 and questions without it appear as "undetermined".
 
 The rules match what QuizBot (https://github.com/calumah/slack-quizbot) accepts, plus a few
-checks for a shared database: files live at `<lang>/<theme>.yaml`, no unknown fields (typos),
-no duplicate questions or choices, no YAML values silently turned into booleans.
+checks for a shared database. Only the content of each file matters: every file under `quizzes/` is
+merged by its `lang` and `theme` fields, and folders are a convention (`quizzes/<lang>/<theme>/…`,
+any sub-folders and file names; a file stored elsewhere only gets a warning). Also checked: no unknown
+fields (typos), no duplicate questions or choices within a theme (across files), no YAML values silently
+turned into booleans or numbers.
 """
 
 from __future__ import annotations
@@ -32,6 +35,7 @@ from urllib.parse import urlparse
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
+QUIZZES = ROOT / "quizzes"  # only this folder holds quiz files
 
 THEME_ID_RE = re.compile(r"^[a-z0-9][a-z0-9-]*$")
 LANG_RE = re.compile(r"^[a-z]{2}$")  # ISO 639-1 code, lowercase
@@ -50,6 +54,9 @@ RECOMMENDED_IMAGE_HOST = "upload.wikimedia.org"
 class Report:
     errors: list[str] = field(default_factory=list)
     warnings: list[str] = field(default_factory=list)
+    # Per (lang, theme), across files: question key -> where it was first seen, and title -> file.
+    questions: dict[tuple[str, str], dict[str, str]] = field(default_factory=dict)
+    titles: dict[tuple[str, str], dict[str, str]] = field(default_factory=dict)
 
     def error(self, msg: str) -> None:
         self.errors.append(msg)
@@ -194,11 +201,13 @@ def check_file(path: Path, rel: str, r: Report) -> tuple[str, str, int] | None:
         r.error(f"{rel}: 'lang' is required: a lowercase ISO 639-1 code (e.g. `en`, `fr`, `es`)")
         lang = None
     if theme and lang:
-        expected = f"{lang}/{theme}.yaml"
-        if rel != expected:
-            r.error(f"{rel}: theme '{theme}' in `{lang}` must be stored as {expected}")
+        # Folders are only a convention (the content decides), but they help people find their way.
+        if PurePosixPath(rel).parts[:3] != ("quizzes", lang, theme):
+            r.warn(f"{rel}: by convention, theme '{theme}' in `{lang}` goes under quizzes/{lang}/{theme}/")
     if "title" in data and (not isinstance(data["title"], str) or not data["title"].strip()):
         r.error(f"{rel}: 'title' must be non-empty text")
+    elif "title" in data and theme and lang:
+        r.titles.setdefault((lang, theme), {}).setdefault(data["title"].strip(), rel)
     if "time_per_question" in data and (not is_int(data["time_per_question"]) or data["time_per_question"] < MIN_TIME):
         r.error(f"{rel}: 'time_per_question' must be an integer >= {MIN_TIME} (seconds)")
     check_difficulty(data.get("difficulty"), rel, r)
@@ -214,18 +223,19 @@ def check_file(path: Path, rel: str, r: Report) -> tuple[str, str, int] | None:
                 f"{rel}: {missing}/{len(questions)} questions without 'difficulty' (shown as undetermined): "
                 f"set it per question (easy, medium, hard) or as the file default"
             )
-    seen: dict[str, int] = {}
+    seen = r.questions.setdefault((lang or "?", theme or rel), {})
     for i, raw in enumerate(questions):
-        key = check_question(raw, f"{rel}, question {i + 1}", r)
+        loc = f"{rel}, question {i + 1}"
+        key = check_question(raw, loc, r)
         if key:
             if key in seen:
-                r.error(f"{rel}, question {i + 1}: duplicate of question {seen[key] + 1}")
-            seen.setdefault(key, i)
+                r.error(f"{loc}: duplicate of {seen[key]}")
+            seen.setdefault(key, loc)
     return (theme, lang, len(questions)) if theme and lang else None
 
 
 def collect(args: list[str]) -> list[Path]:
-    targets = [Path(a).resolve() for a in args] or [ROOT]
+    targets = [Path(a).resolve() for a in args] or [QUIZZES]
     files: set[Path] = set()
     for target in targets:
         if target.is_dir():
@@ -259,8 +269,13 @@ def main(argv: list[str]) -> int:
         result = check_file(path, rel, report)
         if result:
             theme, lang, n = result
-            totals.setdefault(lang, {})[theme] = n
+            themes = totals.setdefault(lang, {})
+            themes[theme] = themes.get(theme, 0) + n
 
+    for (lang, theme), titles in sorted(report.titles.items()):
+        if len(titles) > 1:
+            variants = "; ".join(f"'{t}' in {f}" for t, f in titles.items())
+            report.warn(f"{lang}/{theme}: files disagree on the theme title ({variants}), the bot uses the first one")
     for msg in report.warnings:
         print(f"warning: {msg}")
     for msg in report.errors:

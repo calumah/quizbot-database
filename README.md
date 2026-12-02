@@ -10,13 +10,19 @@ commercially, as long as you credit the source.
 ## Layout
 
 ```
-<lang>/<theme>.yaml
+quizzes/<lang>/<theme>/<name>.yaml
 ```
 
-One file per theme and language: `en/movies.yaml`, `fr/movies.yaml`, `es/movies.yaml`…
+Quiz files live under `quizzes/` (the rest of the repository is docs and tooling). **Only the content of a file
+matters**: every YAML file under `quizzes/` is merged with the others by its `lang` and `theme` fields. Folders and
+file names are a convention to keep things easy to browse: one folder per language, one per theme inside, then as
+many files (and sub-folders) as you like, e.g. `quizzes/fr/movies/3f9c2a1b.yaml`,
+`quizzes/fr/movies/classics/b07e44d0.yaml`. Any file name works; a random one (`openssl rand -hex 4`) simply avoids two
+contributors editing the same file at the same time.
 
 - `lang` is a lowercase [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes) code.
 - `theme` is a stable id shared by every language (`movies`, `video-games`), lowercase letters, digits and dashes.
+- If several files of a theme set a `title` in the same language, keep it the same (the validator warns otherwise).
 - Each language is **written independently**: a theme doesn't need the same questions, or the same number of
   questions, in every language. Write questions that make sense for their audience rather than translating
   another language word for word.
@@ -103,8 +109,8 @@ Quote a value when YAML could read it as something else. The validator catches t
 ## Validation
 
 ```bash
-uv run scripts/validate.py                    # everything
-uv run scripts/validate.py fr/movies.yaml en/ # some files or folders
+uv run scripts/validate.py                    # everything under quizzes/
+uv run scripts/validate.py quizzes/fr/movies/  # some files or folders
 uv run scripts/validate.py --strict           # warnings fail too
 ```
 
@@ -112,28 +118,28 @@ uv run scripts/validate.py --strict           # warnings fail too
 installed, `python3 scripts/validate.py` works too. It exits with an error code if a file is invalid, and runs on
 every push and pull request (GitHub Actions).
 
-It checks everything QuizBot requires, plus: files stored as `<lang>/<theme>.yaml`, no unknown fields (catches
-typos like `answers:`), no duplicate questions or choices, no values YAML turns into booleans or numbers, image
-URLs pointing to a file rather than a page. Warnings (questions without `difficulty`, an image outside Wikimedia, a missing
+It checks everything QuizBot requires, plus: no unknown fields (catches
+typos like `answers:`), no duplicate questions (across all the files of a theme) or choices, no values YAML turns into booleans or numbers, image
+URLs pointing to a file rather than a page. Warnings (questions without `difficulty`, a file outside its `quizzes/<lang>/<theme>/` folder, different titles for a theme, an image outside Wikimedia, a missing
 `image_alt`) don't fail the check, unless `--strict` is given.
 
 ## Using it with QuizBot
 
-Clone this repository next to the bot, or inside it (`quizbot-database/` is gitignored there and is part of the
-default `QUIZ_DIR`):
+Clone this repository inside the bot folder: `quizbot-database/` is gitignored there and its `quizzes/` folder
+is part of the default `QUIZ_DIR`. Cloned elsewhere, point `QUIZ_DIR` at its `quizzes/` folder.
 
 ```bash
 cd slack-quizbot
 git clone https://github.com/calumah/quizbot-database.git
 ```
 
-`QUIZ_DIR` takes several folders separated by `:`. The bot merges files with the same theme and language
-across folders, so you can add local questions on top of this database. Languages the bot doesn't support yet
+`QUIZ_DIR` takes several folders separated by `:`. The bot merges every file with the same theme and language, so you can add local questions on top of this database. Languages the bot doesn't support yet
 are skipped. A `git pull` in the clone is enough to get new questions: the bot re-reads the files on every command.
 
 ## Contributing
 
-1. Add or edit questions in `<lang>/<theme>.yaml` (create the file for a new theme or language).
+1. Add questions to a new or existing file under `quizzes/<lang>/<theme>/` (create the folders for a new language
+   or theme).
 2. Run `uv run scripts/validate.py`.
 3. Open a pull request.
 
