@@ -1,6 +1,7 @@
 theme: science
 lang: en
 title: Science
+origin: ai
 time_per_question: 20
 questions:
 

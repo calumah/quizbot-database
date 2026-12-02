@@ -9,11 +9,13 @@ Usage:
     uv run scripts/validate.py            # every file under quizzes/
     uv run scripts/validate.py quizzes/fr/movies/ quizzes/en/
     uv run scripts/validate.py --strict   # warnings fail too
+    uv run scripts/validate.py --unverified quizzes/fr/movies/   # list questions no human has checked
     python3 scripts/validate.py           # same, with PyYAML installed
 
 Exits with status 1 if any file has an error. Warnings are printed but don't fail, unless `--strict`
 is given. `difficulty` is expected on every question (or as the file default): it is shown to players,
-and questions without it appear as "undetermined".
+and questions without it appear as "undetermined". `origin` (`ai` or `human`) and `verified` (a human
+checked the facts) are optional provenance fields, per question or as file defaults.
 
 The rules match what QuizBot (https://github.com/calumah/slack-quizbot) accepts, plus a few
 checks for a shared database. Only the content of each file matters: every file under `quizzes/` is
@@ -39,9 +41,22 @@ QUIZZES = ROOT / "quizzes"  # only this folder holds quiz files
 
 THEME_ID_RE = re.compile(r"^[a-z0-9][a-z0-9-]*$")
 LANG_RE = re.compile(r"^[a-z]{2}$")  # ISO 639-1 code, lowercase
-FILE_FIELDS = {"theme", "lang", "title", "time_per_question", "difficulty", "questions"}
-QUESTION_FIELDS = {"question", "choices", "answer", "time", "explanation", "difficulty", "source", "image", "image_alt"}
+FILE_FIELDS = {"theme", "lang", "title", "time_per_question", "difficulty", "origin", "verified", "questions"}
+QUESTION_FIELDS = {
+    "question",
+    "choices",
+    "answer",
+    "time",
+    "explanation",
+    "difficulty",
+    "source",
+    "image",
+    "image_alt",
+    "origin",
+    "verified",
+}
 DIFFICULTIES = ("easy", "medium", "hard")
+ORIGINS = ("ai", "human")  # who wrote the question
 MIN_TIME = 5
 MIN_CHOICES, MAX_CHOICES = 2, 10
 IMAGE_EXTS = {".png", ".jpg", ".jpeg", ".gif"}  # what Slack can display
@@ -57,6 +72,9 @@ class Report:
     # Per (lang, theme), across files: question key -> where it was first seen, and title -> file.
     questions: dict[tuple[str, str], dict[str, str]] = field(default_factory=dict)
     titles: dict[tuple[str, str], dict[str, str]] = field(default_factory=dict)
+    # Provenance: (origin or "unset", verified) -> number of questions; unverified questions for --unverified.
+    provenance: dict[tuple[str, bool], int] = field(default_factory=dict)
+    unverified: list[str] = field(default_factory=list)
 
     def error(self, msg: str) -> None:
         self.errors.append(msg)
@@ -107,6 +125,22 @@ def check_image(value: object, loc: str, r: Report) -> None:
 def check_difficulty(value: object, loc: str, r: Report) -> None:
     if value is not None and value not in DIFFICULTIES:
         r.error(f"{loc}: 'difficulty' must be one of {', '.join(DIFFICULTIES)}")
+
+
+def check_provenance(data: dict, loc: str, r: Report, default: tuple[str | None, bool] = (None, False)):
+    """Checks `origin` / `verified` on a file or a question; returns the effective (origin, verified)."""
+    origin, verified = default
+    if "origin" in data:
+        if data["origin"] in ORIGINS:
+            origin = data["origin"]
+        else:
+            r.error(f"{loc}: 'origin' must be one of {', '.join(ORIGINS)}")
+    if "verified" in data:
+        if isinstance(data["verified"], bool):
+            verified = data["verified"]
+        else:
+            r.error(f"{loc}: 'verified' must be true or false")
+    return origin, verified
 
 
 def check_question(raw: object, loc: str, r: Report) -> str | None:
@@ -211,6 +245,7 @@ def check_file(path: Path, rel: str, r: Report) -> tuple[str, str, int] | None:
     if "time_per_question" in data and (not is_int(data["time_per_question"]) or data["time_per_question"] < MIN_TIME):
         r.error(f"{rel}: 'time_per_question' must be an integer >= {MIN_TIME} (seconds)")
     check_difficulty(data.get("difficulty"), rel, r)
+    file_provenance = check_provenance(data, rel, r)
 
     questions = data.get("questions")
     if not isinstance(questions, list) or not questions:
@@ -227,6 +262,12 @@ def check_file(path: Path, rel: str, r: Report) -> tuple[str, str, int] | None:
     for i, raw in enumerate(questions):
         loc = f"{rel}, question {i + 1}"
         key = check_question(raw, loc, r)
+        if isinstance(raw, dict):
+            origin, verified = check_provenance(raw, loc, r, file_provenance)
+            bucket = (origin or "unset", verified)
+            r.provenance[bucket] = r.provenance.get(bucket, 0) + 1
+            if not verified:
+                r.unverified.append(f"{loc} [{origin or 'origin unset'}]: {str(raw.get('question', '')).strip()}")
         if key:
             if key in seen:
                 r.error(f"{loc}: duplicate of {seen[key]}")
@@ -255,7 +296,8 @@ def collect(args: list[str]) -> list[Path]:
 
 def main(argv: list[str]) -> int:
     strict = "--strict" in argv
-    argv = [a for a in argv if a != "--strict"]
+    list_unverified = "--unverified" in argv
+    argv = [a for a in argv if a not in ("--strict", "--unverified")]
     report = Report()
     totals: dict[str, dict[str, int]] = {}  # lang -> theme -> questions
     files = collect(argv)
@@ -276,6 +318,9 @@ def main(argv: list[str]) -> int:
         if len(titles) > 1:
             variants = "; ".join(f"'{t}' in {f}" for t, f in titles.items())
             report.warn(f"{lang}/{theme}: files disagree on the theme title ({variants}), the bot uses the first one")
+    if list_unverified:
+        for line in report.unverified:
+            print(f"unverified: {line}")
     for msg in report.warnings:
         print(f"warning: {msg}")
     for msg in report.errors:
@@ -283,6 +328,12 @@ def main(argv: list[str]) -> int:
     for lang, themes in sorted(totals.items()):
         detail = ", ".join(f"{t} {n}" for t, n in sorted(themes.items()))
         print(f"{lang}: {sum(themes.values())} questions in {len(themes)} themes ({detail})")
+    by_origin: dict[str, int] = {}
+    for (origin, _), n in report.provenance.items():
+        by_origin[origin] = by_origin.get(origin, 0) + n
+    n_verified = sum(n for (_, verified), n in report.provenance.items() if verified)
+    origins = ", ".join(f"{n} {o}" for o, n in sorted(by_origin.items()))
+    print(f"provenance: {origins or 'no questions'}; {n_verified} verified by a human")
     status = f"{len(files)} files, {len(report.errors)} errors, {len(report.warnings)} warnings"
     failed = bool(report.errors or (strict and report.warnings))
     print(("FAILED: " if failed else "OK: ") + status)

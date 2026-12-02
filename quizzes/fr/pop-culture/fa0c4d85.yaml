@@ -1,5 +1,6 @@
 theme: pop-culture
 lang: fr
+origin: ai
 time_per_question: 20
 questions:
   - question: "Qui a créé la série d'animation Les Simpson ?"

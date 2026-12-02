@@ -1,5 +1,6 @@
 theme: general
 lang: en
+origin: ai
 time_per_question: 20
 questions:
   - question: "What do you call a baby kangaroo?"

@@ -1,6 +1,7 @@
 theme: geography
 lang: en
 title: Geography
+origin: ai
 time_per_question: 20
 questions:
 

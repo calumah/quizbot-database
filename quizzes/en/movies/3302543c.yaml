@@ -1,6 +1,7 @@
 theme: movies
 lang: en
 title: Movies
+origin: ai
 time_per_question: 20
 questions:
   - question: Which film won the first Academy Award for Best Picture (then "Outstanding Picture")?

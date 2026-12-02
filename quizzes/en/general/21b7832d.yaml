@@ -1,6 +1,7 @@
 theme: general
 lang: en
 title: General knowledge
+origin: ai
 time_per_question: 20
 questions:
   - question: What is the capital of Canada?

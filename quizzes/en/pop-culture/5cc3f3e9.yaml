@@ -1,6 +1,7 @@
 theme: pop-culture
 lang: en
 title: Pop culture
+origin: ai
 time_per_question: 20
 questions:
   - question: In "Friends", what is the name of the coffee shop?

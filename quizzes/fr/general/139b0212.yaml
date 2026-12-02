@@ -1,6 +1,7 @@
 theme: general
 lang: fr
 title: Culture générale
+origin: ai
 time_per_question: 20
 questions:
 

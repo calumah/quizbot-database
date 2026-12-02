@@ -1,5 +1,6 @@
 theme: geography
 lang: en
+origin: ai
 time_per_question: 15
 questions:
   - question: Which country does this flag belong to?

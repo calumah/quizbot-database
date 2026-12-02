@@ -1,6 +1,7 @@
 theme: internet
 lang: en
 title: Internet culture
+origin: ai
 time_per_question: 20
 questions:
   - question: What does "HTTP" stand for?

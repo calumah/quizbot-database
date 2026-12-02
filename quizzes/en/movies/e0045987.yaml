@@ -1,5 +1,6 @@
 theme: movies
 lang: en
+origin: ai
 time_per_question: 20
 questions:
   - question: "In the 1990 film Home Alone, what is the name of the boy left behind by his family?"

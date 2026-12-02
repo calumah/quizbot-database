@@ -1,6 +1,7 @@
 theme: video-games
 lang: fr
 title: Jeux vidéo
+origin: ai
 time_per_question: 20
 questions:
 

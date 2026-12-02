@@ -1,5 +1,6 @@
 theme: movies
 lang: fr
+origin: ai
 time_per_question: 20
 questions:
   - question: "Dans quelle ville les frères Lumière donnent-ils, en décembre 1895, la première projection payante de cinéma ?"

@@ -1,6 +1,7 @@
 theme: music
 lang: en
 title: Music
+origin: ai
 time_per_question: 20
 questions:
   - question: Which band released the album "Abbey Road"?

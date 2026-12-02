@@ -1,6 +1,7 @@
 theme: literature
 lang: fr
 title: Littérature
+origin: ai
 time_per_question: 20
 questions:
 

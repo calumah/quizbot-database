@@ -1,5 +1,6 @@
 theme: video-games
 lang: en
+origin: ai
 time_per_question: 20
 questions:
   - question: "Which company developed Pokémon Red and Blue?"

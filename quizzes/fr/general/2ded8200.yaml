@@ -1,5 +1,6 @@
 theme: general
 lang: fr
+origin: ai
 time_per_question: 20
 questions:
   - question: "Quel fruit sert à fabriquer le cidre ?"

@@ -1,5 +1,6 @@
 theme: literature
 lang: fr
+origin: ai
 time_per_question: 20
 questions:
   - question: Qui est l'auteur traditionnel de l'« Iliade » et de l'« Odyssée » ?

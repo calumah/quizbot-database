@@ -1,6 +1,7 @@
 theme: literature
 lang: en
 title: Literature
+origin: ai
 time_per_question: 20
 questions:
   - question: Who wrote "1984"?

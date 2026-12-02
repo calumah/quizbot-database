@@ -1,6 +1,7 @@
 theme: music
 lang: fr
 title: Musique
+origin: ai
 time_per_question: 20
 questions:
 
