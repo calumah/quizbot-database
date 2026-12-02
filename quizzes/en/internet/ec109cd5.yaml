@@ -1,0 +1,69 @@
+theme: internet
+lang: en
+time_per_question: 20
+questions:
+
+  - question: "In the address \"shop.example.com\", what is \".com\" called?"
+    choices: ["A subdomain", "A top-level domain (TLD)", "A port", "A path"]
+    answer: 1
+    difficulty: easy
+    explanation: "TLDs are the last label of a domain name. They include generic ones like .com and country codes like .uk."
+    source: https://en.wikipedia.org/wiki/Top-level_domain
+
+  - question: "What was the first .com domain ever registered, in March 1985?"
+    choices: ["ibm.com", "symbolics.com", "apple.com", "xerox.com"]
+    answer: 1
+    difficulty: hard
+    explanation: "Symbolics, a computer maker from Massachusetts, registered it on 15 March 1985."
+    source: https://en.wikipedia.org/wiki/Symbolics
+
+  - question: "Which country does the \".me\" domain extension belong to?"
+    choices: ["Mexico", "Montenegro", "Malaysia", "Mauritius"]
+    answer: 1
+    difficulty: medium
+    explanation: "Montenegro became independent in 2006 and received .me. Mexico uses .mx and Malaysia .my."
+
+  - question: "Which type of DNS record tells other servers where to deliver a domain's email?"
+    choices: ["A", "CNAME", "TXT", "MX"]
+    answer: 3
+    difficulty: medium
+    explanation: "MX stands for Mail Exchanger. An A record, by contrast, points a name to an IPv4 address."
+
+  - question: "Which port does DNS use by default?"
+    choices: ["53", "80", "443", "25"]
+    answer: 0
+    difficulty: hard
+    explanation: "Port 80 is plain HTTP, 443 is HTTPS and 25 is SMTP for email."
+
+  - question: "What can you look up with a WHOIS query?"
+    choices: ["The registration details of a domain", "A website's visitor count", "Someone's email password", "The fastest route to a server"]
+    answer: 0
+    difficulty: easy
+    explanation: "It shows the registrar and the creation and expiry dates. Since GDPR in 2018, owners' personal details are usually hidden."
+    source: https://en.wikipedia.org/wiki/WHOIS
+
+  - question: "What does the padlock next to an HTTPS address actually guarantee?"
+    choices: ["The site is trustworthy", "The site has no malware", "The connection to the site is encrypted", "The site belongs to a government"]
+    answer: 2
+    difficulty: easy
+    explanation: "Phishing sites can have valid certificates too: encryption says nothing about who is on the other end."
+
+  - question: "Which nonprofit certificate authority made free, automated HTTPS certificates mainstream from 2015?"
+    choices: ["VeriSign", "DigiCert", "Let's Encrypt", "Cloudflare"]
+    answer: 2
+    difficulty: medium
+    explanation: "It is run by the Internet Security Research Group and now issues certificates for hundreds of millions of websites."
+    source: https://en.wikipedia.org/wiki/Let's_Encrypt
+
+  - question: "What is a \"self-signed\" certificate?"
+    choices: ["A certificate signed by its own owner rather than a trusted authority", "A certificate that renews itself", "A certificate for email only", "A certificate signed by the browser"]
+    answer: 0
+    difficulty: hard
+    explanation: "It still encrypts traffic, but browsers show a warning because no trusted authority vouches for it. That is fine for testing, but not for a public site."
+
+  - question: "Roughly how many addresses does IPv4 allow, which is why IPv6 was needed?"
+    choices: ["65 thousand", "4.3 billion", "1 trillion", "Unlimited"]
+    answer: 1
+    difficulty: medium
+    explanation: "IPv4 addresses are 32 bits long (2^32 is about 4.3 billion). IPv6 uses 128 bits, enough for an astronomical number of devices."
+    source: https://en.wikipedia.org/wiki/IPv6

@@ -1,0 +1,205 @@
+theme: internet
+lang: fr
+time_per_question: 20
+questions:
+
+  # --- Noms de domaine et TLD ---
+
+  - question: "Dans l'adresse « www.exemple.fr », comment appelle-t-on la partie « .fr » ?"
+    choices: ["Un sous-domaine", "Un port", "Un protocole", "Un domaine de premier niveau (TLD)"]
+    answer: 3
+    difficulty: easy
+    explanation: "TLD signifie Top-Level Domain : c'est la dernière partie d'un nom de domaine, comme .fr, .com ou .org."
+    source: https://fr.wikipedia.org/wiki/Domaine_de_premier_niveau
+
+  - question: "Quel organisme gère les noms de domaine en « .fr » ?"
+    choices: ["L'ARCEP", "La CNIL", "L'AFNIC", "L'ANSSI"]
+    answer: 2
+    difficulty: medium
+    explanation: "L'Association française pour le nommage Internet en coopération gère le .fr depuis 1998, ainsi que des extensions d'outre-mer comme .re ou .pm."
+    source: https://fr.wikipedia.org/wiki/Association_française_pour_le_nommage_Internet_en_coopération
+
+  - question: "Quel pays possède l'extension « .tv », très prisée des chaînes vidéo et des streamers ?"
+    choices: ["Tuvalu", "Tonga", "Taïwan", "Trinité-et-Tobago"]
+    answer: 0
+    difficulty: medium
+    explanation: "Ce petit État du Pacifique tire une part importante de ses revenus de la location de son extension."
+    source: https://fr.wikipedia.org/wiki/.tv
+
+  - question: "À quel territoire correspond l'extension « .io », très utilisée par les startups tech ?"
+    choices: ["L'île de Man", "L'Islande", "L'Inde", "Le territoire britannique de l'océan Indien"]
+    answer: 3
+    difficulty: hard
+    explanation: "Les développeurs l'apprécient parce que « IO » évoque input/output (entrée/sortie). L'Inde utilise .in, l'Islande .is et l'île de Man .im."
+
+  - question: "Quelle extension a été créée en 2014 pour la Bretagne ?"
+    choices: [".bre", ".brt", ".bzh", ".brz"]
+    answer: 2
+    difficulty: easy
+    explanation: "BZH est l'abréviation de Breizh, le nom breton de la Bretagne. L'extension est née du programme de nouvelles extensions lancé par l'ICANN en 2012."
+
+  - question: "Laquelle de ces extensions n'existait PAS lors de la création des premiers domaines en 1985 ?"
+    choices: [".com", ".org", ".info", ".edu"]
+    answer: 2
+    difficulty: hard
+    explanation: "Le .info n'est arrivé qu'en 2001. Les extensions d'origine étaient .com, .org, .net, .edu, .gov et .mil."
+
+  - question: "Quel organisme coordonne au niveau mondial les noms de domaine et les adresses IP ?"
+    choices: ["Le W3C", "L'UIT", "L'IETF", "L'ICANN"]
+    answer: 3
+    difficulty: medium
+    explanation: "L'ICANN, une organisation à but non lucratif créée en 1998 en Californie, supervise notamment la création des extensions."
+    source: https://fr.wikipedia.org/wiki/Internet_Corporation_for_Assigned_Names_and_Numbers
+
+  - question: "Comment appelle-t-on une entreprise qui vend et enregistre des noms de domaine, comme OVHcloud ou Gandi ?"
+    choices: ["Un hébergeur DNS", "Un fournisseur d'accès", "Une autorité de certification", "Un bureau d'enregistrement (registrar)"]
+    answer: 3
+    difficulty: medium
+    explanation: "Le registrar sert d'intermédiaire : il enregistre le domaine auprès du registre de l'extension (par exemple l'AFNIC pour le .fr)."
+
+  - question: "Dans « blog.exemple.fr », comment appelle-t-on la partie « blog » ?"
+    choices: ["Un sous-domaine", "Un TLD", "Un chemin", "Un alias de messagerie"]
+    answer: 0
+    difficulty: easy
+    explanation: "Le propriétaire d'exemple.fr peut créer autant de sous-domaines qu'il veut, sans les acheter séparément."
+
+  - question: "Que se passe-t-il quand on oublie de renouveler un nom de domaine ?"
+    choices: ["Il est supprimé définitivement et plus personne ne peut l'utiliser", "Il devient la propriété de l'ICANN", "Après une période de grâce, il peut être racheté par n'importe qui", "Il est renouvelé automatiquement et gratuitement"]
+    answer: 2
+    difficulty: easy
+    explanation: "Des sociétés guettent même les domaines qui expirent pour les racheter dès qu'ils redeviennent libres : c'est le drop catching."
+
+  - question: "Comment appelle-t-on la pratique qui consiste à enregistrer un domaine proche d'un site connu (comme « gooogle.com ») pour piéger les fautes de frappe ?"
+    choices: ["Le phishing", "Le cybersquatting inversé", "Le spoofing", "Le typosquatting"]
+    answer: 3
+    difficulty: medium
+    explanation: "Ces domaines servent souvent à afficher de la publicité ou à monter des pages de phishing qui imitent le vrai site."
+    source: https://fr.wikipedia.org/wiki/Typosquatting
+
+  # --- DNS ---
+
+  - question: "Le DNS est souvent comparé à quel objet du quotidien ?"
+    choices: ["Un annuaire téléphonique", "Une boîte aux lettres", "Un cadenas", "Un GPS"]
+    answer: 0
+    difficulty: easy
+    explanation: "Comme un annuaire associe un nom à un numéro, le DNS associe un nom de domaine à une adresse IP."
+    source: https://fr.wikipedia.org/wiki/Domain_Name_System
+
+  - question: "Quel type d'enregistrement DNS indique le serveur qui reçoit les e-mails d'un domaine ?"
+    choices: ["A", "CNAME", "MX", "TXT"]
+    answer: 2
+    difficulty: medium
+    explanation: "MX signifie Mail eXchanger. Sans enregistrement MX, un domaine ne peut pas recevoir de courriels."
+
+  - question: "Quel enregistrement DNS associe un nom de domaine à une adresse IPv6 ?"
+    choices: ["A", "NS", "MX", "AAAA"]
+    answer: 3
+    difficulty: hard
+    explanation: "L'enregistrement A pointe vers une adresse IPv4. Les quatre A rappellent qu'une adresse IPv6 est quatre fois plus longue (128 bits au lieu de 32)."
+
+  - question: "À quoi sert un enregistrement DNS de type CNAME ?"
+    choices: ["À faire d'un nom un alias d'un autre nom", "À chiffrer le trafic", "À indiquer le propriétaire du domaine", "À bloquer les spams"]
+    answer: 0
+    difficulty: hard
+    explanation: "Par exemple, www.exemple.fr peut être un CNAME vers exemple.fr : il suffit de changer l'adresse IP à un seul endroit."
+
+  - question: "Que désigne le TTL (Time To Live) d'un enregistrement DNS ?"
+    choices: ["La date d'expiration du domaine", "Le délai avant la suppression d'un e-mail", "Le temps de chargement d'une page", "La durée pendant laquelle la réponse peut être gardée en cache"]
+    answer: 3
+    difficulty: hard
+    explanation: "C'est pour cela qu'un changement de DNS peut mettre du temps à « se propager » : les anciennes réponses restent en cache jusqu'à la fin de leur TTL."
+
+  - question: "Combien d'identités de serveurs racine du DNS existe-t-il, nommées de A à M ?"
+    choices: ["3", "7", "13", "26"]
+    answer: 2
+    difficulty: hard
+    explanation: "Il y a 13 identités, mais chacune est répliquée sur des centaines de serveurs physiques répartis dans le monde."
+
+  - question: "Quel service DNS public, lancé par Cloudflare en 2018, a pour adresse 1.1.1.1 ?"
+    choices: ["Un résolveur DNS", "Un antivirus", "Un VPN payant", "Un moteur de recherche"]
+    answer: 0
+    difficulty: medium
+    explanation: "Un résolveur traduit les noms de domaine en adresses IP. Google propose un service similaire à l'adresse 8.8.8.8."
+
+  - question: "Quelle commande, présente sur Windows, macOS et Linux, permet d'interroger le DNS pour obtenir l'adresse IP d'un domaine ?"
+    choices: ["ipconfig", "nslookup", "chmod", "netflix"]
+    answer: 1
+    difficulty: medium
+    explanation: "nslookup signifie name server lookup. Sur Linux et macOS, la commande dig rend le même service avec plus de détails."
+
+  # --- WHOIS ---
+
+  - question: "À quoi sert un service WHOIS ?"
+    choices: ["À savoir qui a enregistré un nom de domaine", "À tester la vitesse de sa connexion", "À retrouver un mot de passe perdu", "À localiser un téléphone"]
+    answer: 0
+    difficulty: easy
+    explanation: "Un WHOIS indique notamment le registrar, la date de création et la date d'expiration d'un domaine."
+    source: https://fr.wikipedia.org/wiki/Whois
+
+  - question: "Pourquoi les coordonnées des propriétaires de domaines sont-elles masquées dans la plupart des WHOIS depuis 2018 ?"
+    choices: ["À cause du RGPD", "À cause d'une panne mondiale", "Parce que l'ICANN a fermé", "Parce que le DNS est devenu chiffré"]
+    answer: 0
+    difficulty: medium
+    explanation: "Le règlement européen sur la protection des données, entré en application en mai 2018, a poussé les registrars à cacher les données personnelles."
+
+  - question: "Quel protocole, plus moderne et structuré, a remplacé WHOIS pour les extensions génériques comme .com ?"
+    choices: ["RDAP", "SNMP", "LDAP", "FTP"]
+    answer: 0
+    difficulty: hard
+    explanation: "RDAP (Registration Data Access Protocol) renvoie des données structurées en JSON. L'ICANN a officiellement fait de RDAP la référence en janvier 2025."
+
+  # --- Certificats et HTTPS ---
+
+  - question: "Que garantit le cadenas affiché à côté d'une adresse en HTTPS ?"
+    choices: ["Que le site est honnête", "Que la connexion entre vous et le site est chiffrée", "Que le site n'a pas de virus", "Que le site est officiel et validé par l'État"]
+    answer: 1
+    difficulty: easy
+    explanation: "Un site de phishing peut tout à fait avoir un cadenas : le chiffrement ne dit rien de l'honnêteté de celui qui est au bout."
+
+  - question: "Comment appelle-t-on l'organisme qui délivre les certificats permettant le HTTPS ?"
+    choices: ["Un registrar", "Une autorité de certification", "Un résolveur", "Un pare-feu"]
+    answer: 1
+    difficulty: medium
+    explanation: "Les navigateurs font confiance à une liste d'autorités de certification : un certificat signé par l'une d'elles est accepté sans avertissement."
+
+  - question: "Quelle autorité de certification à but non lucratif, lancée fin 2015, délivre des certificats HTTPS gratuits et automatiques ?"
+    choices: ["Let's Encrypt", "VeriSign", "DigiCert", "Comodo"]
+    answer: 0
+    difficulty: medium
+    explanation: "En rendant les certificats gratuits, Let's Encrypt a largement contribué à généraliser le HTTPS sur le web."
+    source: https://fr.wikipedia.org/wiki/Let's_Encrypt
+
+  - question: "Le protocole SSL a été remplacé par quel protocole, qui sécurise aujourd'hui le HTTPS ?"
+    choices: ["SSH", "TLS", "TCP", "VPN"]
+    answer: 1
+    difficulty: medium
+    explanation: "SSL, créé par Netscape dans les années 1990, a été remplacé par TLS dès 1999. On continue pourtant souvent à parler de « certificats SSL »."
+    source: https://fr.wikipedia.org/wiki/Transport_Layer_Security
+
+  - question: "Que fait généralement un navigateur face à un site dont le certificat a expiré ?"
+    choices: ["Il l'affiche normalement", "Il affiche un avertissement de sécurité", "Il renouvelle le certificat lui-même", "Il redirige vers Google"]
+    answer: 1
+    difficulty: easy
+    explanation: "Les certificats ont une durée de validité limitée : oublier de les renouveler est une cause classique de panne de site."
+
+  - question: "Comment appelle-t-on un certificat valable pour tous les sous-domaines d'un domaine, comme *.exemple.fr ?"
+    choices: ["Un certificat racine", "Un certificat wildcard", "Un certificat auto-signé", "Un certificat EV"]
+    answer: 1
+    difficulty: hard
+    explanation: "Wildcard signifie joker : l'astérisque remplace n'importe quel sous-domaine de premier niveau, comme blog.exemple.fr ou shop.exemple.fr."
+
+  # --- Adresses IP ---
+
+  - question: "Quelle adresse IP désigne sa propre machine (localhost) ?"
+    choices: ["192.168.0.1", "8.8.8.8", "127.0.0.1", "255.255.255.255"]
+    answer: 2
+    difficulty: medium
+    explanation: "Il n'y a pas de meilleur endroit que 127.0.0.1, comme dit la blague des informaticiens : c'est l'adresse de boucle locale."
+    source: https://fr.wikipedia.org/wiki/Localhost
+
+  - question: "Pourquoi l'IPv6 a-t-il été créé pour succéder à l'IPv4 ?"
+    choices: ["Pour aller plus vite", "Parce que les adresses IPv4 venaient à manquer", "Pour remplacer le DNS", "Pour chiffrer tout le trafic"]
+    answer: 1
+    difficulty: medium
+    explanation: "L'IPv4 offre environ 4,3 milliards d'adresses (32 bits), trop peu pour tous les appareils connectés. L'IPv6 utilise 128 bits."
+    source: https://fr.wikipedia.org/wiki/IPv6
