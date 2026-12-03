@@ -166,7 +166,8 @@ are skipped. A `git pull` in the clone is enough to get new questions: the bot r
 1. Add questions to a new or existing file under `quizzes/<lang>/<theme>/` (create the folders for a new language
    or theme).
 2. Run `uv run scripts/validate.py`.
-3. Open a pull request.
+3. Open a pull request: see [CONTRIBUTING.md](CONTRIBUTING.md) for the templates (adding questions vs.
+   correcting existing ones).
 
 By contributing, you agree that your questions are published under CC BY 4.0 and confirm that you wrote them
 yourself (or that they come from a source compatible with CC BY 4.0, which you credit in the pull request).

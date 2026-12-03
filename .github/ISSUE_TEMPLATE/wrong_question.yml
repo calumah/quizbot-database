@@ -1,0 +1,23 @@
+name: Report a wrong question
+description: A question has a wrong answer, is ambiguous or outdated
+labels: [correction]
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Language, theme and file (if known)
+      placeholder: fr / movies / quizzes/fr/movies/3f9c2a1b.yaml
+  - type: textarea
+    id: question
+    attributes:
+      label: The question
+      description: Paste the question and its choices.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong?
+      description: Include a source if you have one. A pull request is welcome too.
+    validations:
+      required: true

@@ -1,0 +1,17 @@
+name: Propose questions or a theme
+description: Suggest new questions or a new theme (a pull request is even better)
+labels: [new-questions]
+body:
+  - type: input
+    id: theme
+    attributes:
+      label: Theme and language
+      placeholder: en / astronomy
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea or draft questions
+    validations:
+      required: true
