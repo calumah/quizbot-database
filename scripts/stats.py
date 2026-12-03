@@ -111,14 +111,23 @@ def language_name(code: str) -> str:
 
 def render(stats: dict) -> str:
     total = stats["total"]
-    cards = "".join(
-        f'<div class="card"><b>{value}</b><span>{label}</span></div>'
-        for value, label in (
-            (total["questions"], "questions"),
-            (total["languages"], "languages"),
-            (total["themes"], "themes"),
-            (f'{total["verified"]}', "verified by a human"),
+    verified_pct = pct(total["verified"], total["questions"])
+    cards = (
+        f'<div class="card hl"><b>{total["verified"]}</b><span>verified by humans ({verified_pct})</span></div>'
+        + "".join(
+            f'<div class="card"><b>{value}</b><span>{label}</span></div>'
+            for value, label in (
+                (total["questions"], "questions"),
+                (total["languages"], "languages"),
+                (total["themes"], "themes"),
+            )
         )
+    )
+    verified_bar = (
+        f'<div class="bar" role="img" aria-label="Verified by humans: {verified_pct}">'
+        f'<span class="seg easy" style="width:{100 * total["verified"] / max(total["questions"], 1):.2f}%"></span></div>'
+        f'<p class="lead">{total["verified"]} of {total["questions"]} questions checked by a person. '
+        f'<a href="{REPO_URL}#provenance">Help verify some</a>.</p>'
     )
     sections = []
     for lang, entry in stats["languages"].items():
@@ -138,7 +147,7 @@ def render(stats: dict) -> str:
         sections.append(
             f'<section><h2>{language_name(lang)} <small>{lang}</small></h2>'
             f'<div class="scroll"><table><thead><tr><th>Theme</th><th class="n">Questions</th>{head}'
-            f'<th class="n">Verified</th></tr></thead><tbody>{rows}</tbody><tfoot>{foot}</tfoot></table></div>'
+            f'<th class="n">Verified by humans</th></tr></thead><tbody>{rows}</tbody><tfoot>{foot}</tfoot></table></div>'
             f"</section>"
         )
     return f"""<!doctype html>
@@ -167,6 +176,7 @@ h1 {{ margin: 0 0 4px; }} h2 {{ margin: 32px 0 8px; }} h2 small, td small {{ col
 .lead {{ color: var(--muted); margin: 0 0 24px; }}
 .cards {{ display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }}
 .card {{ background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px 16px; }}
+.card.hl {{ border-color: var(--easy); }}
 .card b {{ display: block; font-size: 28px; line-height: 1.2; }} .card span {{ color: var(--muted); }}
 .bar {{ display: flex; height: 14px; border-radius: 7px; overflow: hidden; background: var(--line); margin-top: 12px; }}
 .seg.easy, .dot.easy {{ background: var(--easy); }} .seg.medium, .dot.medium {{ background: var(--medium); }}
@@ -187,6 +197,8 @@ footer {{ margin-top: 40px; color: var(--muted); font-size: 14px; }}
 <h1>QuizBot database</h1>
 <p class="lead">Questions in the open <a href="{REPO_URL}">quizbot-database</a>, updated on every change to <code>main</code>.</p>
 <div class="cards">{cards}</div>
+<h2>Verified by humans</h2>
+{verified_bar}
 <h2>Difficulty</h2>
 {difficulty_bar(total["difficulty"])}
 {legend(total["difficulty"])}

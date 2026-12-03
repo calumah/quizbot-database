@@ -333,7 +333,7 @@ def main(argv: list[str]) -> int:
         by_origin[origin] = by_origin.get(origin, 0) + n
     n_verified = sum(n for (_, verified), n in report.provenance.items() if verified)
     origins = ", ".join(f"{n} {o}" for o, n in sorted(by_origin.items()))
-    print(f"provenance: {origins or 'no questions'}; {n_verified} verified by a human")
+    print(f"provenance: {origins or 'no questions'}; {n_verified} verified by humans")
     status = f"{len(files)} files, {len(report.errors)} errors, {len(report.warnings)} warnings"
     failed = bool(report.errors or (strict and report.warnings))
     print(("FAILED: " if failed else "OK: ") + status)

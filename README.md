@@ -4,7 +4,7 @@ An open, multilingual database of multiple-choice quiz questions, in plain YAML.
 It is the question set of [QuizBot](https://github.com/calumah/slack-quizbot), a live quiz bot for Slack,
 but the format is simple enough to be used by any quiz tool.
 
-[![questions](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcalumah.github.io%2Fquizbot-database%2Fstats.json&query=%24.total.questions&label=questions&color=blue)](https://calumah.github.io/quizbot-database/) [![themes](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcalumah.github.io%2Fquizbot-database%2Fstats.json&query=%24.total.themes&label=themes&color=blue)](https://calumah.github.io/quizbot-database/) [![languages](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcalumah.github.io%2Fquizbot-database%2Fstats.json&query=%24.total.languages&label=languages&color=blue)](https://calumah.github.io/quizbot-database/) [![verified by a human](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcalumah.github.io%2Fquizbot-database%2Fstats.json&query=%24.total.verified&label=verified%20by%20a%20human&color=green)](https://calumah.github.io/quizbot-database/)
+[![questions](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcalumah.github.io%2Fquizbot-database%2Fstats.json&query=%24.total.questions&label=questions&color=blue)](https://calumah.github.io/quizbot-database/) [![themes](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcalumah.github.io%2Fquizbot-database%2Fstats.json&query=%24.total.themes&label=themes&color=blue)](https://calumah.github.io/quizbot-database/) [![languages](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcalumah.github.io%2Fquizbot-database%2Fstats.json&query=%24.total.languages&label=languages&color=blue)](https://calumah.github.io/quizbot-database/) [![verified by humans](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcalumah.github.io%2Fquizbot-database%2Fstats.json&query=%24.total.verified&label=verified%20by%20humans&color=green)](https://calumah.github.io/quizbot-database/)
 
 Live counters per language, theme and difficulty: **<https://calumah.github.io/quizbot-database/>**
 (updated on every change to `main`).
@@ -156,7 +156,7 @@ URLs pointing to a file rather than a page. Warnings (questions without `difficu
 ## Statistics page
 
 `uv run scripts/stats.py` builds the statistics page (`_site/index.html`) and its data (`_site/stats.json`):
-questions per language and theme, difficulty split, human-verified count. The `pages.yml` workflow runs it on every
+questions per language and theme, difficulty split, verified-by-humans count. The `pages.yml` workflow runs it on every
 push to `main` and publishes it on GitHub Pages (*Settings → Pages → Source: GitHub Actions*). The badges above read
 `stats.json` through shields.io.
 
