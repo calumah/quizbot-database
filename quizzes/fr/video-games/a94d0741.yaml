@@ -1,0 +1,319 @@
+theme: video-games
+lang: fr
+origin: ai
+time_per_question: 20
+questions:
+
+  # --- Jeux et studios français ---
+
+  - question: "Quel jeu a été élu jeu de l'année aux Game Awards 2025 ?"
+    choices: ["Hollow Knight: Silksong", "Clair Obscur: Expedition 33", "Death Stranding 2", "Kingdom Come: Deliverance II"]
+    answer: 1
+    difficulty: medium
+    explanation: "Le jeu français a raflé la plupart de ses nominations et battu le record de prix remportés par un seul jeu lors de la cérémonie."
+
+  - question: "Dans quelle ville est basé Sandfall Interactive, le studio de Clair Obscur: Expedition 33 ?"
+    choices: ["Lyon", "Bordeaux", "Paris", "Montpellier"]
+    answer: 3
+    difficulty: hard
+    explanation: "Le studio, fondé en 2020 par d'anciens employés d'Ubisoft, ne comptait qu'une trentaine de personnes."
+
+  - question: "Quelle époque française inspire l'univers de Clair Obscur: Expedition 33 ?"
+    choices: ["La Belle Époque", "Le Moyen Âge", "La Révolution française", "Les années 1970"]
+    answer: 0
+    difficulty: medium
+    explanation: "Ses décors et ses costumes évoquent le Paris de la fin du XIXe siècle."
+
+  - question: "Quelles créatures déjantées ont fait irruption dans l'univers de Rayman en 2006 ?"
+    choices: ["Les Minions", "Les Lapins Crétins", "Les Rayman Pirates", "Les Ptizêtres"]
+    answer: 1
+    difficulty: easy
+    explanation: "Leur cri « Bwaaah ! » a fait leur succès, au point qu'ils ont eu leur propre série de jeux et de dessins animés."
+
+  - question: "Dans quelle ville se déroule Assassin's Creed Unity (2014) ?"
+    choices: ["Londres", "Venise", "Paris", "Florence"]
+    answer: 2
+    difficulty: easy
+    explanation: "Le héros, Arno Dorian, traverse la Révolution française. Notre-Dame y est reproduite en détail."
+
+  - question: "Dans quel pays se déroule Assassin's Creed Shadows (2025) ?"
+    choices: ["La Chine", "La Corée", "L'Inde", "Le Japon"]
+    answer: 3
+    difficulty: medium
+    explanation: "On y incarne Naoe, une shinobi, et Yasuke, un samouraï d'origine africaine qui a réellement existé."
+
+  - question: "Qui a fondé le studio parisien Quantic Dream, créateur de Heavy Rain ?"
+    choices: ["David Cage", "Michel Ancel", "Frédérick Raynal", "Éric Chahi"]
+    answer: 0
+    difficulty: medium
+    explanation: "Il a fondé le studio en 1997 et écrit ses jeux narratifs, de Fahrenheit à Detroit: Become Human."
+
+  - question: "Quel jeu de Michel Ancel (2003) met en scène Jade, une reporter photographe ?"
+    choices: ["Remember Me", "Beyond Good & Evil", "Rayman 3", "Outcast"]
+    answer: 1
+    difficulty: medium
+    explanation: "Peu vendu à sa sortie, il est devenu culte. Sa suite est annoncée depuis 2017."
+
+  - question: "Quel studio bordelais a développé A Plague Tale: Innocence (2019) ?"
+    choices: ["Spiders", "Cyanide", "Kylotonn", "Asobo Studio"]
+    answer: 3
+    difficulty: medium
+    explanation: "Le même studio a ensuite développé Microsoft Flight Simulator, sorti en 2020."
+
+  - question: "Quel fléau envahit la France du XIVe siècle dans A Plague Tale: Innocence ?"
+    choices: ["Des loups", "Des rats", "Des corbeaux", "Des sauterelles"]
+    answer: 1
+    difficulty: easy
+    explanation: "Les rats craignent la lumière : Amicia et son petit frère Hugo se protègent avec des torches."
+
+  - question: "Quel pouvoir possède Max Caulfield dans Life is Strange (2015) ?"
+    choices: ["Lire dans les pensées", "Remonter le temps", "Devenir invisible", "Voir l'avenir"]
+    answer: 1
+    difficulty: easy
+    explanation: "Elle peut revenir quelques instants en arrière pour changer ses choix."
+
+  - question: "Quel jeu de Delphine Software (1992) suit l'agent Conrad B. Hart, amnésique ?"
+    choices: ["Flashback", "Another World", "Fade to Black", "Cruise for a Corpse"]
+    answer: 0
+    difficulty: medium
+    explanation: "Ses animations très fluides étaient réalisées en rotoscopie, à partir de mouvements filmés."
+
+  - question: "Quel éditeur lyonnais a publié Alone in the Dark en 1992 ?"
+    choices: ["Ubisoft", "Titus", "Infogrames", "Coktel Vision"]
+    answer: 2
+    difficulty: medium
+    explanation: "Infogrames a racheté la marque Atari en 2001 et a fini par prendre son nom."
+
+  - question: "Quel salon du jeu vidéo se tient chaque automne à Paris ?"
+    choices: ["La Gamescom", "Le Tokyo Game Show", "La PAX", "La Paris Games Week"]
+    answer: 3
+    difficulty: easy
+    explanation: "Organisé au parc des expositions de la porte de Versailles, c'est l'un des plus grands salons grand public d'Europe."
+
+  # --- Esport et créateurs ---
+
+  - question: "Quel streamer a lancé en 2020 le club d'esport Karmine Corp ?"
+    choices: ["Kameto", "ZeratoR", "Squeezie", "Gotaga"]
+    answer: 0
+    difficulty: medium
+    explanation: "Le nom Karmine mêle les prénoms de Kamel (Kameto) et d'Amine (Prime), qui a rejoint le projet la même année."
+
+  - question: "Sous quel pseudo joue Mathieu Herbaut, élu meilleur joueur de Counter-Strike au monde par HLTV en 2019 et 2020 ?"
+    choices: ["s1mple", "ZywOo", "NiKo", "kennyS"]
+    answer: 1
+    difficulty: medium
+    explanation: "Le joueur français est la star de l'équipe Vitality depuis 2018."
+
+  - question: "Quel streamer organise le ZEvent, marathon caritatif en direct sur Twitch ?"
+    choices: ["Gotaga", "Domingo", "ZeratoR", "Antoine Daniel"]
+    answer: 2
+    difficulty: easy
+    explanation: "Chaque édition réunit des dizaines de streamers et récolte des millions d'euros pour des associations."
+
+  - question: "Quel vidéaste a créé la série « Joueur du Grenier », qui tourne en dérision les mauvais jeux rétro ?"
+    choices: ["Antoine Daniel", "Mister MV", "Usul", "Frédéric Molas"]
+    answer: 3
+    difficulty: medium
+    explanation: "Il l'a lancée en 2009 avec Sébastien Rassiat, son acolyte à l'écran."
+
+  - question: "Quelle cérémonie annuelle, créée par Geoff Keighley, récompense les meilleurs jeux de l'année ?"
+    choices: ["The Game Awards", "Les BAFTA Games", "Les Golden Joystick Awards", "Les DICE Awards"]
+    answer: 0
+    difficulty: easy
+    explanation: "Elle a lieu chaque décembre à Los Angeles et sert aussi de vitrine pour annoncer de nouveaux jeux."
+
+  - question: "Quel grand salon du jeu vidéo de Los Angeles a été définitivement arrêté en 2023 ?"
+    choices: ["La Gamescom", "L'E3", "La BlizzCon", "La PAX"]
+    answer: 1
+    difficulty: medium
+    explanation: "Les éditeurs préféraient déjà organiser leurs propres présentations en ligne."
+
+  # --- Indés et succès récents ---
+
+  - question: "Quel jeu indépendant de Jonathan Blow (2008) fait remonter le temps pour résoudre des énigmes ?"
+    choices: ["Fez", "Limbo", "Braid", "The Witness"]
+    answer: 2
+    difficulty: medium
+    explanation: "Avec Super Meat Boy et Fez, il a lancé la vague des jeux indépendants des années 2010."
+
+  - question: "Quel jeu d'Edmund McMillen (2011) fait affronter des monstres à un enfant réfugié dans sa cave ?"
+    choices: ["Super Meat Boy", "Spelunky", "Enter the Gungeon", "The Binding of Isaac"]
+    answer: 3
+    difficulty: medium
+    explanation: "Son histoire est inspirée du récit biblique du sacrifice d'Isaac."
+
+  - question: "Dans Celeste (2018), quelle montagne Madeline gravit-elle ?"
+    choices: ["Le mont Celeste", "Le mont Fuji", "Le mont Olympe", "Le pic d'Azur"]
+    answer: 0
+    difficulty: easy
+    explanation: "Son ascension sert de métaphore à sa lutte contre l'anxiété."
+
+  - question: "Dans quel jeu de thatgamecompany (2012) traverse-t-on un désert vers une montagne lumineuse ?"
+    choices: ["Flower", "Journey", "Sky", "Abzû"]
+    answer: 1
+    difficulty: medium
+    explanation: "On peut y croiser un autre joueur anonyme et voyager avec lui sans pouvoir se parler."
+
+  - question: "Quel jeu de Playdead (2016) met en scène un garçon en fuite dans un monde sombre et inquiétant ?"
+    choices: ["Limbo", "Little Nightmares", "Unravel", "Inside"]
+    answer: 3
+    difficulty: hard
+    explanation: "Limbo (2010), son prédécesseur, était entièrement en noir et blanc."
+
+  - question: "Quel style graphique imite le jeu Cuphead (2017) ?"
+    choices: ["Les dessins animés des années 1930", "Les mangas des années 1980", "Le pixel art 8 bits", "Les vitraux médiévaux"]
+    answer: 0
+    difficulty: easy
+    explanation: "Toutes les animations ont été dessinées à la main, à l'image des studios Fleischer de l'époque."
+
+  - question: "Dans Stardew Valley, de qui le héros hérite-t-il de sa ferme ?"
+    choices: ["De son oncle", "De son père", "De son grand-père", "De sa tante"]
+    answer: 2
+    difficulty: easy
+    explanation: "Il quitte son travail de bureau chez Joja Corporation pour s'installer au village de Pélican."
+
+  - question: "Dans quel jeu de 2019 incarne-t-on une oie qui sème la pagaille dans un village anglais ?"
+    choices: ["Goat Simulator", "Duck Game", "Untitled Goose Game", "Honk!"]
+    answer: 2
+    difficulty: easy
+    explanation: "Voler des objets et cacher le râteau du jardinier fait partie de la liste des tâches."
+
+  - question: "Quel jeu de Hazelight (2021), élu jeu de l'année aux Game Awards, se joue obligatoirement à deux ?"
+    choices: ["A Way Out", "Split Fiction", "Unravel Two", "It Takes Two"]
+    answer: 3
+    difficulty: medium
+    explanation: "On y incarne un couple en instance de divorce, transformé en poupées."
+
+  - question: "Quel jeu de Nintendo, sorti en mars 2020, a connu un immense succès pendant le confinement ?"
+    choices: ["Animal Crossing: New Horizons", "Ring Fit Adventure", "Pokémon Épée", "Mario Kart 8 Deluxe"]
+    answer: 0
+    difficulty: easy
+    explanation: "Les joueurs y organisaient des anniversaires, des mariages et même des réunions de travail."
+
+  - question: "Quel jeu de Mediatonic (2020) fait s'affronter des personnages en forme de bonbons sur des parcours d'obstacles ?"
+    choices: ["Stumble Guys", "Fall Guys", "Gang Beasts", "Party Animals"]
+    answer: 1
+    difficulty: easy
+    explanation: "Inspiré des jeux télévisés comme Takeshi's Castle, il a fini par devenir gratuit."
+
+  - question: "Dans quel jeu de Psyonix (2015) joue-t-on au football avec des voitures ?"
+    choices: ["Rocket League", "Turbo Soccer", "Supersonic", "Car Ball"]
+    answer: 0
+    difficulty: easy
+    explanation: "C'est la suite d'un jeu de 2008 au nom imprononçable : Supersonic Acrobatic Rocket-Powered Battle-Cars."
+
+  - question: "Quel nom a pris la série de football d'EA, anciennement FIFA, en 2023 ?"
+    choices: ["EA Football", "EA Sports FC", "Ultimate Soccer", "EA World Cup"]
+    answer: 1
+    difficulty: easy
+    explanation: "EA et la FIFA ne sont pas parvenus à renouveler leur accord de licence."
+
+  - question: "Quelle série de football de Konami s'appelait Pro Evolution Soccer ?"
+    choices: ["eFootball", "Winning Eleven Pro", "Konami Kick", "Goal Master"]
+    answer: 0
+    difficulty: medium
+    explanation: "Au Japon, la série s'appelait Winning Eleven. Elle est devenue eFootball en 2021."
+
+  - question: "Quel marsupial orange de Naughty Dog a longtemps fait office de mascotte de la PlayStation ?"
+    choices: ["Spyro", "Ratchet", "Crash Bandicoot", "Sly Cooper"]
+    answer: 2
+    difficulty: easy
+    explanation: "Sorti en 1996, Crash Bandicoot devait servir de réponse à Mario et Sonic."
+
+  - question: "Quel studio a créé le dragon violet Spyro en 1998 ?"
+    choices: ["Naughty Dog", "Sucker Punch", "Traveller's Tales", "Insomniac Games"]
+    answer: 3
+    difficulty: hard
+    explanation: "Insomniac a ensuite créé Ratchet & Clank, puis les jeux Marvel's Spider-Man."
+
+  # --- Jargon et culture ---
+
+  - question: "Que signifie « GG », souvent écrit en fin de partie ?"
+    choices: ["Good game", "Go go", "Gagné grâce", "Game ganged"]
+    answer: 0
+    difficulty: easy
+    explanation: "Une formule de fair-play pour féliciter ses adversaires, ou parfois pour se moquer d'eux."
+
+  - question: "Que désigne l'abréviation PNJ ?"
+    choices: ["Un pseudo non joueur", "Un personnage non joueur", "Un point de navigation de jeu", "Un pouvoir non jouable"]
+    answer: 1
+    difficulty: easy
+    explanation: "C'est un personnage contrôlé par le jeu, comme un marchand ou un villageois. En anglais, on dit NPC."
+
+  - question: "Que fait un joueur qui « ragequit » ?"
+    choices: ["Il change d'équipe", "Il triche", "Il quitte la partie sous le coup de la colère", "Il gagne sans perdre une vie"]
+    answer: 2
+    difficulty: easy
+    explanation: "Le mot vient de l'anglais « rage » et « quit », colère et quitter."
+
+  - question: "Que désigne le « respawn » d'un joueur ?"
+    choices: ["Sa victoire", "Son abandon", "Sa montée en niveau", "Sa réapparition après sa mort"]
+    answer: 3
+    difficulty: easy
+    explanation: "Dans de nombreux jeux en ligne, on réapparaît au bout de quelques secondes, souvent à un point fixe."
+
+  - question: "Qu'est-ce qu'un jeu « free-to-play » ?"
+    choices: ["Un jeu gratuit à télécharger et à jouer", "Un jeu sans fin", "Un jeu libre de droits", "Un jeu sans connexion internet"]
+    answer: 0
+    difficulty: easy
+    explanation: "Il se finance souvent par des achats en jeu, comme des tenues ou des passes de combat."
+
+  - question: "Qu'est-ce qu'un « easter egg » dans un jeu vidéo ?"
+    choices: ["Un bonus de Pâques", "Un secret ou clin d'œil caché par les développeurs", "Un bug qui fait planter le jeu", "Une quête obligatoire"]
+    answer: 1
+    difficulty: easy
+    explanation: "Le terme vient de la chasse aux œufs de Pâques, qu'on cache pour qu'ils soient trouvés."
+
+  - question: "Dans quel jeu Atari de 1980 le programmeur Warren Robinett a-t-il caché son nom, l'un des premiers easter eggs connus ?"
+    choices: ["Pitfall!", "Pong", "Adventure", "Breakout"]
+    answer: 2
+    difficulty: hard
+    explanation: "Atari ne créditait pas ses programmeurs. Il a caché une salle secrète où s'affichait « Created by Warren Robinett »."
+
+  - question: "Comment appelle-t-on le décalage ressenti entre une action du joueur et sa prise en compte en ligne ?"
+    choices: ["Le crash", "Le glitch", "Le spawn", "Le lag"]
+    answer: 3
+    difficulty: easy
+    explanation: "Le ping mesure ce délai en millisecondes : plus il est bas, plus le jeu est réactif."
+
+  - question: "Quel système classe les jeux vidéo par âge en Europe ?"
+    choices: ["L'ESRB", "Le CERO", "Le PEGI", "L'USK"]
+    answer: 2
+    difficulty: easy
+    explanation: "Ses logos vont de 3 à 18 ans. L'ESRB est l'équivalent américain, et le CERO l'équivalent japonais."
+
+  - question: "Que désigne un « nerf » dans un jeu en ligne ?"
+    choices: ["Un affaiblissement d'un personnage ou d'une arme par une mise à jour", "Une attaque surprise", "Une arme en mousse", "Un bonus de vitesse"]
+    answer: 0
+    difficulty: medium
+    explanation: "Le mot vient des pistolets en mousse de la marque Nerf. L'inverse s'appelle un « buff »."
+
+  - question: "Que signifie le sigle « MMORPG » ?"
+    choices: ["Multi Mode Online Role-Playing Game", "Massively Multiplayer Online Role-Playing Game", "Mega Map Online RPG", "Multiplayer Mission Online Role-Playing Game"]
+    answer: 1
+    difficulty: medium
+    explanation: "C'est un jeu de rôle en ligne où des milliers de joueurs partagent le même monde, comme World of Warcraft."
+
+  - question: "Qu'est-ce qu'un « roguelike » ?"
+    choices: ["Un jeu de voleurs", "Un jeu de course", "Un jeu de cartes", "Un jeu aux niveaux générés aléatoirement où la mort est définitive"]
+    answer: 3
+    difficulty: medium
+    explanation: "On recommence à zéro à chaque mort. Les « roguelites » gardent une partie de la progression d'une partie à l'autre."
+
+  - question: "Que désigne le « cel-shading » ?"
+    choices: ["Un rendu 3D imitant le dessin animé", "Une technique d'éclairage réaliste", "Un mode de jeu en coopération", "Un système de sauvegarde"]
+    answer: 0
+    difficulty: hard
+    explanation: "Contours noirs et aplats de couleur : Zelda: The Wind Waker et Borderlands en sont des exemples célèbres."
+
+  - question: "Quel jeu est sorti en premier ?"
+    choices: ["Super Mario Bros.", "Tetris", "Pac-Man", "The Legend of Zelda"]
+    answer: 2
+    difficulty: medium
+    explanation: "Pac-Man date de 1980, Tetris de 1984, Super Mario Bros. de 1985 et Zelda de 1986."
+
+  - question: "Comment appelle-t-on la vitesse d'affichage d'un jeu, mesurée en images par seconde ?"
+    choices: ["Le ping", "La résolution", "Le framerate", "Le tick rate"]
+    answer: 2
+    difficulty: medium
+    explanation: "On l'exprime en FPS (frames per second). 30 et 60 images par seconde sont les standards les plus courants."

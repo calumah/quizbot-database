@@ -1,0 +1,301 @@
+theme: video-games
+lang: fr
+origin: ai
+time_per_question: 20
+questions:
+
+  # --- Rétro, arcade et consoles ---
+
+  - question: "Quelle console de Sony, sortie en 2000, pouvait aussi lire les DVD vidéo ?"
+    choices: ["PlayStation", "PlayStation 2", "PSP", "PlayStation 3"]
+    answer: 1
+    difficulty: easy
+    explanation: "Sa capacité à lire les DVD a beaucoup aidé à son succès, à une époque où les lecteurs DVD coûtaient cher."
+
+  - question: "Dans quel jeu Atari de 1979 détruit-on des rochers spatiaux avec un petit vaisseau triangulaire ?"
+    choices: ["Asteroids", "Space Invaders", "Defender", "Galaxian"]
+    answer: 0
+    difficulty: easy
+    explanation: "Asteroids utilisait un affichage vectoriel, qui traçait des lignes nettes au lieu de pixels."
+
+  - question: "Sous quel nom Mario apparaît-il dans le jeu d'arcade Donkey Kong (1981) ?"
+    choices: ["Mr. Video", "Plumber", "Jumpman", "Hero"]
+    answer: 2
+    difficulty: medium
+    explanation: "Il s'appelait Jumpman et était charpentier. Il n'a reçu le nom de Mario et son métier de plombier que plus tard."
+
+  - question: "Quel éditeur japonais a sorti le shoot'em up Galaga en 1981 ?"
+    choices: ["Taito", "Konami", "Capcom", "Namco"]
+    answer: 3
+    difficulty: medium
+    explanation: "Namco, déjà à l'origine de Pac-Man, en a fait la suite de Galaxian (1979)."
+
+  - question: "Quelle console 16 bits de Nintendo est sortie au Japon en 1990 sous le nom de Super Famicom ?"
+    choices: ["La Super Nintendo", "La Nintendo 64", "La Virtual Boy", "La GameCube"]
+    answer: 0
+    difficulty: easy
+    explanation: "En Europe, la Super Nintendo est arrivée en 1992."
+
+  - question: "Quelle console de Nintendo, sortie en 1996, utilisait encore des cartouches alors que la concurrence passait au CD ?"
+    choices: ["La Super Nintendo", "La GameCube", "La Nintendo 64", "La Wii"]
+    answer: 2
+    difficulty: easy
+    explanation: "Les cartouches chargeaient plus vite et résistaient au piratage, mais elles coûtaient plus cher à produire et contenaient moins de données."
+
+  - question: "Quel accessoire de la Nintendo 64 se branchait sur la manette pour la faire vibrer ?"
+    choices: ["Le Controller Pak", "Le Rumble Pak", "L'Expansion Pak", "Le Transfer Pak"]
+    answer: 1
+    difficulty: medium
+    explanation: "Le Rumble Pak est sorti en 1997 avec Star Fox 64. La vibration est ensuite devenue un standard des manettes."
+
+  - question: "Quelle console de Sega, sortie au Japon en 1994, lisait des CD ?"
+    choices: ["La Mega Drive", "La Master System", "La Game Gear", "La Saturn"]
+    answer: 3
+    difficulty: medium
+    explanation: "La Saturn a affronté la PlayStation de Sony, sortie la même année au Japon."
+
+  - question: "Quelle console portable de Sega, sortie en 1990, avait un écran couleur rétroéclairé ?"
+    choices: ["La Game Gear", "La Nomad", "La Lynx", "La Neo Geo Pocket"]
+    answer: 0
+    difficulty: medium
+    explanation: "Elle était plus puissante que la Game Boy, mais dévorait ses six piles en quelques heures."
+
+  - question: "En quelle année la Game Boy Color est-elle sortie ?"
+    choices: ["1994", "1996", "1998", "2001"]
+    answer: 2
+    difficulty: hard
+    explanation: "Elle restait compatible avec les jeux de la Game Boy d'origine, qui datait de 1989."
+
+  - question: "Quelle console portable de Sony est sortie au Japon en 2004 ?"
+    choices: ["La PS Vita", "La PSP", "La PocketStation", "La PS One"]
+    answer: 1
+    difficulty: easy
+    explanation: "La PSP (PlayStation Portable) lisait des disques optiques miniatures appelés UMD."
+
+  - question: "Quelle console de Microsoft a succédé à la première Xbox en 2005 ?"
+    choices: ["La Xbox One", "La Xbox Series X", "La Xbox Live", "La Xbox 360"]
+    answer: 3
+    difficulty: easy
+    explanation: "Elle est sortie un an avant la PlayStation 3 et la Wii."
+
+  - question: "Quel jeu Atari de 1982, adapté d'un film de Spielberg, est associé au krach du jeu vidéo de 1983 ?"
+    choices: ["E.T. l'extra-terrestre", "Les Dents de la mer", "Indiana Jones", "Rencontres du troisième type"]
+    answer: 0
+    difficulty: medium
+    explanation: "Des cartouches invendues ont été enterrées dans le désert du Nouveau-Mexique. Des fouilles les ont retrouvées en 2014."
+
+  - question: "Dans quel jeu d'arcade de 1981 doit-on faire traverser une route puis une rivière à une grenouille ?"
+    choices: ["Q*bert", "Dig Dug", "Frogger", "Centipede"]
+    answer: 2
+    difficulty: easy
+    explanation: "Frogger a été développé par Konami et distribué en arcade par Sega."
+
+  - question: "Comment s'appelle le fantôme rouge de Pac-Man, celui qui poursuit le joueur le plus directement ?"
+    choices: ["Inky", "Blinky", "Pinky", "Clyde"]
+    answer: 1
+    difficulty: medium
+    explanation: "Chaque fantôme a son comportement : Blinky fonce sur Pac-Man, Pinky tente de lui couper la route."
+
+  - question: "Quel jeu de Taito (1986) met en scène deux dragons qui capturent leurs ennemis dans des bulles ?"
+    choices: ["Rainbow Islands", "Snow Bros.", "Puzzle Bobble", "Bubble Bobble"]
+    answer: 3
+    difficulty: medium
+    explanation: "Bub et Bob sont devenus les héros de nombreux autres jeux, dont le jeu de réflexion Puzzle Bobble."
+
+  - question: "Quel jeu de combat de Midway, sorti en 1992, est célèbre pour ses « Fatalities » ?"
+    choices: ["Mortal Kombat", "Killer Instinct", "Tekken", "Virtua Fighter"]
+    answer: 0
+    difficulty: easy
+    explanation: "Sa violence a fait polémique aux États-Unis et a contribué à la création de l'ESRB, l'organisme de classification par âge."
+
+  - question: "Quel personnage de Street Fighter II est un lutteur russe ?"
+    choices: ["Dhalsim", "Guile", "Zangief", "E. Honda"]
+    answer: 2
+    difficulty: medium
+    explanation: "Zangief est connu pour son Spinning Piledriver, une prise qu'on exécute en faisant un tour complet du joystick."
+
+  - question: "Quelle combattante de Street Fighter II est la première héroïne jouable de la série ?"
+    choices: ["Cammy", "Chun-Li", "Juri", "Sakura"]
+    answer: 1
+    difficulty: medium
+    explanation: "Chun-Li est une agente d'Interpol qui cherche à venger son père."
+
+  - question: "Quel jeu d'id Software, sorti en 1993, a popularisé le jeu de tir à la première personne et les parties en réseau ?"
+    choices: ["Quake", "Duke Nukem 3D", "Heretic", "Doom"]
+    answer: 3
+    difficulty: easy
+    explanation: "Son mode « deathmatch » a lancé la mode des parties en réseau local."
+
+  - question: "Quel jeu d'id Software de 1992 se déroule dans un château nazi ?"
+    choices: ["Wolfenstein 3D", "Commander Keen", "Doom", "Hexen"]
+    answer: 0
+    difficulty: medium
+    explanation: "Le héros, B.J. Blazkowicz, s'évade du château Wolfenstein."
+
+  - question: "Quel jeu de Westwood Studios, sorti en 1992, est considéré comme le fondateur du jeu de stratégie en temps réel moderne ?"
+    choices: ["Warcraft", "Command & Conquer", "Dune II", "Age of Empires"]
+    answer: 2
+    difficulty: hard
+    explanation: "Dune II a fixé les codes du genre : récolte de ressources, construction de bases et sélection d'unités à la souris."
+
+  - question: "Que collecte Sonic dans ses niveaux pour se protéger des coups ?"
+    choices: ["Des pièces", "Des anneaux", "Des étoiles", "Des émeraudes"]
+    answer: 1
+    difficulty: easy
+    explanation: "Tant qu'il porte au moins un anneau, un coup lui fait perdre ses anneaux mais pas une vie."
+
+  - question: "Comment s'appelle le renard à deux queues qui accompagne Sonic ?"
+    choices: ["Knuckles", "Shadow", "Amy", "Tails"]
+    answer: 3
+    difficulty: easy
+    explanation: "Tails peut voler en faisant tourner ses deux queues comme une hélice."
+
+  - question: "Comment s'appelle le savant fou ennemi juré de Sonic ?"
+    choices: ["Le Dr Robotnik", "Le Dr Wily", "Le Dr Light", "Le Dr Neo Cortex"]
+    answer: 0
+    difficulty: easy
+    explanation: "On l'appelle aussi Eggman. Le Dr Wily est l'ennemi de Mega Man, et Neo Cortex celui de Crash Bandicoot."
+
+  - question: "Dans quel jeu d'arcade de Sega (1986) conduit-on une Ferrari Testarossa décapotable ?"
+    choices: ["Hang-On", "Pole Position", "OutRun", "Daytona USA"]
+    answer: 2
+    difficulty: medium
+    explanation: "On y choisit son itinéraire aux embranchements, et sa musique dans la radio de la voiture."
+
+  - question: "Comment s'appelait le petit robot vendu avec certaines NES ?"
+    choices: ["Zapper", "R.O.B.", "Gyro", "Robby"]
+    answer: 1
+    difficulty: hard
+    explanation: "R.O.B. (Robotic Operating Buddy) aidait surtout à présenter la NES comme un jouet, et non comme une console, après le krach de 1983."
+
+  - question: "Quelle console de Nintendo, sortie en 2012, avait une manette équipée d'un écran tactile ?"
+    choices: ["La Wii", "La Switch", "La 3DS", "La Wii U"]
+    answer: 3
+    difficulty: easy
+    explanation: "La Wii U a été un échec commercial, mais beaucoup de ses jeux ont ensuite été adaptés sur Switch."
+
+  - question: "Quelle console portable de Nintendo affichait des images en relief sans lunettes ?"
+    choices: ["La Nintendo 3DS", "La Nintendo DS", "La Virtual Boy", "La Game Boy Advance"]
+    answer: 0
+    difficulty: easy
+    explanation: "Sortie en 2011, elle permettait de régler l'effet 3D, voire de le couper, avec un curseur."
+
+  - question: "Sous quel nom la NES est-elle sortie au Japon en 1983 ?"
+    choices: ["Le Super Famicom", "Le Game & Watch", "Le Famicom", "Le Color TV-Game"]
+    answer: 2
+    difficulty: medium
+    explanation: "Famicom est la contraction de « Family Computer »."
+
+  - question: "Que signifie l'acronyme RPG ?"
+    choices: ["Rapid Play Game", "Role-Playing Game", "Real Player Game", "Random Party Game"]
+    answer: 1
+    difficulty: easy
+    explanation: "En français, on parle de jeu de rôle."
+
+  - question: "Dans quel jeu d'arcade d'Atari (1980) pilote-t-on un char dans un décor en 3D vectorielle ?"
+    choices: ["Tank", "Combat", "Tempest", "Battlezone"]
+    answer: 3
+    difficulty: hard
+    explanation: "On regardait l'écran à travers un viseur, comme dans un périscope. L'armée américaine en aurait même commandé une version d'entraînement."
+
+  - question: "Quelle console de Sony est sortie en novembre 2020 ?"
+    choices: ["La PlayStation 5", "La PlayStation 4 Pro", "La PS Vita", "La PlayStation 4"]
+    answer: 0
+    difficulty: easy
+    explanation: "Elle est sortie quelques jours après les Xbox Series X et S de Microsoft."
+
+  - question: "Quel fabricant a lancé la console Jaguar en 1993 ?"
+    choices: ["Sega", "Panasonic", "Atari", "Commodore"]
+    answer: 2
+    difficulty: medium
+    explanation: "Présentée comme la première console 64 bits, elle a été un échec. Atari a ensuite abandonné le marché des consoles."
+
+  - question: "Avant Prince of Persia, quel jeu de combat Jordan Mechner a-t-il créé en 1984 ?"
+    choices: ["Yie Ar Kung-Fu", "Karateka", "Kung-Fu Master", "International Karate"]
+    answer: 1
+    difficulty: hard
+    explanation: "Il a réalisé Karateka quand il était encore étudiant, en filmant déjà des mouvements réels pour animer ses personnages."
+
+  - question: "Quelle console de Sega est sortie au Japon en 1985 sous le nom de Mark III ?"
+    choices: ["La Mega Drive", "La SG-1000", "La Saturn", "La Master System"]
+    answer: 3
+    difficulty: hard
+    explanation: "Elle a très bien marché en Europe et au Brésil, beaucoup moins aux États-Unis et au Japon, dominés par Nintendo."
+
+  - question: "Dans quel shoot'em up de Konami (1985) pilote-t-on le vaisseau Vic Viper ?"
+    choices: ["Gradius", "R-Type", "Xevious", "Darius"]
+    answer: 0
+    difficulty: hard
+    explanation: "Gradius a popularisé la barre d'améliorations qu'on remplit en ramassant des capsules."
+
+  - question: "Quel shoot'em up de Capcom (1984) se déroule dans le ciel du Pacifique pendant la Seconde Guerre mondiale ?"
+    choices: ["Strikers 1945", "Raiden", "1942", "Sky Kid"]
+    answer: 2
+    difficulty: medium
+    explanation: "Son titre est aussi l'année de la bataille de Midway, qui sert de décor au jeu."
+
+  - question: "Dans Tetris, combien de lignes faut-il compléter d'un coup pour réussir un « Tetris » ?"
+    choices: ["2", "4", "3", "5"]
+    answer: 1
+    difficulty: easy
+    explanation: "Seule la pièce en forme de barre peut compléter quatre lignes d'un coup. C'est le coup qui rapporte le plus."
+
+  - question: "Comment appelle-t-on les pièces de Tetris, formées de quatre carrés ?"
+    choices: ["Des pentaminos", "Des polygones", "Des blocs-quatre", "Des tétrominos"]
+    answer: 3
+    difficulty: medium
+    explanation: "Le nom du jeu mêle « tétra » (quatre, en grec) et tennis, le sport préféré d'Alexeï Pajitnov."
+
+  - question: "Quel musicien, membre du groupe Dreams Come True, a composé la musique des premiers Sonic sur Mega Drive ?"
+    choices: ["Masato Nakamura", "Yuzo Koshiro", "Koji Kondo", "Hiroshi Kawaguchi"]
+    answer: 0
+    difficulty: hard
+    explanation: "Sega a fait appel à cette star de la pop japonaise pour Sonic the Hedgehog (1991) et sa suite."
+
+  - question: "Quelle console de Nintendo, sortie en 1995, affichait des images rouges et noires dans un casque posé sur un pied ?"
+    choices: ["La Game Boy Pocket", "Le Satellaview", "La Virtual Boy", "Le Power Glove"]
+    answer: 2
+    difficulty: medium
+    explanation: "Inconfortable et donnant mal à la tête, la Virtual Boy a été arrêtée moins d'un an après sa sortie."
+
+  - question: "Quel concepteur a créé le jeu de stratégie Civilization (1991) ?"
+    choices: ["Will Wright", "Sid Meier", "Peter Molyneux", "Richard Garriott"]
+    answer: 1
+    difficulty: medium
+    explanation: "Son nom figure dans le titre de la plupart de ses jeux : « Sid Meier's Civilization »."
+
+  - question: "Quel jeu de Will Wright, sorti en 1989, fait gérer une ville entière ?"
+    choices: ["Les Sims", "Populous", "Theme Park", "SimCity"]
+    answer: 3
+    difficulty: medium
+    explanation: "SimCity n'avait ni fin ni score à battre, une idée qui a d'abord fait hésiter les éditeurs."
+
+  - question: "Quel jeu de Blizzard (1996) fait explorer des souterrains sous le village de Tristram ?"
+    choices: ["Diablo", "Warcraft II", "StarCraft", "The Lost Vikings"]
+    answer: 0
+    difficulty: medium
+    explanation: "Diablo a popularisé le hack'n'slash, où l'on enchaîne les monstres pour ramasser du butin généré au hasard."
+
+  - question: "Quel jeu d'Enix (1986) a lancé la série de jeux de rôle la plus populaire au Japon ?"
+    choices: ["Final Fantasy", "Phantasy Star", "Dragon Quest", "The Legend of Zelda"]
+    answer: 2
+    difficulty: medium
+    explanation: "Au Japon, chaque nouvel épisode était un événement national. Selon une légende tenace, les sorties ont été fixées le week-end pour éviter l'absentéisme."
+
+  - question: "Quel mangaka, auteur de Dragon Ball, a dessiné les personnages de Dragon Quest ?"
+    choices: ["Eiichiro Oda", "Akira Toriyama", "Masashi Kishimoto", "Osamu Tezuka"]
+    answer: 1
+    difficulty: easy
+    explanation: "Il a dessiné les personnages et les monstres de la série, dont le célèbre Gluant, jusqu'à sa mort en 2024."
+
+  - question: "Quel nom porte la console de Nintendo sortie en juin 2025 ?"
+    choices: ["La Switch Pro", "La Super Switch", "La Switch Plus", "La Nintendo Switch 2"]
+    answer: 3
+    difficulty: easy
+    explanation: "Elle a succédé à la Switch de 2017, avec un écran plus grand et des Joy-Con qui se fixent par aimants."
+
+  - question: "Quel jeu de Square, sorti en 1987, a lancé une célèbre série de jeux de rôle ?"
+    choices: ["Final Fantasy", "Secret of Mana", "Chrono Trigger", "Kingdom Hearts"]
+    answer: 0
+    difficulty: medium
+    explanation: "Selon la légende, son titre viendrait du fait qu'il devait être le dernier jeu de Square en cas d'échec. Ses créateurs ont depuis nuancé cette histoire."

@@ -1,0 +1,307 @@
+theme: video-games
+lang: fr
+origin: ai
+time_per_question: 20
+questions:
+
+  # --- Grandes licences modernes ---
+
+  - question: "Comment s'appelle le sorceleur héros de la série The Witcher ?"
+    choices: ["Geralt de Riv", "Vesemir", "Lambert", "Dandelion"]
+    answer: 0
+    difficulty: easy
+    explanation: "Les sorceleurs sont des chasseurs de monstres aux pouvoirs obtenus par mutation."
+
+  - question: "Quel écrivain polonais a créé l'univers de The Witcher ?"
+    choices: ["Stanisław Lem", "Andrzej Sapkowski", "Olga Tokarczuk", "Jacek Dukaj"]
+    answer: 1
+    difficulty: medium
+    explanation: "Ses nouvelles et romans sont parus à partir de 1986, bien avant les jeux de CD Projekt Red."
+
+  - question: "Dans The Witcher 3, comment s'appelle la fille adoptive de Geralt ?"
+    choices: ["Yennefer", "Triss", "Keira", "Ciri"]
+    answer: 3
+    difficulty: easy
+    explanation: "Ciri porte le Sang Ancien, qui lui permet de voyager entre les mondes."
+
+  - question: "Dans quelle ville fictive se déroule GTA V (2013) ?"
+    choices: ["Liberty City", "Vice City", "Los Santos", "San Fierro"]
+    answer: 2
+    difficulty: easy
+    explanation: "Los Santos s'inspire de Los Angeles, Vice City de Miami et Liberty City de New York."
+
+  - question: "Combien de personnages principaux peut-on incarner dans le mode histoire de GTA V ?"
+    choices: ["1", "2", "4", "3"]
+    answer: 3
+    difficulty: easy
+    explanation: "Michael, Franklin et Trevor, entre lesquels on alterne en cours de partie."
+
+  - question: "Quel western de Rockstar Games, sorti en 2018, suit le hors-la-loi Arthur Morgan ?"
+    choices: ["Red Dead Redemption 2", "Call of Juarez", "Red Dead Revolver", "Gun"]
+    answer: 0
+    difficulty: easy
+    explanation: "Son histoire se déroule en 1899, avant celle du premier Red Dead Redemption."
+
+  - question: "Comment s'appelle le chef de la bande d'Arthur Morgan dans Red Dead Redemption 2 ?"
+    choices: ["John Marston", "Dutch van der Linde", "Micah Bell", "Bill Williamson"]
+    answer: 1
+    difficulty: medium
+    explanation: "Dutch, charismatique et de plus en plus paranoïaque, répète sans cesse qu'il a « un plan »."
+
+  - question: "Quel est le nom du héros spartiate de la série God of War ?"
+    choices: ["Leonidas", "Achille", "Kratos", "Persée"]
+    answer: 2
+    difficulty: easy
+    explanation: "Sa peau couleur de cendre vient des cendres de sa famille, qui y sont restées collées."
+
+  - question: "Dans quelle mythologie se déroule God of War (2018) ?"
+    choices: ["Grecque", "Égyptienne", "Japonaise", "Nordique"]
+    answer: 3
+    difficulty: easy
+    explanation: "Les premiers épisodes se déroulaient en Grèce antique, d'où vient Kratos."
+
+  - question: "Dans Halo, comment s'appelle l'intelligence artificielle qui accompagne le Master Chief ?"
+    choices: ["Cortana", "GLaDOS", "EDI", "SHODAN"]
+    answer: 0
+    difficulty: easy
+    explanation: "Microsoft a ensuite donné son nom à son assistant vocal pour Windows."
+
+  - question: "Dans la série Mass Effect, quel nom de famille porte le commandant que l'on incarne ?"
+    choices: ["Anderson", "Vakarian", "Hackett", "Shepard"]
+    answer: 3
+    difficulty: medium
+    explanation: "Le joueur choisit son prénom, son apparence et son sexe, mais pas son nom de famille."
+
+  - question: "Quel studio canadien a créé Mass Effect et Dragon Age ?"
+    choices: ["Ubisoft Montréal", "BioWare", "Eidos Montréal", "Relic"]
+    answer: 1
+    difficulty: medium
+    explanation: "Fondé en 1995 à Edmonton par trois médecins, BioWare s'est d'abord fait connaître avec Baldur's Gate."
+
+  - question: "Comment s'appelle la cité sous-marine de BioShock (2007) ?"
+    choices: ["Columbia", "Atlantis", "Rapture", "Neptune"]
+    answer: 2
+    difficulty: medium
+    explanation: "Columbia est la cité volante de BioShock Infinite (2013)."
+
+  - question: "Dans Fallout, quelle entreprise a construit les abris antiatomiques ?"
+    choices: ["Vault-Tec", "Umbrella", "Aperture Science", "Abstergo"]
+    answer: 0
+    difficulty: medium
+    explanation: "Sa mascotte, le Vault Boy blond au pouce levé, est devenue le symbole de la série."
+
+  - question: "Dans Skyrim, quel titre porte le héros, capable d'absorber l'âme des dragons ?"
+    choices: ["Le Héros de Kvatch", "Le Nérévarine", "Le Champion de Cyrodiil", "L'Enfant de dragon"]
+    answer: 3
+    difficulty: easy
+    explanation: "Il peut utiliser les Cris, des formules en langue draconique."
+
+  - question: "Dans Dark Souls, que sont les feux de camp disséminés dans le monde ?"
+    choices: ["Des boutiques", "Des points de sauvegarde et de repos", "Des pièges", "Des arènes de boss"]
+    answer: 1
+    difficulty: easy
+    explanation: "S'y reposer rend la santé, mais fait aussi réapparaître les ennemis vaincus."
+
+  - question: "Quel jeu de FromSoftware (2015) se déroule dans la ville gothique de Yharnam ?"
+    choices: ["Demon's Souls", "Dark Souls III", "Bloodborne", "Lies of P"]
+    answer: 2
+    difficulty: medium
+    explanation: "Sorti en exclusivité sur PlayStation 4, il s'inspire de l'horreur victorienne et de Lovecraft."
+
+  - question: "Quel jeu de FromSoftware (2019) se déroule dans un Japon inspiré de l'ère Sengoku ?"
+    choices: ["Sekiro: Shadows Die Twice", "Nioh", "Ghost of Tsushima", "Tenchu"]
+    answer: 0
+    difficulty: medium
+    explanation: "Il a été élu jeu de l'année aux Game Awards 2019. Nioh et Ghost of Tsushima viennent d'autres studios."
+
+  - question: "Quel romancier américain a participé à l'univers d'Elden Ring ?"
+    choices: ["Stephen King", "Neil Gaiman", "Brandon Sanderson", "George R. R. Martin"]
+    answer: 3
+    difficulty: easy
+    explanation: "L'auteur du Trône de fer a écrit la mythologie du monde, des milliers d'années avant l'histoire du jeu."
+
+  - question: "Dans The Last of Us, quel champignon transforme les humains en infectés ?"
+    choices: ["Le Penicillium", "Le Cordyceps", "L'Amanite", "Le Mycélium X"]
+    answer: 1
+    difficulty: medium
+    explanation: "Il existe vraiment : dans la nature, le Cordyceps parasite des insectes et contrôle leur comportement."
+
+  - question: "Comment s'appelle le chasseur de trésors héros de la série Uncharted ?"
+    choices: ["Nathan Drake", "Victor Sullivan", "Lara Croft", "Indiana Jones"]
+    answer: 0
+    difficulty: easy
+    explanation: "Il prétend descendre du corsaire anglais Francis Drake."
+
+  - question: "Comment s'appelle l'héroïne chasseuse de Horizon Zero Dawn (2017) ?"
+    choices: ["Ellie", "Senua", "Aloy", "Kassandra"]
+    answer: 2
+    difficulty: easy
+    explanation: "Elle affronte des machines en forme d'animaux dans un monde post-apocalyptique."
+
+  - question: "Dans quel jeu d'Hideo Kojima (2019) livre-t-on des colis à travers des États-Unis dévastés ?"
+    choices: ["Metal Gear Solid V", "P.T.", "OD", "Death Stranding"]
+    answer: 3
+    difficulty: easy
+    explanation: "Le héros, Sam Porter Bridges, doit reconnecter les villes isolées à un réseau commun."
+
+  - question: "Quel acteur prête ses traits à Sam Porter Bridges dans Death Stranding ?"
+    choices: ["Mads Mikkelsen", "Norman Reedus", "Keanu Reeves", "Troy Baker"]
+    answer: 1
+    difficulty: medium
+    explanation: "Révélé par la série The Walking Dead, il partage l'affiche avec Mads Mikkelsen et Léa Seydoux."
+
+  - question: "Quel acteur incarne Johnny Silverhand dans Cyberpunk 2077 ?"
+    choices: ["Keanu Reeves", "Idris Elba", "Ryan Gosling", "Tom Hardy"]
+    answer: 0
+    difficulty: easy
+    explanation: "Sa présentation surprise au salon E3 2019, avec un « You're breathtaking! », est devenue un mème."
+
+  - question: "Quel studio a développé le jeu de tir en équipe Overwatch (2016) ?"
+    choices: ["Valve", "Riot Games", "Blizzard Entertainment", "Bungie"]
+    answer: 2
+    difficulty: easy
+    explanation: "C'était la première nouvelle licence de Blizzard depuis StarCraft en 1998."
+
+  - question: "Comment s'appelle la carte principale de League of Legends ?"
+    choices: ["L'Abîme hurlant", "Le Bois tordu", "Le Rift de Runeterra", "La Faille de l'invocateur"]
+    answer: 3
+    difficulty: medium
+    explanation: "Deux équipes s'y affrontent sur trois voies, à travers la jungle qui les sépare."
+
+  - question: "Combien de joueurs compte chaque équipe dans une partie classique de League of Legends ?"
+    choices: ["3", "5", "4", "6"]
+    answer: 1
+    difficulty: easy
+    explanation: "Il y en a un par voie, plus un joueur dans la jungle."
+
+  - question: "Quel MOBA de Valve (2013) est la suite d'un mod de Warcraft III ?"
+    choices: ["Dota 2", "Heroes of the Storm", "Smite", "Deadlock"]
+    answer: 0
+    difficulty: medium
+    explanation: "Son tournoi annuel, The International, a longtemps offert les plus grosses récompenses de l'esport."
+
+  - question: "Dans Counter-Strike, quelles sont les deux équipes en présence ?"
+    choices: ["Les Rouges et les Bleus", "Les Alliés et l'Axe", "Les Terroristes et les Antiterroristes", "Les Mercenaires et les Rebelles"]
+    answer: 2
+    difficulty: easy
+    explanation: "Dans le mode principal, les uns posent une bombe, les autres doivent les en empêcher ou la désamorcer."
+
+  - question: "Dans Fortnite Battle Royale, comment s'appelle la zone qui se resserre pendant la partie ?"
+    choices: ["Le brouillard", "Le cercle de feu", "La zone rouge", "La tempête"]
+    answer: 3
+    difficulty: medium
+    explanation: "Elle force les joueurs survivants à se rapprocher jusqu'à l'affrontement final."
+
+  - question: "Dans Minecraft, quel monstre vert et silencieux explose près du joueur ?"
+    choices: ["Le Zombie", "Le Creeper", "L'Enderman", "Le Slime"]
+    answer: 1
+    difficulty: easy
+    explanation: "Il serait né d'une erreur de modélisation : un cochon raté, trop haut et trop étroit."
+
+  - question: "Dans Minecraft, de quel matériau a-t-on besoin pour construire un portail vers le Nether ?"
+    choices: ["L'obsidienne", "Le diamant", "La pierre de lave", "La netherrack"]
+    answer: 0
+    difficulty: easy
+    explanation: "On l'obtient en versant de l'eau sur de la lave, puis on l'extrait à la pioche en diamant."
+
+  - question: "Comment s'appelle le boss qu'on affronte dans l'End de Minecraft ?"
+    choices: ["Le Wither", "Le Gardien", "Le Dragon de l'Ender", "Le Warden"]
+    answer: 2
+    difficulty: easy
+    explanation: "Le vaincre déclenche le célèbre poème de fin, avec son générique."
+
+  - question: "Dans Portal, que promet-on à Chell à la fin des tests ?"
+    choices: ["La liberté", "Une médaille", "Une promotion", "Un gâteau"]
+    answer: 3
+    difficulty: easy
+    explanation: "« The cake is a lie » (le gâteau est un mensonge), griffonné sur un mur, est devenu un mème."
+
+  - question: "Comment s'appelle l'intelligence artificielle antagoniste de Portal ?"
+    choices: ["HAL 9000", "GLaDOS", "AM", "Cortana"]
+    answer: 1
+    difficulty: easy
+    explanation: "Son humour pince-sans-rire et ses fausses encouragements en ont fait une méchante culte."
+
+  - question: "Quel jeu de Valve, sorti en 2020, se joue exclusivement en réalité virtuelle ?"
+    choices: ["Half-Life: Alyx", "Portal 3", "Left 4 Dead VR", "Half-Life 3"]
+    answer: 0
+    difficulty: medium
+    explanation: "C'était le premier jeu Half-Life depuis 2007. Half-Life 3 n'existe toujours pas officiellement."
+
+  - question: "Quelle plateforme de jeux sur PC Valve a-t-elle lancée en 2003 ?"
+    choices: ["Origin", "GOG", "Steam", "Battle.net"]
+    answer: 2
+    difficulty: easy
+    explanation: "Elle a d'abord servi à mettre à jour Counter-Strike, avant de devenir la boutique incontournable du jeu PC."
+
+  - question: "Dans quelle ville se déroule Resident Evil 2 (1998) ?"
+    choices: ["Silent Hill", "Racoon Forest", "Arklay", "Raccoon City"]
+    answer: 3
+    difficulty: easy
+    explanation: "Leon Kennedy y vit son premier jour de travail comme policier, en pleine épidémie."
+
+  - question: "Quelle entreprise pharmaceutique est à l'origine des virus de Resident Evil ?"
+    choices: ["Cyberdyne", "Umbrella", "Aperture", "Weyland-Yutani"]
+    answer: 1
+    difficulty: easy
+    explanation: "Le virus T, qui change les humains en zombies, est sa création la plus célèbre."
+
+  - question: "Dans Silent Hill 2 (2001), quel monstre au casque pyramidal poursuit le héros James ?"
+    choices: ["Pyramid Head", "Nemesis", "Mr. X", "Le Tyran"]
+    answer: 0
+    difficulty: medium
+    explanation: "Nemesis et Mr. X sont les poursuivants de Resident Evil 3 et Resident Evil 2."
+
+  - question: "Qui est l'héroïne de Hollow Knight: Silksong (2025) ?"
+    choices: ["Myla", "Quirrel", "Hornet", "Lace"]
+    answer: 2
+    difficulty: medium
+    explanation: "Hornet, rencontrée dans le premier Hollow Knight, y explore le royaume de Pharloom."
+
+  - question: "Dans quel jeu de Supergiant Games (2020) le prince Zagreus tente-t-il de s'échapper des Enfers ?"
+    choices: ["Bastion", "Pyre", "Transistor", "Hades"]
+    answer: 3
+    difficulty: medium
+    explanation: "Chaque tentative ratée le ramène auprès de son père Hadès, et l'histoire avance à chaque mort."
+
+  - question: "Quel épisode d'Assassin's Creed, sorti en 2018, se déroule en Grèce antique ?"
+    choices: ["Origins", "Odyssey", "Valhalla", "Mirage"]
+    answer: 1
+    difficulty: medium
+    explanation: "Origins se déroule en Égypte, Valhalla chez les Vikings et Mirage à Bagdad."
+
+  - question: "Comment s'appelle le héros florentin d'Assassin's Creed II (2009) ?"
+    choices: ["Ezio Auditore", "Altaïr", "Connor Kenway", "Arno Dorian"]
+    answer: 0
+    difficulty: easy
+    explanation: "On le suit dans trois jeux, de sa jeunesse à la Renaissance jusqu'à sa vieillesse."
+
+  - question: "Quel RPG de Larian Studios (2023), tiré de Donjons et Dragons, a été élu jeu de l'année aux Game Awards ?"
+    choices: ["Divinity: Original Sin 2", "Pillars of Eternity", "Baldur's Gate 3", "Neverwinter Nights"]
+    answer: 2
+    difficulty: easy
+    explanation: "Le studio belge l'a développé en accès anticipé pendant près de trois ans avant sa sortie complète."
+
+  - question: "Quel jeu a été élu jeu de l'année aux Game Awards 2024 ?"
+    choices: ["Black Myth: Wukong", "Final Fantasy VII Rebirth", "Metaphor: ReFantazio", "Astro Bot"]
+    answer: 3
+    difficulty: hard
+    explanation: "Ce jeu de plateforme de Team Asobi, un studio de Sony, rend hommage à toute l'histoire de PlayStation."
+
+  - question: "Dans Half-Life 2 (2004), quel outil permet de saisir et de projeter des objets ?"
+    choices: ["Le Portal Gun", "Le Gravity Gun", "Le Pulse Rifle", "Le Crowbar"]
+    answer: 1
+    difficulty: easy
+    explanation: "Il exploitait le moteur physique Havok, très impressionnant à l'époque."
+
+  - question: "Quel épisode de Call of Duty, sorti en 2007, a quitté la Seconde Guerre mondiale pour un conflit moderne ?"
+    choices: ["Call of Duty 4: Modern Warfare", "Call of Duty: Black Ops", "Call of Duty 3", "Call of Duty: World at War"]
+    answer: 0
+    difficulty: medium
+    explanation: "Son mode multijoueur, avec ses niveaux et ses bonus débloquables, a inspiré presque tous les jeux de tir suivants."
+
+  - question: "Quel jeu de Polyphony Digital porte le sous-titre « The Real Driving Simulator » ?"
+    choices: ["Forza Motorsport", "Need for Speed", "Gran Turismo", "Project CARS"]
+    answer: 2
+    difficulty: medium
+    explanation: "La série, exclusive aux consoles PlayStation, est née en 1997."

@@ -1,0 +1,313 @@
+theme: video-games
+lang: fr
+origin: ai
+time_per_question: 20
+questions:
+
+  # --- Zelda ---
+
+  - question: "Comment s'appelle le principal antagoniste de la série The Legend of Zelda ?"
+    choices: ["Bowser", "Ganondorf", "Ridley", "Sephiroth"]
+    answer: 1
+    difficulty: easy
+    explanation: "Sous sa forme de bête, il prend le nom de Ganon."
+
+  - question: "Comment s'appelle le royaume où se déroulent la plupart des jeux Zelda ?"
+    choices: ["Termina", "Hyrule", "Mushroom Kingdom", "Dream Land"]
+    answer: 1
+    difficulty: easy
+    explanation: "Termina est le monde parallèle de Majora's Mask, et le Royaume Champignon celui de Mario."
+
+  - question: "Quel objet sacré, formé de trois triangles dorés, est au cœur de la série Zelda ?"
+    choices: ["La Triforce", "L'Orbe sacré", "Le Cristal de Din", "La Pierre de Sheikah"]
+    answer: 0
+    difficulty: easy
+    explanation: "Ses trois fragments représentent la Force, la Sagesse et le Courage."
+
+  - question: "Dans Breath of the Wild (2017), quel nom porte la calamité qui a ravagé Hyrule ?"
+    choices: ["Le Néant", "La Malédiction des Ténèbres", "Le Fléau Ganon", "L'Ombre de Termina"]
+    answer: 2
+    difficulty: medium
+    explanation: "Link se réveille cent ans après la catastrophe, amnésique."
+
+  - question: "Comment s'appelle la fée qui accompagne Link dans Ocarina of Time ?"
+    choices: ["Taya", "Midona", "Phaïa", "Navi"]
+    answer: 3
+    difficulty: medium
+    explanation: "Son « Hé ! Écoute ! » est devenu célèbre, au point d'agacer certains joueurs."
+
+  - question: "Quelle est la monnaie de la série Zelda ?"
+    choices: ["Les rubis", "Les pièces d'or", "Les gils", "Les zennys"]
+    answer: 0
+    difficulty: easy
+    explanation: "Les gils sont la monnaie de Final Fantasy, et les zennys celle de nombreux jeux Capcom."
+
+  - question: "Quelle suite de Breath of the Wild est sortie en 2023 ?"
+    choices: ["Skyward Sword", "Echoes of Wisdom", "Twilight Princess", "Tears of the Kingdom"]
+    answer: 3
+    difficulty: easy
+    explanation: "Link peut y assembler des véhicules et des machines grâce au pouvoir Emprise."
+
+  - question: "Dans Majora's Mask (2000), en combien de jours la lune menace-t-elle de s'écraser ?"
+    choices: ["1", "7", "3", "5"]
+    answer: 2
+    difficulty: medium
+    explanation: "Link revit sans cesse ces trois jours grâce à l'ocarina, qui le ramène au premier matin."
+
+  - question: "Quel Zelda de 2002, sur GameCube, est connu pour son style cel-shading et son immense océan ?"
+    choices: ["Majora's Mask", "The Wind Waker", "Twilight Princess", "Minish Cap"]
+    answer: 1
+    difficulty: medium
+    explanation: "Son style façon dessin animé a d'abord divisé les fans, avant de devenir l'un des plus appréciés de la série."
+
+  - question: "Comment s'appelle, en français, l'épée sacrée de Link ?"
+    choices: ["L'Épée de légende", "L'Épée Divine", "La Lame de Zelda", "Excalibur"]
+    answer: 0
+    difficulty: medium
+    explanation: "En anglais, on l'appelle la Master Sword. Elle repousse le mal."
+
+  # --- Mario ---
+
+  - question: "Quel objet fait grandir Mario ?"
+    choices: ["Une étoile", "Une fleur de feu", "Une pièce", "Un super champignon"]
+    answer: 3
+    difficulty: easy
+    explanation: "Shigeru Miyamoto se serait inspiré d'Alice au pays des merveilles, où un champignon fait changer de taille."
+
+  - question: "Quel objet permet à Mario de lancer des boules de feu ?"
+    choices: ["Le super champignon", "La fleur de feu", "La super étoile", "Le champignon 1-UP"]
+    answer: 1
+    difficulty: easy
+    explanation: "La super étoile le rend invincible quelques secondes, et le champignon vert lui donne une vie."
+
+  - question: "Comment s'appellent les petits habitants du Royaume Champignon, coiffés d'un chapeau-champignon ?"
+    choices: ["Les Goombas", "Les Koopas", "Les Toads", "Les Maskass"]
+    answer: 2
+    difficulty: easy
+    explanation: "Les Goombas et les Koopas sont des ennemis, et les Maskass des sbires masqués."
+
+  - question: "Comment s'appelle le rival avide de Mario, vêtu de jaune et de violet ?"
+    choices: ["Waluigi", "Wario", "Bowser Jr.", "Kamek"]
+    answer: 1
+    difficulty: easy
+    explanation: "Il est apparu en 1992 dans Super Mario Land 2. Son nom combine « warui » (méchant, en japonais) et Mario."
+
+  - question: "Dans Super Mario Bros. (1985), que dit Toad à Mario à la fin des premiers châteaux ?"
+    choices: ["« Game over ! »", "« Tu es le meilleur ! »", "« Bowser s'est enfui ! »", "« Notre princesse est dans un autre château ! »"]
+    answer: 3
+    difficulty: medium
+    explanation: "La princesse n'est sauvée qu'à la fin du monde 8, après sept fausses joies."
+
+  - question: "Dans Super Mario 64, que doit collecter Mario pour ouvrir les portes du château ?"
+    choices: ["Des étoiles", "Des pièces rouges", "Des clés", "Des champignons"]
+    answer: 0
+    difficulty: easy
+    explanation: "Le jeu en compte 120. On en trouve en entrant dans les tableaux accrochés aux murs."
+
+  - question: "Dans Super Mario Odyssey (2017), comment s'appelle la casquette vivante de Mario ?"
+    choices: ["Tiara", "Chappy", "Cappy", "Hatty"]
+    answer: 2
+    difficulty: medium
+    explanation: "En lançant Cappy sur un ennemi ou un objet, Mario peut le contrôler."
+
+  - question: "Quel jeu Mario de 2007 se déroule dans l'espace, de planétoïde en planétoïde ?"
+    choices: ["Super Mario Sunshine", "Super Mario Galaxy", "Super Mario 3D World", "Super Paper Mario"]
+    answer: 1
+    difficulty: easy
+    explanation: "Chaque petite planète a sa propre gravité, ce qui permet d'en faire le tour."
+
+  - question: "Dans Super Mario Land (1989), quelle princesse Mario doit-il sauver ?"
+    choices: ["Peach", "Rosalina", "Pauline", "Daisy"]
+    answer: 3
+    difficulty: hard
+    explanation: "Daisy, princesse de Sarasaland, a fait ses débuts sur Game Boy avant de devenir une habituée de Mario Kart."
+
+  - question: "Comment appelle-t-on les sept enfants de Bowser apparus dans Super Mario Bros. 3 ?"
+    choices: ["Les Koopalings", "Les Goombas", "Les Skelerex", "Les Ninjis"]
+    answer: 0
+    difficulty: medium
+    explanation: "Plusieurs portent des noms de musiciens dans la version anglaise : Ludwig von Koopa (Beethoven), Roy (Orbison), Iggy (Pop)…"
+
+  - question: "Dans Mario Kart, quelle carapace fonce sur le joueur en tête de la course ?"
+    choices: ["La carapace verte", "La carapace rouge", "La carapace bleue", "La carapace dorée"]
+    answer: 2
+    difficulty: easy
+    explanation: "La carapace à épines bleue est l'objet le plus redouté par les joueurs en tête."
+
+  - question: "Quelle série de jeux de combat réunit les personnages de Nintendo et d'autres franchises ?"
+    choices: ["Mario Strikers", "Super Smash Bros.", "Nintendo Land", "Mario Party"]
+    answer: 1
+    difficulty: easy
+    explanation: "Dans Smash Bros., on ne vide pas une barre de vie : on éjecte ses adversaires hors de l'arène."
+
+  # --- Autres licences Nintendo ---
+
+  - question: "Dans Animal Crossing, quel tanuki commerçant vend sa maison au joueur à crédit ?"
+    choices: ["Kéké", "Thibou", "Tom Nook", "Méli"]
+    answer: 2
+    difficulty: easy
+    explanation: "Rembourser son prêt à Tom Nook est l'un des fils rouges de la série."
+
+  - question: "Dans Animal Crossing: New Leaf, quelle chienne secrétaire aide le joueur devenu maire ?"
+    choices: ["Marie", "Blanche", "Nadine", "Rosine"]
+    answer: 0
+    difficulty: medium
+    explanation: "En anglais, elle s'appelle Isabelle. Elle est devenue l'une des mascottes de la série."
+
+  - question: "Dans Splatoon, quelles créatures incarnent les joueurs ?"
+    choices: ["Des grenouilles", "Des poulpes géants", "Des pieuvres robots", "Des Inklings, mi-calmars mi-humains"]
+    answer: 3
+    difficulty: medium
+    explanation: "Ils peuvent se transformer en calmar pour nager dans leur propre encre."
+
+  - question: "Quel gorille de Nintendo porte une cravate rouge marquée de ses initiales ?"
+    choices: ["Donkey Kong", "Funky Kong", "Cranky Kong", "Chunky Kong"]
+    answer: 0
+    difficulty: easy
+    explanation: "Cranky Kong, le grand-père grincheux, serait le Donkey Kong original de 1981."
+
+  - question: "Comment s'appelle le petit singe à casquette rouge qui accompagne Donkey Kong dans Donkey Kong Country ?"
+    choices: ["Dixie Kong", "Kiddy Kong", "Diddy Kong", "Lanky Kong"]
+    answer: 2
+    difficulty: easy
+    explanation: "Diddy est ensuite devenu un personnage récurrent, jusque dans Mario Kart et Smash Bros."
+
+  - question: "Quel studio britannique a développé Donkey Kong Country (1994) ?"
+    choices: ["Rare", "Psygnosis", "Codemasters", "Traveller's Tales"]
+    answer: 0
+    difficulty: medium
+    explanation: "Ses images en 3D précalculée paraissaient bluffantes sur la Super Nintendo."
+
+  - question: "Quel jeu de tir de Rare, sorti en 1997 sur Nintendo 64, adapte un film de James Bond ?"
+    choices: ["Perfect Dark", "The World Is Not Enough", "Agent Under Fire", "GoldenEye 007"]
+    answer: 3
+    difficulty: easy
+    explanation: "Son mode multijoueur à quatre en écran partagé a marqué toute une génération."
+
+  - question: "Quelle surprise attendait les joueurs qui terminaient rapidement Metroid (1986) ?"
+    choices: ["Un niveau secret", "Samus est une femme", "Le héros est un robot", "Mother Brain est Samus"]
+    answer: 1
+    difficulty: medium
+    explanation: "Sous son armure, le chasseur de primes était une femme, une révélation rare dans les jeux de l'époque."
+
+  - question: "Dans quel jeu de 2001 Luigi aspire-t-il des fantômes avec un aspirateur ?"
+    choices: ["Luigi's Mansion", "Mario is Missing!", "Super Mario Sunshine", "Paper Mario"]
+    answer: 0
+    difficulty: easy
+    explanation: "C'était l'un des jeux de lancement de la GameCube, et le premier où Luigi tenait le premier rôle."
+
+  - question: "Quel concepteur de Nintendo, mort en 1997, a créé la Game Boy et produit le premier Metroid ?"
+    choices: ["Satoru Iwata", "Hiroshi Yamauchi", "Gunpei Yokoi", "Masahiro Sakurai"]
+    answer: 2
+    difficulty: hard
+    explanation: "Sa philosophie consistait à utiliser des technologies éprouvées et bon marché de façon inventive."
+
+  - question: "Quel président de Nintendo, mort en 2015, présentait lui-même les vidéos « Nintendo Direct » ?"
+    choices: ["Shuntaro Furukawa", "Satoru Iwata", "Reggie Fils-Aimé", "Hiroshi Yamauchi"]
+    answer: 1
+    difficulty: medium
+    explanation: "Programmeur de formation, il a lancé la DS et la Wii, les deux grands succès de Nintendo des années 2000."
+
+  - question: "Comment s'appelle le roi pingouin glouton, rival de Kirby ?"
+    choices: ["Meta Knight", "Magolor", "Waddle Dee", "King Dadidou"]
+    answer: 3
+    difficulty: medium
+    explanation: "En anglais, il s'appelle King Dedede. Meta Knight est le mystérieux chevalier masqué de la série."
+
+  - question: "Quelle série de stratégie de Nintendo est connue pour la mort définitive de ses personnages ?"
+    choices: ["Advance Wars", "Pikmin", "Fire Emblem", "Xenoblade Chronicles"]
+    answer: 2
+    difficulty: medium
+    explanation: "Un personnage vaincu au combat disparaît pour de bon, sauf dans les modes plus cléments des épisodes récents."
+
+  # --- Pokémon ---
+
+  - question: "Quel professeur donne au joueur son premier Pokémon dans Pokémon Rouge et Bleu ?"
+    choices: ["Le Professeur Orme", "Le Professeur Chen", "Le Professeur Seko", "Le Professeur Platane"]
+    answer: 1
+    difficulty: easy
+    explanation: "En anglais, il s'appelle Professor Oak (chêne). Beaucoup de professeurs Pokémon portent des noms d'arbres."
+
+  - question: "Lequel de ces Pokémon n'était PAS un Pokémon de départ de Pokémon Rouge et Bleu ?"
+    choices: ["Bulbizarre", "Salamèche", "Carapuce", "Pikachu"]
+    answer: 3
+    difficulty: easy
+    explanation: "Pikachu n'est devenu le Pokémon de départ que dans Pokémon Jaune, inspiré du dessin animé."
+
+  - question: "En quel Pokémon Salamèche évolue-t-il ?"
+    choices: ["Reptincel", "Dracaufeu", "Ponyta", "Goupix"]
+    answer: 0
+    difficulty: medium
+    explanation: "Salamèche devient Reptincel, puis Dracaufeu."
+
+  - question: "Quel Pokémon légendaire a été créé par manipulation génétique à partir de Mew ?"
+    choices: ["Lugia", "Mewtwo", "Celebi", "Deoxys"]
+    answer: 1
+    difficulty: easy
+    explanation: "C'est le héros du premier film Pokémon, sorti en 1998."
+
+  - question: "Lequel de ces types est super efficace contre le type Eau ?"
+    choices: ["Feu", "Sol", "Plante", "Acier"]
+    answer: 2
+    difficulty: easy
+    explanation: "Le type Électrik l'est aussi. À l'inverse, l'Eau est super efficace contre le Feu et le Sol."
+
+  - question: "Quel Pokémon endormi bloque la route dans Pokémon Rouge et Bleu ?"
+    choices: ["Lokhlass", "Ronflex", "Léviator", "Rondoudou"]
+    answer: 1
+    difficulty: easy
+    explanation: "Il faut la Pokéflûte pour le réveiller, et donc l'affronter."
+
+  - question: "Combien de badges d'arène faut-il pour défier la Ligue Pokémon dans la plupart des jeux ?"
+    choices: ["6", "10", "12", "8"]
+    answer: 3
+    difficulty: easy
+    explanation: "On les obtient en battant les champions d'arène de la région."
+
+  - question: "Quelle organisation criminelle le joueur affronte-t-il dans Pokémon Rouge et Bleu ?"
+    choices: ["La Team Rocket", "La Team Magma", "La Team Galaxie", "La Team Plasma"]
+    answer: 0
+    difficulty: easy
+    explanation: "Son chef, Giovanni, est aussi le champion de l'arène de Jadielle."
+
+  - question: "Quel est le numéro de Pikachu dans le Pokédex national ?"
+    choices: ["001", "151", "025", "100"]
+    answer: 2
+    difficulty: medium
+    explanation: "Le 001 est Bulbizarre, et le 151 est Mew."
+
+  - question: "En quelle année Pokémon Rouge et Vert sont-ils sortis au Japon ?"
+    choices: ["1994", "1996", "1998", "1999"]
+    answer: 1
+    difficulty: medium
+    explanation: "En Europe, il a fallu attendre 1999 pour jouer à Pokémon Rouge et Bleu."
+
+  - question: "Dans quelle région se déroulent Pokémon Écarlate et Violet (2022) ?"
+    choices: ["Galar", "Alola", "Kalos", "Paldea"]
+    answer: 3
+    difficulty: medium
+    explanation: "Paldea s'inspire de la péninsule Ibérique. Kalos s'inspirait de la France, Galar du Royaume-Uni."
+
+  - question: "Quel accessoire permettait d'échanger des Pokémon entre deux Game Boy ?"
+    choices: ["Le câble Link", "Le Game Boy Printer", "Le Transfer Pak", "Le Super Game Boy"]
+    answer: 0
+    difficulty: easy
+    explanation: "Certains Pokémon, comme Mackogneur ou Ectoplasma, n'évoluent qu'après un échange."
+
+  - question: "Quel Pokémon peut évoluer en Aquali, Voltali ou Pyroli ?"
+    choices: ["Mew", "Métamorph", "Évoli", "Porygon"]
+    answer: 2
+    difficulty: easy
+    explanation: "Il en existe aujourd'hui huit évolutions, selon la pierre utilisée ou les conditions d'évolution."
+
+  - question: "Comment s'appelle, dans la version française, le rival du joueur dans Pokémon Rouge et Bleu ?"
+    choices: ["Sacha", "Régis", "Pierre", "Ondine"]
+    answer: 1
+    difficulty: medium
+    explanation: "C'est le petit-fils du Professeur Chen. On le retrouve en champion de la Ligue à la fin du jeu."
+
+  - question: "Quel Pokémon légendaire de type Psy est censé posséder l'ADN de tous les Pokémon ?"
+    choices: ["Arceus", "Mewtwo", "Jirachi", "Mew"]
+    answer: 3
+    difficulty: medium
+    explanation: "Dans le jeu d'origine, il n'était accessible que lors d'événements officiels ou grâce à des bugs devenus célèbres."
