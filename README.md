@@ -4,6 +4,11 @@ An open, multilingual database of multiple-choice quiz questions, in plain YAML.
 It is the question set of [QuizBot](https://github.com/calumah/slack-quizbot), a live quiz bot for Slack,
 but the format is simple enough to be used by any quiz tool.
 
+[![questions](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcalumah.github.io%2Fquizbot-database%2Fstats.json&query=%24.total.questions&label=questions&color=blue)](https://calumah.github.io/quizbot-database/) [![themes](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcalumah.github.io%2Fquizbot-database%2Fstats.json&query=%24.total.themes&label=themes&color=blue)](https://calumah.github.io/quizbot-database/) [![languages](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcalumah.github.io%2Fquizbot-database%2Fstats.json&query=%24.total.languages&label=languages&color=blue)](https://calumah.github.io/quizbot-database/) [![verified by a human](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcalumah.github.io%2Fquizbot-database%2Fstats.json&query=%24.total.verified&label=verified%20by%20a%20human&color=green)](https://calumah.github.io/quizbot-database/)
+
+Live counters per language, theme and difficulty: **<https://calumah.github.io/quizbot-database/>**
+(updated on every change to `main`).
+
 Questions are licensed under [CC BY 4.0](#license): you can reuse, adapt and redistribute them, including
 commercially, as long as you credit the source.
 
@@ -147,6 +152,13 @@ It checks everything QuizBot requires, plus: no unknown fields (catches
 typos like `answers:`), no duplicate questions (across all the files of a theme) or choices, no values YAML turns into booleans or numbers, image
 URLs pointing to a file rather than a page. Warnings (questions without `difficulty`, a file outside its `quizzes/<lang>/<theme>/` folder, different titles for a theme, an image outside Wikimedia, a missing
 `image_alt`) don't fail the check, unless `--strict` is given.
+
+## Statistics page
+
+`uv run scripts/stats.py` builds the statistics page (`_site/index.html`) and its data (`_site/stats.json`):
+questions per language and theme, difficulty split, human-verified count. The `pages.yml` workflow runs it on every
+push to `main` and publishes it on GitHub Pages (*Settings → Pages → Source: GitHub Actions*). The badges above read
+`stats.json` through shields.io.
 
 ## Using it with QuizBot
 
